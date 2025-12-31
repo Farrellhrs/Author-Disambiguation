@@ -1,0 +1,491 @@
+[
+  {
+    "title": "Summarizing News Articles using Question-and-Answer Pairs via Learning",
+    "authors": [
+      "Xuezhi Wang",
+      "Cong Yu"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A Framework for Evaluating Snippet Generation for Dataset Search",
+    "authors": [
+      "Xiaxia Wang",
+      "Jinchi Chen",
+      "Shuxin Li",
+      "Gong Cheng",
+      "Jeff Z. Pan",
+      "Evgeny Kharlamov",
+      "Yuzhong Qu"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Uncovering the Semantics of Wikipedia Categories",
+    "authors": [
+      "Nicolas Heist",
+      "Heiko Paulheim"
+    ],
+    "url": ""
+  },
+  {
+    "title": "TransEdge: Translating Relation-contextualized Embeddings for Knowledge Graphs",
+    "authors": [
+      "Zequn Sun",
+      "Jiacheng Huang",
+      "Wei Hu",
+      "Muhao Chen",
+      "Lingbing Guo",
+      "Yuzhong Qu"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Mining Significant Maximum Cardinalities in Knowledge Bases",
+    "authors": [
+      "Arnaud Giacometti",
+      "Beatrice Markhoff",
+      "Arnaud Soulet"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Datalog Materialisation in Distributed RDF Stores with Dynamic Data Exchange",
+    "authors": [
+      "Temitope Ajileye",
+      "Boris Motik",
+      "Ian Horrocks"
+    ],
+    "url": ""
+  },
+  {
+    "title": "How to make latent factors interpretable by feeding Factorization machines with knowledge graphs",
+    "authors": [
+      "Vito Walter Anelli",
+      "Tommaso Di Noia",
+      "Eugenio Di Sciascio",
+      "Azzurra Ragone",
+      "Joseph Trotta"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Qualitative Ontology Ranking: The Web of Things Case",
+    "authors": [
+      "Niklas Kolbe",
+      "Sylvain Kubler",
+      "Yves Le Traon"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Entity Enabled Relation Linking",
+    "authors": [
+      "Jeff Z. Pan",
+      "Mei Zhang",
+      "Kuldeep Singh",
+      "Frank Van Harmelen",
+      "Jinguang Gu",
+      "Zhi Zhang"
+    ],
+    "url": ""
+  },
+  {
+    "title": "HapPenIng: Happen, Predict, Infer \u2014 Event Series Completion in a Knowledge Graph",
+    "authors": [
+      "Simon Gottschalk",
+      "Elena Demidova"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Anytime Large-Scale Analytics of Linked Open Data",
+    "authors": [
+      "Arnaud Soulet",
+      "Fabian M. Suchanek"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Product Classification Using Microdata Annotations",
+    "authors": [
+      "Ziqi Zhang",
+      "Monica Paramita"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Incorporating Literals into Knowledge Graph Embeddings",
+    "authors": [
+      "Agustinus Kristiadi",
+      "Mohammad Asif Khan",
+      "Denis Lukovnikov",
+      "Jens Lehmann",
+      "Asja Fischer"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Translation and Enrichment of Knowledge Bases",
+    "authors": [
+      "Diego Moussallem",
+      "Tommaso Soru",
+      "Axel-Cyrille Ngonga Ngomo"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Ontology Completion Using Graph Convolutional Networks",
+    "authors": [
+      "Na Li",
+      "Zied Bouraoui",
+      "Steven Schockaert"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Pretrained Transformers for Simple Question Answering",
+    "authors": [
+      "Denis Lukovnikov",
+      "Asja Fischer",
+      "Jens Lehmann"
+    ],
+    "url": ""
+  },
+  {
+    "title": "RDF Explorer: A Visual Query Builder for Semantic Web Knowledge Graphs",
+    "authors": [
+      "Hernan Vargas",
+      "Carlos Buil Aranda",
+      "Aidan Hogan",
+      "Claudia L\u00f3pez"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Truthful Mechanisms for Multi Agent Self-Interested Correspondence Selection",
+    "authors": [
+      "Nan Zhi",
+      "Piotr Krysta",
+      "Terry Payne",
+      "Minming Li"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Extending SPARQL Engines with Multiway Joins",
+    "authors": [
+      "Aidan Hogan",
+      "Cristian Riveros",
+      "Carlos Rojas",
+      "Adri\u00e1n Soto"
+    ],
+    "url": ""
+  },
+  {
+    "title": "SHACL Constraints with Inference Rules",
+    "authors": [
+      "Paolo Pareti",
+      "George Konstantinidis",
+      "Timothy Norman",
+      "Murat Sensoy"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Difficulty-controllable Multi-hop Question Generation From Knowledge Graphs",
+    "authors": [
+      "Vishwajeet Kumar",
+      "Yuncheng Hua",
+      "Guilin Qi",
+      "Ganesh Ramakrishnan",
+      "Lianli Gao",
+      "Yuan-Fang Li"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Optimizing Horn-SHIQ Reasoning for OBDA",
+    "authors": [
+      "Labinot Bajraktari",
+      "Magdalena Ortiz",
+      "Guohui Xiao"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Learning to Rank Query Graphs for Complex Question Answering over Knowledge Graphs",
+    "authors": [
+      "Gaurav Maheshwari",
+      "Priyansh Trivedi",
+      "Denis Lukovnikov",
+      "Nilesh Chakraborty",
+      "Asja Fischer",
+      "Jens Lehmann"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Observing LOD using Equivalent Set Graphs: it is mostly flat and sparsely linked",
+    "authors": [
+      "Luigi Asprino",
+      "Wouter Beek",
+      "Paolo Ciancarini",
+      "Frank van Harmelen",
+      "Valentina Presutti"
+    ],
+    "url": ""
+  },
+  {
+    "title": "ArCo: the Italian Cultural Heritage Knowledge Graph",
+    "authors": [
+      "Valentina Anita Carriero",
+      "Aldo Gangemi",
+      "Maria Letizia Mancinelli",
+      "Ludovica Marinucci",
+      "Andrea Giovanni Nuzzolese",
+      "Valentina Presutti",
+      "Chiara Veninata"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Bootstrapping the Publication of Linked Data Streams",
+    "authors": [
+      "Riccardo Tommasini",
+      "Mohamed Ragab",
+      "Alessandro Falcetta",
+      "Emanuele Della Valle",
+      "Sherif Sakr"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Embedding OWL Ontologies with OWL2Vec",
+    "authors": [
+      "Ole Magnus Holter",
+      "Erik Bryhn Myklebust",
+      "Chen Jiaoyan",
+      "Ernesto Jimenez-Ruiz"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Knowledge Graph Embedding for Ecotoxicological Effect Prediction",
+    "authors": [
+      "Erik Bryhn Myklebust",
+      "Ernesto Jimenez-Ruiz",
+      "Chen Jiaoyan",
+      "Raoul Wolf",
+      "Knut Erik Tollefsen"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Explaining Disclosure Decisions Over Personal Data",
+    "authors": [
+      "Roghaiyeh Gachpaz Hamed",
+      "Harshvardhan J. Pandit",
+      "Declan O\u2019Sullivan",
+      "Owen Conlan"
+    ],
+    "url": ""
+  },
+  {
+    "title": "T2WML: A Cell-Based Language to Map Tables into Wikidata Records",
+    "authors": [
+      "Pedro Szekely",
+      "Daniel Garijo",
+      "Jay Pujara",
+      "Divij Bhatia",
+      "Jiasheng Wu"
+    ],
+    "url": ""
+  },
+  {
+    "title": "DTransX: A Distributed Framework for Knowledge Graph Representation Learning",
+    "authors": [
+      "Jun Ma",
+      "Guozheng Rao",
+      "Xiaowang Zhang",
+      "Zhiyong Feng"
+    ],
+    "url": ""
+  },
+  {
+    "title": "An Overview of the TBFY Knowledge Graph for Public Procurement",
+    "authors": [
+      "Ahmet Soylu",
+      "Brian Elves\u00e6ter",
+      "Philip Turk",
+      "Dumitru Roman",
+      "Oscar Corcho",
+      "Elena Simperl",
+      "Ian Makgill",
+      "Chris Taggart",
+      "Marko Grobelnik",
+      "Till C. Lech"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Learning Ontology Axioms over Knowledge Graphs via Representation Learning",
+    "authors": [
+      "Leyuan Zhao",
+      "Xiaowang Zhang",
+      "Kewen Wang",
+      "Zhiyong Feng",
+      "Zhe Wang"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Mining Discriminative Visual Features Based on Semantic Relations",
+    "authors": [
+      "Qing Wei",
+      "Xiaowang Zhang",
+      "Kewen Wang",
+      "Zhiyong Feng"
+    ],
+    "url": ""
+  },
+  {
+    "title": "RecSPARQL for Cross-Domain Recommendations",
+    "authors": [
+      "Victor Anthony Arrascue Ayala",
+      "Georg Lausen"
+    ],
+    "url": ""
+  },
+  {
+    "title": "PoLyInfo RDF: A Semantically Reinforced Polymer Database for Materials Informatics",
+    "authors": [
+      "Masashi Ishii",
+      "Taro Takemura",
+      "Mikiko Tanifuji"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A Policy Editor for Semantic Sensor Networks",
+    "authors": [
+      "Patrick Ernst",
+      "Erisa Terolli",
+      "Gerhard Weikum"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Predicting Missing Links Using PyKEEN",
+    "authors": [
+      "Paolo Pareti",
+      "George Konstantinidis",
+      "Timothy Norman"
+    ],
+    "url": ""
+  },
+  {
+    "title": "CoModIDE \u2014 The Comprehensive Modular Ontology Engineering IDE",
+    "authors": [
+      "Mehdi Ali",
+      "Charles Tapley Hoyt",
+      "Daniel Domingo-Fernandez",
+      "Jens Lehmann"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Triplifying Equivalence Set Graphs",
+    "authors": [
+      "Cogan Shimizu",
+      "Karl Hammar"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Graph-KD: Exploring Relational Information for Knowledge Discovery",
+    "authors": [
+      "Luigi Asprino",
+      "Wouter Beek",
+      "Paolo Ciancarini",
+      "Frank van Harmelen",
+      "Valentina Presutti"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Microbenchmarks for Question Answering Systems Using QaldGen",
+    "authors": [
+      "Roland Roller",
+      "Gaurav Vashisth",
+      "Philippe Thomas",
+      "He Wang",
+      "Michael Mikhailov",
+      "Mark Stevenson"
+    ],
+    "url": ""
+  },
+  {
+    "title": "FALCON: An Entity and Relation Linking Framework over DBpedia",
+    "authors": [
+      "Ahmad Sakor",
+      "Kuldeep Singh",
+      "Maria-Esther Vidal"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Shape Designer for ShEx and SHACL constraints",
+    "authors": [
+      "Iovka Boneva",
+      "J\u00e9r\u00e9mie Dusart",
+      "Daniel Fern\u00e1ndez-\u00c1lvarez",
+      "Jose Emilio Labra Gayo"
+    ],
+    "url": ""
+  },
+  {
+    "title": "FoodKG Enabled Q&A Application",
+    "authors": [
+      "Steven Haussmann",
+      "Yu Chen",
+      "Oshani Seneviratne",
+      "Nidhi Rastogi",
+      "James Codella",
+      "Ching-Hua Chen",
+      "Deborah McGuinness",
+      "Mohammed Zaki"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Feeding Machine Learning with Knowledge Graphs for Explainable Object Detection",
+    "authors": [
+      "Freddy Lecue",
+      "Tanguy Pommellet"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A User Interaction Demonstration For Exploring Medical Knowledge Graph",
+    "authors": [
+      "Jin Xiao",
+      "Lianfen Miao",
+      "Chunyu Li",
+      "Ruimin Lu",
+      "Bo Chen",
+      "Yuan Ni"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Querying Large-scale RDF Datasets Using the SANSA Framework",
+    "authors": [
+      "Claus Stadler",
+      "Gezim Sejdiu",
+      "Damien Graux",
+      "Jens Lehmann"
+    ],
+    "url": ""
+  }
+]

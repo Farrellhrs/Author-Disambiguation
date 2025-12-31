@@ -1,0 +1,550 @@
+{
+  "title": "International Semantic Web Conference (ISWC 2022)",
+  "location": "Hangzhou, China",
+  "start_date": "2022-10-23",
+  "end_date": "2022-10-27",
+  "topics": ["Semantic web"],
+  "url": "https://www.openresearch.org/wiki/ISWC_2022",
+  "year": 2022,
+  "publisher": "Openresearch",
+  "important_dates": [
+    { "name": "ISWC 2025", "date": "1125-11-06" },
+    { "name": "ISWC 2022", "date": "2022-10-23" },
+    { "name": "ISWC 2020", "date": "2020-11-02" },
+    { "name": "ISWC 2019", "date": "2019-10-26" },
+    { "name": "ISWC 2018", "date": "2018-10-08" },
+    { "name": "ISWC 2017", "date": "2017-10-21" },
+    { "name": "ISWC 2016", "date": "2016-10-17" },
+    { "name": "ISWC 2015", "date": "2015-10-11" },
+    { "name": "ISWC 2014", "date": "2014-10-19" },
+    { "name": "ISWC 2013", "date": "2013-10-21" },
+    { "name": "ISWC 2012", "date": "2012-11-11" },
+    { "name": "ISWC 2011", "date": "2011-10-23" },
+    { "name": "ISWC 2010", "date": "2010-11-05" },
+    { "name": "ISWC 2009", "date": "2009-10-25" },
+    { "name": "ISWC 2008", "date": "2008-10-26" },
+    { "name": "ISWC 2007", "date": "2007-11-11" },
+    { "name": "ISWC 2006", "date": "2006-11-05" },
+    { "name": "ISWC 2005", "date": "2005-11-06" },
+    { "name": "ISWC 2004", "date": "2004-11-07" },
+    { "name": "ISWC 2003", "date": "2003-10-20" },
+    { "name": "ISWC 2002", "date": "2002-06-09" },
+    { "name": "ISWC 2001", "date": "2001-07-30" },
+    { "name": "Page last edited", "date": "1812-01-22" }
+  ],
+  "committees": [
+    { "name": "Claudia d\u2019Amato", "role": "General chair" },
+    { "name": "Aidan Hogan", "role": "PC chair" },
+    { "name": "Ulrike Sattler", "role": "PC chair" },
+    { "name": "Lalana Kagal", "role": "General chair" },
+    { "name": "Jeff Z. Pan", "role": "PC chair" },
+    { "name": "Valentina Tamma", "role": "PC chair" },
+    { "name": "Fabien Gandon", "role": "General chair" },
+    { "name": "Chiara Ghidini", "role": "PC chair" },
+    { "name": "Olaf Hartig", "role": "PC chair" },
+    { "name": "Elena Simperl", "role": "General chair" },
+    { "name": "Jeff Heflin", "role": "General chair" },
+    { "name": "Claudia d\u2019Amato", "role": "PC chair" },
+    { "name": "Miriam Fernandez", "role": "PC chair" },
+    { "name": "Yolanda Gil", "role": "General chair" },
+    { "name": "Elena Simperl", "role": "PC chair" },
+    { "name": "Paul Groth", "role": "PC chair" },
+    { "name": "Steffen Staab", "role": "General chair" },
+    { "name": "Marcelo Arenas", "role": "PC chair" },
+    { "name": "Oscar Corcho", "role": "PC chair" },
+    { "name": "Carole Goble", "role": "General chair" },
+    { "name": "Peter Mika", "role": "PC chair" },
+    { "name": "Tania Tudorache", "role": "PC chair" },
+    { "name": "Chris Welty", "role": "General chair" },
+    { "name": "Dimitrios Georgakopoulos", "role": "General chair" },
+    { "name": "Harith Alani", "role": "PC chair" },
+    { "name": "Lalana Kagal", "role": "PC chair" },
+    { "name": "Abraham Bernstein", "role": "General chair" },
+    { "name": "Jeff Heflin", "role": "PC chair" },
+    { "name": "Tania Tudorache", "role": "PC chair" },
+    { "name": "Natasha Noy", "role": "General chair" },
+    { "name": "Lora Aroyo", "role": "PC chair" },
+    { "name": "Chris Welty", "role": "PC chair" },
+    { "name": "Ian Horrocks", "role": "General chair" },
+    { "name": "Peter F. Patel-Schneider", "role": "PC chair" },
+    { "name": "Yue Pan", "role": "PC chair" },
+    { "name": "Tim Finin", "role": "General chair" },
+    { "name": "Amit Sheth", "role": "PC chair" },
+    { "name": "Steffen Staab", "role": "PC chair" },
+    { "name": "Enrico Motta", "role": "General chair" },
+    { "name": "Abraham Bernstein", "role": "PC chair" },
+    { "name": "David Karger", "role": "PC chair" },
+    { "name": "Karl Aberer", "role": "PC chair" },
+    { "name": "Key-Sun Choi", "role": "PC chair" },
+    { "name": "Natasha Noy", "role": "PC chair" },
+    { "name": "Daniel Schwabe", "role": "General chair" },
+    { "name": "Isabel Cruz", "role": "PC chair" },
+    { "name": "Stefan Decker", "role": "PC chair" },
+    { "name": "Mark A. Musen", "role": "General chair" },
+    { "name": "Yolanda Gil", "role": "PC chair" },
+    { "name": "Enrico Motta", "role": "PC chair" },
+    { "name": "Frank van Harmelen", "role": "General chair" },
+    { "name": "Sheila McIlraith", "role": "PC chair" },
+    { "name": "Dimitris Plexousakis", "role": "PC chair" },
+    { "name": "Dieter Fensel", "role": "General chair" },
+    { "name": "Katia Sycara", "role": "PC chair" },
+    { "name": "John Mylopoulos", "role": "PC chair" },
+    { "name": "James Hendler", "role": "General chair" },
+    { "name": "Ian Horrocks", "role": "PC chair" },
+    { "name": "Isabel Cruz", "role": "General chair" },
+    { "name": "Stefan Decker", "role": "General chair" },
+    { "name": "J\u00e8rome Euzenat", "role": "General chair" },
+    { "name": "Deborah McGuinness", "role": "General chair" }
+  ],
+  "accepted_papers": [
+    {
+      "title": "ISWC 2001",
+      "authors": [
+        "James Hendler",
+        "Ian Horrocks",
+        "Isabel Cruz",
+        "Stefan Decker",
+        "J\u00e8rome Euzenat",
+        "Deborah McGuinness"
+      ],
+      "url": "https://www.openresearch.org/wiki/ISWC_2001"
+    },
+    {
+      "title": "ISWC 2002",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2002"
+    },
+    {
+      "title": "ISWC 2003",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2003"
+    },
+    {
+      "title": "ISWC 2004",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2004"
+    },
+    {
+      "title": "ISWC 2005",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2005"
+    },
+    {
+      "title": "ISWC 2006",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2006"
+    },
+    {
+      "title": "ISWC 2007",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2007"
+    },
+    {
+      "title": "ISWC 2008",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2008"
+    },
+    {
+      "title": "ISWC 2009",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2009"
+    },
+    {
+      "title": "ISWC 2010",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2010"
+    },
+    {
+      "title": "ISWC 2011",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2011"
+    },
+    {
+      "title": "ISWC 2012",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2012"
+    },
+    {
+      "title": "ISWC 2013",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2013"
+    },
+    {
+      "title": "ISWC 2014",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2014"
+    },
+    {
+      "title": "ISWC 2015",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2015"
+    },
+    {
+      "title": "ISWC 2016",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2016"
+    },
+    {
+      "title": "ISWC 2017",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2017"
+    },
+    {
+      "title": "ISWC 2018",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2018"
+    },
+    {
+      "title": "ISWC 2019",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2019"
+    },
+    {
+      "title": "ISWC 2022",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2022"
+    },
+    {
+      "title": "ISWC 2025",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2025"
+    },
+    {
+      "title": "ISWC 2025",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2025"
+    },
+    {
+      "title": "ISWC 2022",
+      "authors": ["Claudia d\u2019Amato", "Aidan Hogan", "Ulrike Sattler"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2022"
+    },
+    {
+      "title": "ISWC 2020",
+      "authors": ["Lalana Kagal", "Jeff Z. Pan", "Valentina Tamma"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2020"
+    },
+    {
+      "title": "ISWC 2019",
+      "authors": ["Fabien Gandon", "Chiara Ghidini", "Olaf Hartig"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2019"
+    },
+    {
+      "title": "ISWC 2018",
+      "authors": ["Elena Simperl"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2018"
+    },
+    {
+      "title": "ISWC 2017",
+      "authors": ["Jeff Heflin", "Claudia d\u2019Amato", "Miriam Fernandez"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2017"
+    },
+    {
+      "title": "ISWC 2016",
+      "authors": ["Yolanda Gil", "Elena Simperl", "Paul Groth"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2016"
+    },
+    {
+      "title": "ISWC 2015",
+      "authors": ["Steffen Staab", "Marcelo Arenas", "Oscar Corcho"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2015"
+    },
+    {
+      "title": "ISWC 2014",
+      "authors": ["Carole Goble", "Peter Mika", "Tania Tudorache"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2014"
+    },
+    {
+      "title": "ISWC 2013",
+      "authors": [
+        "Chris Welty",
+        "Dimitrios Georgakopoulos",
+        "Harith Alani",
+        "Lalana Kagal"
+      ],
+      "url": "https://www.openresearch.org/wiki/ISWC_2013"
+    },
+    {
+      "title": "ISWC 2012",
+      "authors": ["Abraham Bernstein", "Jeff Heflin", "Tania Tudorache"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2012"
+    },
+    {
+      "title": "ISWC 2011",
+      "authors": ["Natasha Noy", "Lora Aroyo", "Chris Welty"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2011"
+    },
+    {
+      "title": "ISWC 2010",
+      "authors": ["Ian Horrocks", "Peter F. Patel-Schneider", "Yue Pan"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2010"
+    },
+    {
+      "title": "ISWC 2008",
+      "authors": ["Tim Finin", "Amit Sheth", "Steffen Staab"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2008"
+    },
+    {
+      "title": "ISWC 2009",
+      "authors": ["Enrico Motta", "Abraham Bernstein", "David Karger"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2009"
+    },
+    {
+      "title": "ISWC 2007",
+      "authors": ["Karl Aberer", "Key-Sun Choi", "Natasha Noy"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2007"
+    },
+    {
+      "title": "ISWC 2006",
+      "authors": ["Daniel Schwabe", "Isabel Cruz", "Stefan Decker"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2006"
+    },
+    {
+      "title": "ISWC 2005",
+      "authors": ["Mark A. Musen", "Yolanda Gil", "Enrico Motta"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2005"
+    },
+    {
+      "title": "ISWC 2004",
+      "authors": [
+        "Frank van Harmelen",
+        "Sheila McIlraith",
+        "Dimitris Plexousakis"
+      ],
+      "url": "https://www.openresearch.org/wiki/ISWC_2004"
+    },
+    {
+      "title": "ISWC 2003",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2003"
+    },
+    {
+      "title": "ISWC 2002",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2002"
+    },
+    {
+      "title": "ISWC 2001",
+      "authors": [
+        "James Hendler",
+        "Ian Horrocks",
+        "Isabel Cruz",
+        "Stefan Decker",
+        "J\u00e8rome Euzenat",
+        "Deborah McGuinness"
+      ],
+      "url": "https://www.openresearch.org/wiki/ISWC_2001"
+    },
+    {
+      "title": "ISWC 2004",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2004"
+    },
+    {
+      "title": "ISWC 2005",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2005"
+    },
+    {
+      "title": "ISWC 2006",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2006"
+    },
+    {
+      "title": "ISWC 2007",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2007"
+    },
+    {
+      "title": "ISWC 2008",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2008"
+    },
+    {
+      "title": "ISWC 2009",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2009"
+    },
+    {
+      "title": "ISWC 2010",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2010"
+    },
+    {
+      "title": "ISWC 2011",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2011"
+    },
+    {
+      "title": "ISWC 2012",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2012"
+    },
+    {
+      "title": "ISWC 2013",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2013"
+    },
+    {
+      "title": "ISWC 2014",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2014"
+    },
+    {
+      "title": "ISWC 2015",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2015"
+    },
+    {
+      "title": "ISWC 2016",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2016"
+    },
+    {
+      "title": "ISWC 2017",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2017"
+    },
+    {
+      "title": "ISWC 2018",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2018"
+    },
+    {
+      "title": "ISWC 2019",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2019"
+    },
+    {
+      "title": "ISWC 2022",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2022"
+    },
+    {
+      "title": "ISWC 2025",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2025"
+    },
+    {
+      "title": "ISWC 2022",
+      "authors": ["Claudia d\u2019Amato", "Aidan Hogan", "Ulrike Sattler"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2022"
+    },
+    {
+      "title": "ISWC 2020",
+      "authors": ["Lalana Kagal", "Jeff Z. Pan", "Valentina Tamma"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2020"
+    },
+    {
+      "title": "ISWC 2019",
+      "authors": ["Fabien Gandon", "Chiara Ghidini", "Olaf Hartig"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2019"
+    },
+    {
+      "title": "ISWC 2018",
+      "authors": ["Elena Simperl"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2018"
+    },
+    {
+      "title": "ISWC 2017",
+      "authors": ["Jeff Heflin", "Claudia d\u2019Amato", "Miriam Fernandez"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2017"
+    },
+    {
+      "title": "ISWC 2016",
+      "authors": ["Yolanda Gil", "Elena Simperl", "Paul Groth"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2016"
+    },
+    {
+      "title": "ISWC 2015",
+      "authors": ["Steffen Staab", "Marcelo Arenas", "Oscar Corcho"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2015"
+    },
+    {
+      "title": "ISWC 2014",
+      "authors": ["Carole Goble", "Peter Mika", "Tania Tudorache"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2014"
+    },
+    {
+      "title": "ISWC 2013",
+      "authors": [
+        "Chris Welty",
+        "Dimitrios Georgakopoulos",
+        "Harith Alani",
+        "Lalana Kagal"
+      ],
+      "url": "https://www.openresearch.org/wiki/ISWC_2013"
+    },
+    {
+      "title": "ISWC 2012",
+      "authors": ["Abraham Bernstein", "Jeff Heflin", "Tania Tudorache"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2012"
+    },
+    {
+      "title": "ISWC 2011",
+      "authors": ["Natasha Noy", "Lora Aroyo", "Chris Welty"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2011"
+    },
+    {
+      "title": "ISWC 2010",
+      "authors": ["Ian Horrocks", "Peter F. Patel-Schneider", "Yue Pan"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2010"
+    },
+    {
+      "title": "ISWC 2008",
+      "authors": ["Tim Finin", "Amit Sheth", "Steffen Staab"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2008"
+    },
+    {
+      "title": "ISWC 2009",
+      "authors": ["Enrico Motta", "Abraham Bernstein", "David Karger"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2009"
+    },
+    {
+      "title": "ISWC 2007",
+      "authors": ["Karl Aberer", "Key-Sun Choi", "Natasha Noy"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2007"
+    },
+    {
+      "title": "ISWC 2006",
+      "authors": ["Daniel Schwabe", "Isabel Cruz", "Stefan Decker"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2006"
+    },
+    {
+      "title": "ISWC 2005",
+      "authors": ["Mark A. Musen", "Yolanda Gil", "Enrico Motta"],
+      "url": "https://www.openresearch.org/wiki/ISWC_2005"
+    },
+    {
+      "title": "ISWC 2004",
+      "authors": [
+        "Frank van Harmelen",
+        "Sheila McIlraith",
+        "Dimitris Plexousakis"
+      ],
+      "url": "https://www.openresearch.org/wiki/ISWC_2004"
+    },
+    {
+      "title": "ISWC 2003",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2003"
+    },
+    {
+      "title": "ISWC 2002",
+      "authors": [],
+      "url": "https://www.openresearch.org/wiki/ISWC_2002"
+    },
+    {
+      "title": "ISWC 2001",
+      "authors": [
+        "James Hendler",
+        "Ian Horrocks",
+        "Isabel Cruz",
+        "Stefan Decker",
+        "J\u00e8rome Euzenat",
+        "Deborah McGuinness"
+      ],
+      "url": "https://www.openresearch.org/wiki/ISWC_2001"
+    }
+  ]
+}

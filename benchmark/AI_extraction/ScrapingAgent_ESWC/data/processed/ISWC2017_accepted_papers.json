@@ -1,0 +1,230 @@
+[
+  {
+    "title": "Semantics and Validation of Shapes Schemas for RDF",
+    "authors": [
+      "Iovka Boneva",
+      "Jose Emilio Labra Gayo",
+      "Eric Prud'Hommeaux"
+    ],
+    "url": "https://iswc2017.semanticweb.org/paper-117"
+  },
+  {
+    "title": "Automated Fine-grained Trust Assessment in Federated Knowledge Bases",
+    "authors": [
+      "Andreas Nolle",
+      "Melisachew Wudage Chekol",
+      "Christian Meilicke",
+      "German Nemiorvskij",
+      "Heiner Stuckenschmidt"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-119/index.html"
+  },
+  {
+    "title": "LDScript: a Linked Data Script Language",
+    "authors": [
+      "Olivier Corby",
+      "Catherine Faron-Zucker",
+      "Fabien Gandon"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-124/index.html"
+  },
+  {
+    "title": "Practical Update Management in Ontology-based Data Access",
+    "authors": [
+      "Giuseppe De Giacomo",
+      "Domenico Lembo",
+      "Xavier Oriol",
+      "Domenico Fabio Savo",
+      "Ernest Teniente"
+    ],
+    "url": "https://iswc2017.semanticweb.org/paper-131"
+  },
+  {
+    "title": "Blockchain Enabled Privacy Audit Logs",
+    "authors": [
+      "Andrew Sutton",
+      "Reza Samavi"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-141/index.html"
+  },
+  {
+    "title": "An extension of SPARQL for expressing preferences",
+    "authors": [
+      "Antonis Troumpoukis",
+      "Stasinos Konstantopoulos",
+      "Angelos Charalambidis"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-143/index.html"
+  },
+  {
+    "title": "Strider: A Hybrid Adaptive Distributed RDF Stream Processing Engine",
+    "authors": [
+      "Xiangnan Ren",
+      "Olivier Cur\u00e9"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-158/index.html"
+  },
+  {
+    "title": "VICKEY: Mining Conditional Keys on Knowledge Bases",
+    "authors": [
+      "Danai Symeonidou",
+      "Fabian M. Suchanek",
+      "Luis Gal\u00e1rraga",
+      "Nathalie Pernelle",
+      "Fatiha Sa\u00efs"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-161/index.html"
+  },
+  {
+    "title": "Infobox alignment in Wikipedia using Entity-Attribute Factor Graph",
+    "authors": [
+      "Yan Zhang",
+      "Thomas Paradis",
+      "Lei Hou",
+      "Juanzi Li"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-76/index.html"
+  },
+  {
+    "title": "Mining Hypotheses from Data in OWL: Advanced Evaluation and Complete Construction",
+    "authors": [
+      "Viachaslau Sazonau",
+      "Uli Sattler"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-82/index.html"
+  },
+  {
+    "title": "Language-agnostic Relation Extraction from Wikipedia Abstracts",
+    "authors": [
+      "Nicolas Heist",
+      "Heiko Paulheim"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-84/index.html"
+  },
+  {
+    "title": "Investigating learnability, user performance, and preferences of the path query language SemwidgQL compared to SPARQL",
+    "authors": [
+      "Timo Stegemann",
+      "J\u00fcrgen Ziegler"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-95/index.html"
+  },
+  {
+    "title": "Matching Web Tables with Knowledge Base Entities: From Entity Lookups to Entity Embeddings",
+    "authors": [
+      "Vasilis Efthymiou",
+      "Oktie Hassanzadeh",
+      "Mariano Rodr\u00edguez Muro",
+      "Vassilis Christophides"
+    ],
+    "url": "https://iswc2017.semanticweb.org/paper-98"
+  },
+  {
+    "title": "Computing Authoring Tests from Competency Questions: Experimental Validation",
+    "authors": [
+      "Matt Dennis",
+      "Kees Van Deemter",
+      "Daniele Dell'Aglio",
+      "Jeff Pan"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-99/index.html"
+  },
+  {
+    "title": "WIDOCO: A Wizard for Documenting Ontologies",
+    "authors": [
+      "Daniel Garijo"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-138/index.html"
+  },
+  {
+    "title": "A Corpus for Complex Question Answering over Knowledge Graphs",
+    "authors": [
+      "Priyansh Trivedi",
+      "Gaurav Maheshwari",
+      "Mohnish Dubey",
+      "Jens Lehmann"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-152/index.html"
+  },
+  {
+    "title": "How the Semantic Web Can Help",
+    "authors": [
+      "Fabien Chevalier",
+      "S\u00e9bastien Ferr\u00e9"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-476/index.html"
+  },
+  {
+    "title": "Semantic Terminology Management for Applications: Contextualized SKOS-XL",
+    "authors": [
+      "Andreas Thalhammer",
+      "Martin Romacker",
+      "Joachim Rupp"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-477/index.html"
+  },
+  {
+    "title": "Semantic Concept Discovery Over Event Data",
+    "authors": [
+      "Oktie Hassanzadeh",
+      "Shari Trewin",
+      "Alfio Massimiliano Gliozzo"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-478/index.html"
+  },
+  {
+    "title": "Using Lightweight Semantic Models to Assist Risk Management in a Large Enterprise",
+    "authors": [
+      "Shirin Sohrabi",
+      "Anton Riabov",
+      "Octavian Udrea",
+      "Fang Yuan"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-485/index.html"
+  },
+  {
+    "title": "Adopting Semantic Technologies in Public Health Documentation",
+    "authors": [
+      "Joffrey Decourselle",
+      "Fr\u00e9d\u00e9ric Riondet"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-488/index.html"
+  },
+  {
+    "title": "Supporting Springer Nature Editors by means of Semantic Technologies",
+    "authors": [
+      "Francesco Osborne",
+      "Angelo Antonio Salatino",
+      "Aliaksandr Birukou",
+      "Thiviyan Thanapalasingam",
+      "Enrico Motta"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-490/index.html"
+  },
+  {
+    "title": "data.world: A Platform for Global-Scale Semantic Publishing",
+    "authors": [
+      "Bryon Jacob",
+      "Dave Griffith",
+      "Triet Le"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-492/index.html"
+  },
+  {
+    "title": "Data integration and disintegration: Managing Springer Nature SciGraph with SHACL and OWL",
+    "authors": [
+      "Tony Hammond",
+      "Michele Pasin",
+      "Evangelos Theodoridis"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2017/iswc2017.semanticweb.org/paper-493/index.html"
+  },
+  {
+    "title": "FootballWhisper: Transfer Rumour Detection",
+    "authors": [
+      "Neil Ireson",
+      "Fabio Ciravegna"
+    ],
+    "url": "https://iswc2017.semanticweb.org/paper-495"
+  }
+]

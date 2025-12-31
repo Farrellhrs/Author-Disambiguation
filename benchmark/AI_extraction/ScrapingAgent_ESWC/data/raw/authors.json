@@ -1,0 +1,2138 @@
+[
+  {
+    "author_id": "-",
+    "name": "Dali Wang",
+    "affiliation": "Waseda University",
+    "co-authors": [
+      "J Guo",
+      "A Kasanski",
+      "R Chadda",
+      "WK Chan",
+      "\u4e09\u8f2a\u8cb4\u4fe1",
+      "JL Gaudiot",
+      "S Wang",
+      "P Brito",
+      "M Iwaihara",
+      "Q Chen",
+      "X Tang",
+      "TS Abdelrahman",
+      "Y Hua",
+      "OB Dali",
+      "W Zheng",
+      "Y Dacheng",
+      "W Wang",
+      "N Nakatani",
+      "P Bose",
+      "S Zhukov",
+      "B Chen",
+      "D Wang",
+      "D Marijan",
+      "H Zhu",
+      "M Liaaen"
+    ],
+    "candidates": [
+      {
+        "orcid": "0009-0006-7934-1626",
+        "name": "Dali",
+        "affiliation": [
+          "Waseda University"
+        ]
+      },
+      {
+        "orcid": "0000-0002-2696-3855",
+        "name": "yujia",
+        "affiliation": [
+          "Dali University",
+          "Yunnan Provincial Key Laboratory of Entomological Biopharmaceutical R&D, Dali, Yunnan, China"
+        ]
+      },
+      {
+        "orcid": "0009-0002-8840-9056",
+        "name": "Xue Qing",
+        "affiliation": [
+          "Dali University"
+        ]
+      },
+      {
+        "orcid": "0000-0002-3512-1203",
+        "name": "ning",
+        "affiliation": [
+          "Dali University"
+        ]
+      },
+      {
+        "orcid": "0000-0002-0757-0677",
+        "name": "jinyong",
+        "affiliation": [
+          "Chongqing Medical and Pharmaceutical College",
+          "College teacher qualification certificate",
+          "Dali University",
+          "Sichuan University"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "-",
+    "name": "Mizuho Iwaihara",
+    "affiliation": "Waseda University",
+    "co-authors": [
+      "J Huang",
+      "Q Wang",
+      "M IWAIHARA",
+      "P LI",
+      "M Iwaihara",
+      "S Wang",
+      "H Jun",
+      "Z Xu",
+      "L Yu",
+      "R Wang",
+      "J Li"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0001-6985-9671",
+        "name": "Mizuho",
+        "affiliation": [
+          "Waseda University"
+        ]
+      },
+      {
+        "orcid": "0009-0007-3751-6309",
+        "name": "Keisuke",
+        "affiliation": [
+          "Institute of Science Tokyo",
+          "Mizuho-DL Financial Technology Co., Ltd.",
+          "Mizuho-DL Financial Technology Co., Ltd.: Tokyo, JP",
+          "Seikei University",
+          "Stanford University",
+          "The Industrial Bank of Japan Co,. Ltd.",
+          "University of Tsukuba",
+          "Waseda University"
+        ]
+      },
+      {
+        "orcid": "0009-0009-8897-9770",
+        "name": "Yilun",
+        "affiliation": [
+          "Mizuho (Japan)",
+          "Waseda University"
+        ]
+      },
+      {
+        "orcid": "0000-0002-6018-8055",
+        "name": "Mizuho",
+        "affiliation": [
+          "Chuo University",
+          "Japan Society for the Promotion of Science",
+          "Kanagawa University",
+          "Meisei University",
+          "Ochanomizu University",
+          "Rikkyo University",
+          "Waseda University"
+        ]
+      },
+      {
+        "orcid": "0000-0002-1593-3175",
+        "name": "Mizuho",
+        "affiliation": [
+          "Waseda University"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "SkSl3NkAAAAJ",
+    "name": "Heiko Paulheim",
+    "affiliation": "University of Mannheim, Germany",
+    "co-authors": [
+      "",
+      "R Plendl",
+      "F Probst",
+      "J Portisch",
+      "S Helmstetter",
+      "P Ristoski",
+      "P Preisner",
+      "M Alam",
+      "D Ringler",
+      "H Paulheim",
+      "N Heist",
+      "S Hertling",
+      "D Oberle",
+      "A Grote",
+      "A Iana"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0003-4386-8195",
+        "name": "Heiko",
+        "affiliation": [
+          "University of Mannheim"
+        ]
+      },
+      {
+        "orcid": "0000-0002-2566-1919",
+        "name": "Heiko",
+        "affiliation": [
+          "Hochschule f\u00fcr Musik Karlsruhe",
+          "Popakademie Baden-W\u00fcrttemberg"
+        ]
+      },
+      {
+        "orcid": "0000-0001-9909-9255",
+        "name": "Heiko",
+        "affiliation": [
+          "Abdullah G\u00fcl \u00dcniversitesi",
+          "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg"
+        ]
+      },
+      {
+        "orcid": "0000-0002-6871-7388",
+        "name": "Heiko",
+        "affiliation": [
+          "American Association for Cancer Research",
+          "American Society of Clinical Oncology",
+          "American Society of Hematology",
+          "Beckman Research Institute, City of Hope",
+          "Big Ten Cancer Research Consortium (BTCRC)",
+          "Heidelberg University",
+          "Hoosier Cancer Research Network",
+          "Indiana University Melvin and Bren Simon Cancer Center",
+          "Johns Hopkins Hospital",
+          "Ludwig Maximilian University of Munich",
+          "Philipps-Universit\u00e4t Marburg Fachbereich Medizin",
+          "Saint Louis University",
+          "Stadtklinik Baden-Baden",
+          "University of Mannheim"
+        ]
+      },
+      {
+        "orcid": "0000-0001-5915-5283",
+        "name": "Heiko J.",
+        "affiliation": [
+          "Bielefeld University",
+          "German Society for Epidemiology",
+          "Ostfalia University of Applied Sciences",
+          "Robert Koch Institute",
+          "University of Applied Sciences and Arts University of Applied Sciences and Arts Hildesheim/Holzminden/Go\u0308ttingen",
+          "University of Kassel"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "7QWkt_QAAAAJ",
+    "name": "Julien Plu",
+    "affiliation": "LettrIA, Paris, France",
+    "co-authors": [
+      "A Gapin",
+      "P Lisena",
+      "AC Jr",
+      "E Trouillez",
+      "C Plu",
+      "OM Escobar",
+      "J Plu"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0002-7876-3441",
+        "name": "Julien",
+        "affiliation": []
+      },
+      {
+        "orcid": "0000-0001-6312-9184",
+        "name": "Rapha\u00eble",
+        "affiliation": [
+          "Sorbonne Universit\u00e9",
+          "Universit\u00e9 Sorbonne Nouvelle - Paris 3"
+        ]
+      },
+      {
+        "orcid": "0000-0002-5525-8370",
+        "name": "Julien",
+        "affiliation": [
+          "Chaire PcEn",
+          "Minist\u00e8re de la Culture",
+          "Universit\u00e9 Paris 1 Panth\u00e9on-Sorbonne UFR 02 \u00c9conomie"
+        ]
+      },
+      {
+        "orcid": "0009-0003-6394-907X",
+        "name": "Julien",
+        "affiliation": [
+          "Ecole normale superieure des techniques avanc\u00e9es",
+          "Forvia",
+          "Intersec",
+          "LaCie",
+          "Parrot (France)"
+        ]
+      },
+      {
+        "orcid": "0000-0001-5168-2441",
+        "name": "Julien",
+        "affiliation": [
+          "EPITA",
+          "NXP Semiconductors",
+          "Universit\u00e9 Paris Diderot",
+          "Universit\u00e9 Paris-Sud"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "7QWkt_QAAAAJ",
+    "name": "Oscar Moreno Escobar",
+    "affiliation": "LettrIA, Paris, France",
+    "co-authors": [
+      "A Gapin",
+      "P Lisena",
+      "E Trouillez",
+      "OM Escobar",
+      "J Plu"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0001-8576-6731",
+        "name": "Paloma",
+        "affiliation": [
+          "Sociedad Espa\u00f1ola de Musicologia",
+          "Soci\u00e9t\u00e9 des Hispanistes Fran\u00e7ais",
+          "Universit\u00e9 Catholique de Louvain",
+          "Universit\u00e9 Jean Moulin Lyon 3"
+        ]
+      },
+      {
+        "orcid": "0000-0001-5550-9144",
+        "name": "Oscar Geovanny",
+        "affiliation": [
+          "Asociaci\u00f3n Colombiana de Angiolog\u00eda y Cirug\u00eda Vascular",
+          "Complexo Hospitalario de Ourense",
+          "Hospital Clinic of Barcelona",
+          "Hospital Militar Central",
+          "Hospital Universitario San Ignacio",
+          "Pontificia Universidad Javeriana",
+          "Society for Vascular Surgery",
+          "Universidad Militar Nueva Granada",
+          "Universidad del Rosario"
+        ]
+      },
+      {
+        "orcid": "0000-0002-8349-9323",
+        "name": "Oscar",
+        "affiliation": [
+          "Universidade de Vigo",
+          "Universit\u00e9 Lumiere Lyon 2",
+          "Universit\u00e9 Lumi\u00e8re Lyon 2",
+          "Universit\u00e9 Paris 8",
+          "Universit\u00e9 de Franche-Comt\u00e9"
+        ]
+      },
+      {
+        "orcid": "0000-0002-3746-199X",
+        "name": "Oscar",
+        "affiliation": [
+          "Embassy of France in the United States",
+          "Harvard Medical School",
+          "Universit\u00e9 Paris-Sud",
+          "Universit\u00e9 Pierre et Marie Curie",
+          "\u00c9cole Polytechnique, Universit\u00e9 Paris-Saclay"
+        ]
+      },
+      {
+        "orcid": "0009-0000-3532-1929",
+        "name": "Oscar",
+        "affiliation": [
+          "Institut de Chimie Mol\u00e9culaire et des Mat\u00e9riaux d'Orsay",
+          "Universit\u00e9 Paris-Saclay"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "7QWkt_QAAAAJ",
+    "name": "Edouard Trouillez",
+    "affiliation": "LettrIA, Paris, France",
+    "co-authors": [
+      "A Gapin",
+      "P Lisena",
+      "E Trouillez",
+      "OM Escobar",
+      "J Plu"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0001-9509-4801",
+        "name": "Edouard",
+        "affiliation": [
+          "Centre d'histoire du XIXe siecle",
+          "Ecole normale sup\u00e9rieure",
+          "Gouvernement francais Ministere de l'education nationale",
+          "Institut Catholique de Paris",
+          "Sciences Po",
+          "Sorbonne Universit\u00e9",
+          "Universit\u00e9 Paris-Sorbonne",
+          "\u00c9cole Fran\u00e7aise de Rome"
+        ]
+      },
+      {
+        "orcid": "0009-0005-6262-8113",
+        "name": "Edouard",
+        "affiliation": [
+          "Sorbonne University",
+          "University of Paris-Saclay",
+          "Universit\u00e9 Paris Cit\u00e9"
+        ]
+      },
+      {
+        "orcid": "0000-0003-4747-9605",
+        "name": "Edouard",
+        "affiliation": [
+          "Agence Fran\u00e7aise de D\u00e9veloppement",
+          "Agro ParisTech",
+          "AgroParisTech \u00c9cole Nationale du G\u00e9nie Rural des Eaux et des For\u00eats",
+          "CentraleSup\u00e9lec",
+          "Institut de recherche pour le d\u00e9veloppement \u00cele-de-France"
+        ]
+      },
+      {
+        "orcid": "0000-0001-8891-0903",
+        "name": "Edouard",
+        "affiliation": [
+          "ESPCI Paris",
+          "Paris Dauphine University",
+          "Paris Nanterre University",
+          "Universit\u00e9 Paris Dauphine-PSL"
+        ]
+      },
+      {
+        "orcid": "0009-0002-2374-7281",
+        "name": "Despret",
+        "affiliation": [
+          "Droit et changement social",
+          "Ecole des officiers de la gendarmerie nationale",
+          "Gendarmerie Nationale",
+          "Institut des Hautes \u00c9tudes du Minist\u00e8re de l'Int\u00e9rieur",
+          "Institut national des analyses strat\u00e9giques et politiques - INASP",
+          "Nantes Universit\u00e9",
+          "Sorbonne Universit\u00e9",
+          "Universit\u00e9 Bretagne Sud - Campus Vannes",
+          "Universit\u00e9 catholique de l'ouest",
+          "Universit\u00e9 de Bretagne Occidentale",
+          "Universit\u00e9 de Lyon"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "7QWkt_QAAAAJ",
+    "name": "Axelle Gapin",
+    "affiliation": "LettrIA, Paris, France",
+    "co-authors": [
+      "A Gapin",
+      "P Lisena",
+      "E Trouillez",
+      "OM Escobar",
+      "J Plu"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0002-3238-6927",
+        "name": "axelle",
+        "affiliation": [
+          "French association for endometriosis patient",
+          "Institut Pasteur",
+          "Sorbonne Universit\u00e9 Campus Pierre et Marie Curie",
+          "University of Burgundy",
+          "World Endometriosis Research Foundation"
+        ]
+      },
+      {
+        "orcid": "0000-0003-0478-5071",
+        "name": "Axelle",
+        "affiliation": [
+          "Ecole des Hautes Etudes en Sciences Sociales",
+          "Minist\u00e8re de l'\u00c9ducation Nationale",
+          "SHMESP (Soci\u00e9t\u00e9 des Historiens M\u00e9di\u00e9vistes de l'Enseignement Sup\u00e9rieur Public (SHMESP)",
+          "Universit\u00e9 Paris-Nanterre UFR de sciences sociales et administratives",
+          "Universit\u00e9 de Reims Champagne-Ardenne"
+        ]
+      },
+      {
+        "orcid": "0000-0002-5590-3448",
+        "name": "MENU-BRANTHOMME",
+        "affiliation": [
+          "Agence R\u00e9gionale de Sant\u00e9 Ile-de-France",
+          "Universit\u00e9 Paris Descartes"
+        ]
+      },
+      {
+        "orcid": "0000-0001-6984-7363",
+        "name": "Axelle",
+        "affiliation": [
+          "Centre d'\u00c9tudes de l'Inde et de l'Asie du Sud",
+          "Universit\u00e9 Paris 1 Panth\u00e9on-Sorbonne"
+        ]
+      },
+      {
+        "orcid": "0000-0002-3777-7054",
+        "name": "Axelle",
+        "affiliation": [
+          "CY Cergy Paris Universit\u00e9"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "4PaN88cAAAAJ",
+    "name": "Pasquale Lisena",
+    "affiliation": "EURECOM, Sophia Antipolis, France",
+    "co-authors": [
+      "",
+      "R Troncy",
+      "C Cecconi",
+      "K Todorov",
+      "P Lisena",
+      "J Laaksonen",
+      "S Gottschalk",
+      "F Leresche",
+      "M Alam",
+      "T Ehrhart",
+      "M Acosta",
+      "H Paulheim",
+      "I Tiddi",
+      "O Hartig",
+      "L Steels",
+      "M Achichi"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0003-3094-5585",
+        "name": "Pasquale",
+        "affiliation": [
+          "EURECOM",
+          "Politecnico di Torino",
+          "Sorbonne University"
+        ]
+      },
+      {
+        "orcid": "0000-0001-9965-3893",
+        "name": "Flavio",
+        "affiliation": [
+          "Eurecom",
+          "Intel Corp",
+          "Sequans Communications (France)",
+          "Universit\u00e0 degli Studi di Roma La Sapienza",
+          "Universit\u00e9 Pierre et Marie Curie"
+        ]
+      },
+      {
+        "orcid": "0000-0002-4281-1683",
+        "name": "Mohamad",
+        "affiliation": [
+          "EURECOM",
+          "Lebanese University",
+          "NXP Semiconductors NV Toulouse",
+          "Sorbonne Universit\u00e9 Campus Pierre et Marie Curie",
+          "Thales SIX GTS"
+        ]
+      },
+      {
+        "orcid": "0009-0003-2311-2398",
+        "name": "Julien",
+        "affiliation": [
+          "EURECOM",
+          "Flexper",
+          "Founders Hub France",
+          "Orange (France)",
+          "Sorbonne Universit\u00e9"
+        ]
+      },
+      {
+        "orcid": "0000-0001-9356-7783",
+        "name": "Jakub",
+        "affiliation": [
+          "EURECOM",
+          "Zama (France)"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "WoKwu88AAAAJ",
+    "name": "Thibault Ehrhart",
+    "affiliation": "EURECOM, Sophia Antipolis, France",
+    "co-authors": [
+      "",
+      "R Troncy",
+      "A Gapin",
+      "P Lisena",
+      "G Rizzo",
+      "T Schleider",
+      "E Palumbo",
+      "O Ferret",
+      "T Ehrhart",
+      "E Trouillez",
+      "I Harrando",
+      "OM Escobar",
+      "J Plu",
+      "C Rudnik",
+      "D Teyssou",
+      "A Reboud"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0003-1377-8279",
+        "name": "Thibault",
+        "affiliation": [
+          "EURECOM"
+        ]
+      },
+      {
+        "orcid": "0000-0001-9965-3893",
+        "name": "Flavio",
+        "affiliation": [
+          "Eurecom",
+          "Intel Corp",
+          "Sequans Communications (France)",
+          "Universit\u00e0 degli Studi di Roma La Sapienza",
+          "Universit\u00e9 Pierre et Marie Curie"
+        ]
+      },
+      {
+        "orcid": "0000-0002-4281-1683",
+        "name": "Mohamad",
+        "affiliation": [
+          "EURECOM",
+          "Lebanese University",
+          "NXP Semiconductors NV Toulouse",
+          "Sorbonne Universit\u00e9 Campus Pierre et Marie Curie",
+          "Thales SIX GTS"
+        ]
+      },
+      {
+        "orcid": "0009-0003-2311-2398",
+        "name": "Julien",
+        "affiliation": [
+          "EURECOM",
+          "Flexper",
+          "Founders Hub France",
+          "Orange (France)",
+          "Sorbonne Universit\u00e9"
+        ]
+      },
+      {
+        "orcid": "0000-0001-9356-7783",
+        "name": "Jakub",
+        "affiliation": [
+          "EURECOM",
+          "Zama (France)"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "1pG7J3cAAAAJ",
+    "name": "Rapha\u00ebl Troncy",
+    "affiliation": "EURECOM, Sophia Antipolis, France",
+    "co-authors": [
+      "",
+      "ATS Fialho",
+      "R Troncy",
+      "C Bonnet",
+      "F Gandon",
+      "B Malocha",
+      "M Achichi",
+      "K Todorov",
+      "D Wilms",
+      "B Klotz",
+      "P Lisena",
+      "C Fredouille",
+      "I Harrando",
+      "A Giboin",
+      "B Stach",
+      "D Wang",
+      "Y Chabot",
+      "G Rizzo",
+      "L Tailhardat",
+      "E Palagi"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0003-0457-1436",
+        "name": "Rapha\u00ebl",
+        "affiliation": [
+          "EURECOM"
+        ]
+      },
+      {
+        "orcid": "0000-0001-9965-3893",
+        "name": "Flavio",
+        "affiliation": [
+          "Eurecom",
+          "Intel Corp",
+          "Sequans Communications (France)",
+          "Universit\u00e0 degli Studi di Roma La Sapienza",
+          "Universit\u00e9 Pierre et Marie Curie"
+        ]
+      },
+      {
+        "orcid": "0000-0002-4281-1683",
+        "name": "Mohamad",
+        "affiliation": [
+          "EURECOM",
+          "Lebanese University",
+          "NXP Semiconductors NV Toulouse",
+          "Sorbonne Universit\u00e9 Campus Pierre et Marie Curie",
+          "Thales SIX GTS"
+        ]
+      },
+      {
+        "orcid": "0009-0003-2311-2398",
+        "name": "Julien",
+        "affiliation": [
+          "EURECOM",
+          "Flexper",
+          "Founders Hub France",
+          "Orange (France)",
+          "Sorbonne Universit\u00e9"
+        ]
+      },
+      {
+        "orcid": "0000-0001-9356-7783",
+        "name": "Jakub",
+        "affiliation": [
+          "EURECOM",
+          "Zama (France)"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "uIoLeicAAAAJ",
+    "name": "Alex Clay",
+    "affiliation": "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom",
+    "co-authors": [
+      "AGU Mannheim",
+      "P Goddard",
+      "G Hamilton",
+      "E Jim\u00e9nez-Ruiz",
+      "F Bacci",
+      "D Melcher",
+      "S Wilson",
+      "A Clay",
+      "E Jim\u00c3\u0160nez-Ruiz",
+      "P Carruthers",
+      "P Madhyastha",
+      "G Hole",
+      "L Blackaby",
+      "VJ Bourne",
+      "P BAXTER"
+    ],
+    "candidates": [
+      {
+        "orcid": "0009-0004-8073-0624",
+        "name": "Hussein",
+        "affiliation": [
+          "Arab Physical Society (ArPS)",
+          "Independent Researcher",
+          "International Association for Bridge and Structural Engineering )IABSE(",
+          "International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE)",
+          "Iraqi Scientific Geotechnical Society (ISGS)",
+          "Iraqi Scientific Society for Concrete (ISSC)",
+          "University of Basrah"
+        ]
+      },
+      {
+        "orcid": "0000-0002-8880-6601",
+        "name": "Alistair",
+        "affiliation": [
+          "Auckland City Hospital",
+          "British Society of Skeletal Radiology",
+          "City St George's, University of London",
+          "Epsom and St Helier University Hospitals NHS Trust",
+          "General Medical Council",
+          "Great Ormond Street Hospital for Children NHS Foundation Trust",
+          "King's College London",
+          "Kingston Hospital NHS Trust",
+          "Lincoln County Hospital",
+          "National Health Service",
+          "Nottingham University Hospitals NHS Trust",
+          "Royal College of Radiologists",
+          "Royal College of Surgeons",
+          "Royal Marsden NHS Foundation Trust",
+          "St George\u2019s University Hospitals NHS Foundation Trust",
+          "The Royal Society of Medicine",
+          "United Lincolnshire Hospitals NHS Trust",
+          "University College London",
+          "University of Nottingham"
+        ]
+      },
+      {
+        "orcid": "0000-0002-1882-0248",
+        "name": "None",
+        "affiliation": [
+          "King's College London",
+          "Middlesex University",
+          "Open University",
+          "St. George's University of London",
+          "University College, University of Wales"
+        ]
+      },
+      {
+        "orcid": "0000-0001-5856-8406",
+        "name": "Pari Shams",
+        "affiliation": []
+      },
+      {
+        "orcid": "0009-0002-6127-1624",
+        "name": "Serena",
+        "affiliation": [
+          "City St George's University of London",
+          "General Medical Council",
+          "Great Ormond Street Hospital",
+          "Imperial College London",
+          "Royal College of Paediatrics and Child Health",
+          "Royal College of Pathologists",
+          "St George\u2019s University Hospitals NHS Foundation Trust",
+          "University College, London"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "uIoLeicAAAAJ",
+    "name": "Ernesto Jim\u00e9nez-Ruiz",
+    "affiliation": "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom",
+    "co-authors": [
+      "E Jim\u00e9nez-Ruiz",
+      "E Jim\u00c3\u0160nez-Ruiz",
+      "P Madhyastha",
+      "A Clay"
+    ],
+    "candidates": [
+      {
+        "orcid": "0009-0004-8073-0624",
+        "name": "Hussein",
+        "affiliation": [
+          "Arab Physical Society (ArPS)",
+          "Independent Researcher",
+          "International Association for Bridge and Structural Engineering )IABSE(",
+          "International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE)",
+          "Iraqi Scientific Geotechnical Society (ISGS)",
+          "Iraqi Scientific Society for Concrete (ISSC)",
+          "University of Basrah"
+        ]
+      },
+      {
+        "orcid": "0000-0002-8880-6601",
+        "name": "Alistair",
+        "affiliation": [
+          "Auckland City Hospital",
+          "British Society of Skeletal Radiology",
+          "City St George's, University of London",
+          "Epsom and St Helier University Hospitals NHS Trust",
+          "General Medical Council",
+          "Great Ormond Street Hospital for Children NHS Foundation Trust",
+          "King's College London",
+          "Kingston Hospital NHS Trust",
+          "Lincoln County Hospital",
+          "National Health Service",
+          "Nottingham University Hospitals NHS Trust",
+          "Royal College of Radiologists",
+          "Royal College of Surgeons",
+          "Royal Marsden NHS Foundation Trust",
+          "St George\u2019s University Hospitals NHS Foundation Trust",
+          "The Royal Society of Medicine",
+          "United Lincolnshire Hospitals NHS Trust",
+          "University College London",
+          "University of Nottingham"
+        ]
+      },
+      {
+        "orcid": "0000-0002-1882-0248",
+        "name": "None",
+        "affiliation": [
+          "King's College London",
+          "Middlesex University",
+          "Open University",
+          "St. George's University of London",
+          "University College, University of Wales"
+        ]
+      },
+      {
+        "orcid": "0000-0001-5856-8406",
+        "name": "Pari Shams",
+        "affiliation": []
+      },
+      {
+        "orcid": "0009-0002-6127-1624",
+        "name": "Serena",
+        "affiliation": [
+          "City St George's University of London",
+          "General Medical Council",
+          "Great Ormond Street Hospital",
+          "Imperial College London",
+          "Royal College of Paediatrics and Child Health",
+          "Royal College of Pathologists",
+          "St George\u2019s University Hospitals NHS Foundation Trust",
+          "University College, London"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "-",
+    "name": "Pranava Madhyastha",
+    "affiliation": "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom",
+    "co-authors": [
+      "",
+      "E Jim\u00e9nez-Ruiz",
+      "A Clay",
+      "E Jim\u00c3\u0160nez-Ruiz",
+      "P Madhyastha"
+    ],
+    "candidates": [
+      {
+        "orcid": "0009-0004-8073-0624",
+        "name": "Hussein",
+        "affiliation": [
+          "Arab Physical Society (ArPS)",
+          "Independent Researcher",
+          "International Association for Bridge and Structural Engineering )IABSE(",
+          "International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE)",
+          "Iraqi Scientific Geotechnical Society (ISGS)",
+          "Iraqi Scientific Society for Concrete (ISSC)",
+          "University of Basrah"
+        ]
+      },
+      {
+        "orcid": "0000-0002-4438-8161",
+        "name": "Pranava",
+        "affiliation": [
+          "City, University of London",
+          "Imperial College London",
+          "The Alan Turing Institute",
+          "Universitat Polit\u00e8cnica de Catalunya"
+        ]
+      },
+      {
+        "orcid": "0000-0002-8880-6601",
+        "name": "Alistair",
+        "affiliation": [
+          "Auckland City Hospital",
+          "British Society of Skeletal Radiology",
+          "City St George's, University of London",
+          "Epsom and St Helier University Hospitals NHS Trust",
+          "General Medical Council",
+          "Great Ormond Street Hospital for Children NHS Foundation Trust",
+          "King's College London",
+          "Kingston Hospital NHS Trust",
+          "Lincoln County Hospital",
+          "National Health Service",
+          "Nottingham University Hospitals NHS Trust",
+          "Royal College of Radiologists",
+          "Royal College of Surgeons",
+          "Royal Marsden NHS Foundation Trust",
+          "St George\u2019s University Hospitals NHS Foundation Trust",
+          "The Royal Society of Medicine",
+          "United Lincolnshire Hospitals NHS Trust",
+          "University College London",
+          "University of Nottingham"
+        ]
+      },
+      {
+        "orcid": "0000-0002-1882-0248",
+        "name": "None",
+        "affiliation": [
+          "King's College London",
+          "Middlesex University",
+          "Open University",
+          "St. George's University of London",
+          "University College, University of Wales"
+        ]
+      },
+      {
+        "orcid": "0000-0001-5856-8406",
+        "name": "Pari Shams",
+        "affiliation": []
+      }
+    ]
+  },
+  {
+    "author_id": "5Eu_ZSwAAAAJ",
+    "name": "Gaurav Negi",
+    "affiliation": "Insight Research Ireland Centre for Data Analytics, Data Science Institute, University of Galway",
+    "co-authors": [
+      "",
+      "JP McCrae",
+      "M Alam",
+      "A Gehlot",
+      "G Negi",
+      "A Lenci",
+      "A Tchechmedjiev",
+      "SH Manjunath",
+      "D Picca",
+      "T Fransen",
+      "R Singh",
+      "O Zayed",
+      "MY Kan",
+      "J Gracia",
+      "M Arcan",
+      "D Dalal",
+      "P Malik",
+      "V Hoste",
+      "S Jha",
+      "GS Negi",
+      "N Calzolari",
+      "D Pillai",
+      "S Suryawanshi",
+      "P Rani",
+      "P Buitelaar",
+      "OA Tunde",
+      "TO Ajayi"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0002-4872-0205",
+        "name": "Piyush",
+        "affiliation": [
+          "Indraprastha Institute of Information Technology",
+          "Insight Centre for Data Analytics, National University of Ireland Galway",
+          "National University of Ireland Galway",
+          "Tata Consultancy Services (TCS Innovation Labs)"
+        ]
+      },
+      {
+        "orcid": "0000-0002-7081-374X",
+        "name": "Vladimir",
+        "affiliation": [
+          "Insight Centre for Data Analytics",
+          "National University of Ireland Galway"
+        ]
+      },
+      {
+        "orcid": "0000-0002-1394-6386",
+        "name": "GHANSHYAM",
+        "affiliation": [
+          "LNM Institute of Information Technology",
+          "Ollscoil na Gaillimhe \u2013 University of Galway",
+          "Rajasthan Technical University",
+          "University of Galway"
+        ]
+      },
+      {
+        "orcid": "0000-0003-1874-3454",
+        "name": "Agust\u00edn",
+        "affiliation": []
+      },
+      {
+        "orcid": "0000-0002-2185-924X",
+        "name": "Fionn",
+        "affiliation": [
+          "Insight Centre for Data Analytics",
+          "Lua Health",
+          "MindDoc Health GmbH",
+          "National University of Ireland Galway",
+          "Ollscoil na Gaillimhe \u2013 University of Galway",
+          "University of Gothenburg / Chalmers University of Technology"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "nY_o0hMAAAAJ",
+    "name": "Atul Kr. Ojha",
+    "affiliation": "Insight Research Ireland Centre for Data Analytics, Data Science Institute, University of Galway",
+    "co-authors": [
+      "",
+      "J Ortega",
+      "M Negri",
+      "A Doyle",
+      "B Stearns",
+      "G Negi",
+      "K Goswami",
+      "O Dereza",
+      "M Constant",
+      "O Du\u0161ek",
+      "S Mukherjee",
+      "S Jp",
+      "VK Menon",
+      "VB Mititelu",
+      "AKR Ojha",
+      "AK Ojha",
+      "V Giouli",
+      "K Von Der Wense",
+      "J Niehues",
+      "R Sarkar",
+      "T Auti",
+      "J Mariano",
+      "S Jha",
+      "KP Soman",
+      "S Suryawanshi",
+      "P Rani",
+      "J Megaro"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0002-9800-9833",
+        "name": "Atul Kr.",
+        "affiliation": [
+          "Charles University",
+          "University of Galway"
+        ]
+      },
+      {
+        "orcid": "0000-0002-4872-0205",
+        "name": "Piyush",
+        "affiliation": [
+          "Indraprastha Institute of Information Technology",
+          "Insight Centre for Data Analytics, National University of Ireland Galway",
+          "National University of Ireland Galway",
+          "Tata Consultancy Services (TCS Innovation Labs)"
+        ]
+      },
+      {
+        "orcid": "0000-0002-7081-374X",
+        "name": "Vladimir",
+        "affiliation": [
+          "Insight Centre for Data Analytics",
+          "National University of Ireland Galway"
+        ]
+      },
+      {
+        "orcid": "0000-0002-1394-6386",
+        "name": "GHANSHYAM",
+        "affiliation": [
+          "LNM Institute of Information Technology",
+          "Ollscoil na Gaillimhe \u2013 University of Galway",
+          "Rajasthan Technical University",
+          "University of Galway"
+        ]
+      },
+      {
+        "orcid": "0000-0003-1874-3454",
+        "name": "Agust\u00edn",
+        "affiliation": []
+      }
+    ]
+  },
+  {
+    "author_id": "5Eu_ZSwAAAAJ",
+    "name": "Omnia Zayed",
+    "affiliation": "Insight Research Ireland Centre for Data Analytics, Data Science Institute, University of Galway",
+    "co-authors": [
+      "JP McCrae",
+      "J Bogue",
+      "O Zayed",
+      "D Pillai",
+      "A Gill",
+      "S Sultan",
+      "S Manjunath",
+      "R Zeeshan",
+      "G Negi",
+      "Y Acharya",
+      "P Buitelaar",
+      "SH Manjunath"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0002-4872-0205",
+        "name": "Piyush",
+        "affiliation": [
+          "Indraprastha Institute of Information Technology",
+          "Insight Centre for Data Analytics, National University of Ireland Galway",
+          "National University of Ireland Galway",
+          "Tata Consultancy Services (TCS Innovation Labs)"
+        ]
+      },
+      {
+        "orcid": "0000-0002-7081-374X",
+        "name": "Vladimir",
+        "affiliation": [
+          "Insight Centre for Data Analytics",
+          "National University of Ireland Galway"
+        ]
+      },
+      {
+        "orcid": "0000-0002-1394-6386",
+        "name": "GHANSHYAM",
+        "affiliation": [
+          "LNM Institute of Information Technology",
+          "Ollscoil na Gaillimhe \u2013 University of Galway",
+          "Rajasthan Technical University",
+          "University of Galway"
+        ]
+      },
+      {
+        "orcid": "0000-0003-1874-3454",
+        "name": "Agust\u00edn",
+        "affiliation": []
+      },
+      {
+        "orcid": "0000-0002-2185-924X",
+        "name": "Fionn",
+        "affiliation": [
+          "Insight Centre for Data Analytics",
+          "Lua Health",
+          "MindDoc Health GmbH",
+          "National University of Ireland Galway",
+          "Ollscoil na Gaillimhe \u2013 University of Galway",
+          "University of Gothenburg / Chalmers University of Technology"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "6oqGHuIAAAAJ",
+    "name": "Paul Buitelaar",
+    "affiliation": "Insight Research Ireland Centre for Data Analytics, Data Science Institute, University of Galway",
+    "co-authors": [
+      "",
+      "JP McCrae",
+      "PK Kumaresan",
+      "R Priyadharshini",
+      "S Negi",
+      "J Duggan",
+      "SH Manjunath",
+      "J McCrae",
+      "KK Ponnusamy",
+      "J Gracia",
+      "JM Barros",
+      "M Arcan",
+      "Jorge/Bond Gracia (Franci)",
+      "ID Wood",
+      "M Masoud",
+      "A Hatami",
+      "D Pillai",
+      "B Pereira",
+      "BR Chakravarthi",
+      "P Buitelaar"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0002-4872-0205",
+        "name": "Piyush",
+        "affiliation": [
+          "Indraprastha Institute of Information Technology",
+          "Insight Centre for Data Analytics, National University of Ireland Galway",
+          "National University of Ireland Galway",
+          "Tata Consultancy Services (TCS Innovation Labs)"
+        ]
+      },
+      {
+        "orcid": "0000-0002-7081-374X",
+        "name": "Vladimir",
+        "affiliation": [
+          "Insight Centre for Data Analytics",
+          "National University of Ireland Galway"
+        ]
+      },
+      {
+        "orcid": "0000-0002-1394-6386",
+        "name": "GHANSHYAM",
+        "affiliation": [
+          "LNM Institute of Information Technology",
+          "Ollscoil na Gaillimhe \u2013 University of Galway",
+          "Rajasthan Technical University",
+          "University of Galway"
+        ]
+      },
+      {
+        "orcid": "0000-0003-1874-3454",
+        "name": "Agust\u00edn",
+        "affiliation": []
+      },
+      {
+        "orcid": "0000-0002-2185-924X",
+        "name": "Fionn",
+        "affiliation": [
+          "Insight Centre for Data Analytics",
+          "Lua Health",
+          "MindDoc Health GmbH",
+          "National University of Ireland Galway",
+          "Ollscoil na Gaillimhe \u2013 University of Galway",
+          "University of Gothenburg / Chalmers University of Technology"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "-",
+    "name": "Daniil Dobriy",
+    "affiliation": "Vienna University of Economics and Business, Austria",
+    "co-authors": [
+      "",
+      "M Beno",
+      "D Dell'Aglio",
+      "R Alharbi",
+      "U Ahmed",
+      "L Kagal",
+      "C Di Bonaventura",
+      "R Pernisch",
+      "D Dobriy",
+      "E Ilkou",
+      "M Galletti",
+      "A Polleres",
+      "M Di Panfilo",
+      "W \u0141ajewska",
+      "A Bonifati"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0001-5242-302X",
+        "name": "Daniil",
+        "affiliation": [
+          "Knowledge Management Associates",
+          "Vienna University of Economics and Business"
+        ]
+      },
+      {
+        "orcid": "0000-0002-9435-6045",
+        "name": "Gerhard",
+        "affiliation": []
+      },
+      {
+        "orcid": "0009-0008-6883-9036",
+        "name": "Lisa-Maria",
+        "affiliation": [
+          "Vienna University of Economics and Business",
+          "ibw Austria \u2013 Reasearch and Development in VET"
+        ]
+      },
+      {
+        "orcid": "0000-0002-8654-3895",
+        "name": "Gerhard",
+        "affiliation": []
+      },
+      {
+        "orcid": "0000-0002-8608-4510",
+        "name": "Barbara",
+        "affiliation": [
+          "Academy of Commerce and Tourism (Chamber of Commerce)",
+          "BFI Tirol - Berufsf\u00f6rderungsinstitut",
+          "Food industry",
+          "Freelance translator",
+          "Karl-Franzens-Universit\u00e4t Graz",
+          "Marketing communication (food industry) / Loyalty management / Training programs organisation",
+          "RaumUmwelt Planungs-GmbH",
+          "UNIVERSITAS Austria. Berufsverband f\u00fcr Dolmetschen und \u00dcbersetzen",
+          "University of Natural Resources and Life Sciences, Vienna",
+          "University of Vienna",
+          "Universit\u00e0 Cattolica del Sacro Cuore",
+          "Universit\u00e0 per Stranieri di Perugia",
+          "Universit\u00e4t Innsbruck",
+          "Vienna University of Economics and Business"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "R-SmVOYAAAAJ",
+    "name": "Axel Polleres",
+    "affiliation": "Vienna University of Economics and Business, Austria",
+    "co-authors": [
+      "",
+      "M Beno",
+      "A Polleres",
+      "S Kirrane",
+      "I Celino",
+      "T Polzer",
+      "J Umbrich",
+      "D Dell'Aglio",
+      "K Figl",
+      "A Anjomshoaa",
+      "J Wachs",
+      "H Leo",
+      "H Schuster",
+      "M Bertl",
+      "R Pernisch",
+      "A Bonifati",
+      "S Ahmetaj",
+      "E Filtz",
+      "R David",
+      "M Ortiz",
+      "H Zeindlinger"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0001-5670-1146",
+        "name": "Axel",
+        "affiliation": [
+          "Technische Universit\u00e4t Wien",
+          "Vienna University of Economics and Business"
+        ]
+      },
+      {
+        "orcid": "0000-0002-2875-8759",
+        "name": "Axel",
+        "affiliation": [
+          "Institut f\u00fcr H\u00f6here Studien - Institute for Advanced Studies",
+          "Institut f\u00fcr H\u00f6here Studien - Institute for Advanced Studies (IHS)",
+          "University of East Anglia",
+          "University of Vienna"
+        ]
+      },
+      {
+        "orcid": "0009-0007-6125-0934",
+        "name": "Martina",
+        "affiliation": [
+          "Ludwig-Maximilians-Universit\u00e4t M\u00fcnchen",
+          "University of Vienna"
+        ]
+      },
+      {
+        "orcid": "0000-0002-9435-6045",
+        "name": "Gerhard",
+        "affiliation": []
+      },
+      {
+        "orcid": "0009-0008-6883-9036",
+        "name": "Lisa-Maria",
+        "affiliation": [
+          "Vienna University of Economics and Business",
+          "ibw Austria \u2013 Reasearch and Development in VET"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "2EE-YUsAAAAJ",
+    "name": "Jan-Christoph Kalo",
+    "affiliation": "University of Amsterdam",
+    "co-authors": [
+      "",
+      "L Krause",
+      "S Mennicke",
+      "S Guha",
+      "C Lofi",
+      "PR Peet",
+      "P Tassilo",
+      "K Jan-Christoph",
+      "P Groth",
+      "L Fichtel",
+      "G Anna-Lisa",
+      "WT Balke",
+      "SB Santamar\u00eda",
+      "SB Santamaria",
+      "P Ehler",
+      "F Polat",
+      "Y Xu",
+      "JZ Pan",
+      "S Razniewski",
+      "Y Zhou",
+      "M Cochez",
+      "S Singhania",
+      "RP Maseli",
+      "L Kong",
+      "JC Kalo",
+      "F Wei",
+      "B Kruit"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0002-5492-2292",
+        "name": "Jan-Christoph",
+        "affiliation": [
+          "Technische Universit\u00e4t Carolo Wilhelmina zu Braunschweig",
+          "Universiteit van Amsterdam",
+          "VU Amsterdam"
+        ]
+      },
+      {
+        "orcid": "0000-0001-9861-5916",
+        "name": "Christoph",
+        "affiliation": [
+          "AICA International",
+          "Berlin University of the Arts",
+          "Deutsche Gesellschaft f\u00fcr \u00c4sthetik",
+          "Stiftung Mercator",
+          "University of Cologne / Vrije Universiteit Amsterdam",
+          "University of Vienna",
+          "Universit\u00e4t zu K\u00f6ln",
+          "Vrije Universiteit Amsterdam",
+          "Zentralinstitut f\u00fcr Kunstgeschichte"
+        ]
+      },
+      {
+        "orcid": "0000-0002-5833-0526",
+        "name": "Christoph Maria",
+        "affiliation": [
+          "Business School Netherlands",
+          "Inholland University of Applied Science",
+          "Rotterdam University of Applied Science",
+          "Technische Universiteit Delft",
+          "Technische Universiteit Eindhoven",
+          "Universiteit van Amsterdam"
+        ]
+      },
+      {
+        "orcid": "0000-0003-4641-544X",
+        "name": "Beng\u00fc",
+        "affiliation": [
+          "The University of Edinburgh",
+          "University of Edinburgh"
+        ]
+      },
+      {
+        "orcid": "0000-0001-9787-3059",
+        "name": "Noel",
+        "affiliation": [
+          "The University of the South Pacific - Emalus Campus",
+          "University of Queensland",
+          "University of the South Pacific - Alafua Campus",
+          "Vanuatu Department of Industry"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "xiuGTq0AAAAJ",
+    "name": "Simon Razniewski",
+    "affiliation": "ScaDS.AI & TU Dresden",
+    "co-authors": [
+      "L Giordano",
+      "B Song",
+      "S Singhania",
+      "S Vahdati",
+      "G Weikum",
+      "P Vougiouklis",
+      "S Razniewski",
+      "TP Nguyen",
+      "K Amouzouvi",
+      "L Kaffee",
+      "E Rahm",
+      "K Zhang",
+      "M Hofer"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0002-5410-218X",
+        "name": "Simon",
+        "affiliation": [
+          "TUD Dresden University of Technology"
+        ]
+      },
+      {
+        "orcid": "0009-0009-9020-2186",
+        "name": "Aziz",
+        "affiliation": [
+          "ScaDS.AI",
+          "TU Dresden"
+        ]
+      },
+      {
+        "orcid": "0000-0002-5007-445X",
+        "name": "Jeronimo",
+        "affiliation": []
+      },
+      {
+        "orcid": "0000-0003-2549-7626",
+        "name": "Elias",
+        "affiliation": [
+          "ScaDS.AI",
+          "Technische Universit\u00e4t Dresden"
+        ]
+      },
+      {
+        "orcid": "0000-0003-3502-0872",
+        "name": "Christian",
+        "affiliation": [
+          "Cluster BMBF \u201c6G-life\u201d",
+          "DAAD ZUSE AI graduate school SECAI",
+          "EU Flagship HBP",
+          "Frontiers in Neuromorphic Engineering",
+          "IEEE European Conference on Circuit Theory and Design (ECCTD)",
+          "IEEE Technical Committee",
+          "Infineon Technologies (Germany)",
+          "TU Dresden",
+          "Technical University of Munich",
+          "Technische Universit\u00e4t Dresden",
+          "University of Baltimore",
+          "University of Zurich",
+          "federal German AI /big data center Scads.AI",
+          "the Cluster of Excellence Center for EXC 1056 \u201cAdvancing Electronics Dresden\u201d (cfaed)",
+          "\u201cCentre for Tactile Internet with Human-in-the-Loop\u201d (CeTI)"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "rKzOiMQAAAAJ",
+    "name": "Bohui Zhang",
+    "affiliation": "King\u2019s College London",
+    "co-authors": [
+      "X Xu",
+      "",
+      "B Zhang",
+      "X Chen",
+      "B Zheng",
+      "X Li",
+      "W Sonia",
+      "R Alharbi",
+      "K Schreiberhuber",
+      "HW Kot",
+      "I Reklos",
+      "E Koutsiana",
+      "Y Huang",
+      "A Mero\u00f1o-Pe\u00f1uela",
+      "AM Pe\u00f1uela",
+      "S Ouyang",
+      "Y He",
+      "Q Yang",
+      "E Simperl",
+      "Y Ye",
+      "X Zhao",
+      "VA Carriero",
+      "Y Zhao",
+      "Y Xue",
+      "N Jain",
+      "Y Lin",
+      "J Kim",
+      "J Xie",
+      "X Hu"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0001-5430-1624",
+        "name": "Bohui",
+        "affiliation": [
+          "King's College London"
+        ]
+      },
+      {
+        "orcid": "0000-0001-8217-5733",
+        "name": "Weicong",
+        "affiliation": [
+          "King\u2019s College London",
+          "University College London"
+        ]
+      },
+      {
+        "orcid": "0000-0001-6691-1139",
+        "name": "Hua",
+        "affiliation": [
+          "Institute of Genetic and Developmental Biology, Chinese Academy of Sciences",
+          "Nantong University",
+          "Northwest A and F University",
+          "University of Science and Technology of Anhui",
+          "Zhejiang University"
+        ]
+      },
+      {
+        "orcid": "0009-0008-4906-0131",
+        "name": "XIAOXU",
+        "affiliation": [
+          "Bond University",
+          "King's College London",
+          "National Health Commission of the People's Republic of China",
+          "Shenzhen (Nanshan) Concord College of Sino-Canada",
+          "Shenzhen International Foundation College"
+        ]
+      },
+      {
+        "orcid": "0000-0001-8342-5415",
+        "name": "Liao",
+        "affiliation": [
+          "Beijing Normal University",
+          "King\u2019s College London",
+          "SOAS University of London",
+          "University of Nottingham"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "PcCjgsgAAAAJ",
+    "name": "Tuan-Phong Nguyen",
+    "affiliation": "VNU University of Engineering and Technology",
+    "co-authors": [
+      "L Giordano",
+      "MD Vu",
+      "TP Nguyen",
+      "MT Pham",
+      "M M\u00fcller",
+      "DT Phong",
+      "Y Hu",
+      "H Le Xuan",
+      "G De Roeck",
+      "DT Tran",
+      "XH Phan",
+      "AC Le",
+      "S Razniewski",
+      "S Ghosh",
+      "DT Pham",
+      "TD Ho",
+      "TB Nguyen",
+      "D Le Van",
+      "QT Truong",
+      "XN Nguyen",
+      "TP Tran",
+      "XT Tran",
+      "QL Tran"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0002-1674-2741",
+        "name": "Tuan-Phong",
+        "affiliation": [
+          "Amazon",
+          "Max-Planck-Institut f\u00fcr Informatik",
+          "Universit\u00e4t des Saarlandes",
+          "Vietnam National University Hanoi",
+          "Vietnam National University, Hanoi"
+        ]
+      },
+      {
+        "orcid": "0000-0001-9613-6276",
+        "name": "thuan",
+        "affiliation": [
+          "Hoc vien Phong khong - Khong quan",
+          "VNU University of Engineering and Technology",
+          "VNU University of Science"
+        ]
+      },
+      {
+        "orcid": "0000-0002-4289-9785",
+        "name": "TUAN CANH",
+        "affiliation": [
+          "VNU University of Engineering and Technology Faculty of Engineering Physics and Nanotechnology"
+        ]
+      },
+      {
+        "orcid": "0000-0002-5645-1906",
+        "name": "Tuan Son",
+        "affiliation": [
+          "Griffith University - Gold Coast Campus",
+          "Institute of Technology",
+          "Institute of Weapons",
+          "Le Quy Don Technical University",
+          "VNU University of Economics and Business"
+        ]
+      },
+      {
+        "orcid": "0000-0003-2379-7107",
+        "name": "Tien Phong",
+        "affiliation": [
+          "Clarkson University",
+          "HCMC University of Technology, Vietnam National University Ho Chi Minh City (VNU HCM)",
+          "Nguyen Tat Thanh University",
+          "Rutgers The State University of New Jersey"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "HoHrh7wAAAAJ",
+    "name": "Edouard Albert-Roulhac",
+    "affiliation": "LAMA-WeST Lab",
+    "co-authors": [
+      "A Zouaq",
+      "E Albert-Roulhac"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0003-0909-9329",
+        "name": "Anita",
+        "affiliation": [
+          "BP Plc",
+          "Chartered Institute of Linguists",
+          "European Organization for Nuclear Research",
+          "London School of Economics and Political Science"
+        ]
+      },
+      {
+        "orcid": "0000-0002-7859-0077",
+        "name": "Dr. Lama",
+        "affiliation": [
+          "Addis Ababa University",
+          "Wollega University"
+        ]
+      },
+      {
+        "orcid": "0009-0001-1601-4082",
+        "name": "Kayla Roulhac",
+        "affiliation": [
+          "University of North Carolina at Chapel Hill"
+        ]
+      },
+      {
+        "orcid": "0000-0002-4459-3608",
+        "name": "C\u00e9dric",
+        "affiliation": []
+      },
+      {
+        "orcid": "0009-0005-6949-1842",
+        "name": "Caitlin Roulhac",
+        "affiliation": []
+      }
+    ]
+  },
+  {
+    "author_id": "q3_XEd4AAAAJ",
+    "name": "Amal Zouaq",
+    "affiliation": "LAMA-WeST Lab",
+    "co-authors": [
+      "M Moslemi",
+      "F Cuppens",
+      "A Zouaq",
+      "F Gosselin",
+      "N Radoev",
+      "M Gagnon",
+      "E Albert-Roulhac",
+      "S Reyd",
+      "L Font",
+      "PAKK Diallo",
+      "E Marchand",
+      "A Brissard"
+    ],
+    "candidates": [
+      {
+        "orcid": "0000-0002-4791-0752",
+        "name": "Amal",
+        "affiliation": []
+      },
+      {
+        "orcid": "0000-0002-7859-0077",
+        "name": "Dr. Lama",
+        "affiliation": [
+          "Addis Ababa University",
+          "Wollega University"
+        ]
+      },
+      {
+        "orcid": "0000-0002-5581-5202",
+        "name": "Karim",
+        "affiliation": []
+      },
+      {
+        "orcid": "0000-0002-6792-0675",
+        "name": "Nurul",
+        "affiliation": [
+          "Borneo Tarakan University",
+          "Universitas Borneo Tarakan"
+        ]
+      },
+      {
+        "orcid": "0000-0002-1126-1375",
+        "name": "Heni",
+        "affiliation": [
+          "Borneo Tarakan University",
+          "Universitas Gadjah Mada"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "uIoLeicAAAAJ",
+    "name": "Alex Clay",
+    "affiliation": "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom",
+    "co-authors": [
+      "AGU Mannheim",
+      "P Goddard",
+      "G Hamilton",
+      "E Jim\u00e9nez-Ruiz",
+      "F Bacci",
+      "D Melcher",
+      "S Wilson",
+      "A Clay",
+      "E Jim\u00c3\u0160nez-Ruiz",
+      "P Carruthers",
+      "P Madhyastha",
+      "G Hole",
+      "L Blackaby",
+      "VJ Bourne",
+      "P BAXTER"
+    ],
+    "candidates": [
+      {
+        "orcid": "0009-0004-8073-0624",
+        "name": "Hussein",
+        "affiliation": [
+          "Arab Physical Society (ArPS)",
+          "Independent Researcher",
+          "International Association for Bridge and Structural Engineering )IABSE(",
+          "International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE)",
+          "Iraqi Scientific Geotechnical Society (ISGS)",
+          "Iraqi Scientific Society for Concrete (ISSC)",
+          "University of Basrah"
+        ]
+      },
+      {
+        "orcid": "0000-0002-8880-6601",
+        "name": "Alistair",
+        "affiliation": [
+          "Auckland City Hospital",
+          "British Society of Skeletal Radiology",
+          "City St George's, University of London",
+          "Epsom and St Helier University Hospitals NHS Trust",
+          "General Medical Council",
+          "Great Ormond Street Hospital for Children NHS Foundation Trust",
+          "King's College London",
+          "Kingston Hospital NHS Trust",
+          "Lincoln County Hospital",
+          "National Health Service",
+          "Nottingham University Hospitals NHS Trust",
+          "Royal College of Radiologists",
+          "Royal College of Surgeons",
+          "Royal Marsden NHS Foundation Trust",
+          "St George\u2019s University Hospitals NHS Foundation Trust",
+          "The Royal Society of Medicine",
+          "United Lincolnshire Hospitals NHS Trust",
+          "University College London",
+          "University of Nottingham"
+        ]
+      },
+      {
+        "orcid": "0000-0002-1882-0248",
+        "name": "None",
+        "affiliation": [
+          "King's College London",
+          "Middlesex University",
+          "Open University",
+          "St. George's University of London",
+          "University College, University of Wales"
+        ]
+      },
+      {
+        "orcid": "0000-0001-5856-8406",
+        "name": "Pari Shams",
+        "affiliation": []
+      },
+      {
+        "orcid": "0009-0002-6127-1624",
+        "name": "Serena",
+        "affiliation": [
+          "City St George's University of London",
+          "General Medical Council",
+          "Great Ormond Street Hospital",
+          "Imperial College London",
+          "Royal College of Paediatrics and Child Health",
+          "Royal College of Pathologists",
+          "St George\u2019s University Hospitals NHS Foundation Trust",
+          "University College, London"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "uIoLeicAAAAJ",
+    "name": "Ernesto Jim\u00e9nez-Ruiz",
+    "affiliation": "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom",
+    "co-authors": [
+      "E Jim\u00e9nez-Ruiz",
+      "E Jim\u00c3\u0160nez-Ruiz",
+      "P Madhyastha",
+      "A Clay"
+    ],
+    "candidates": [
+      {
+        "orcid": "0009-0004-8073-0624",
+        "name": "Hussein",
+        "affiliation": [
+          "Arab Physical Society (ArPS)",
+          "Independent Researcher",
+          "International Association for Bridge and Structural Engineering )IABSE(",
+          "International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE)",
+          "Iraqi Scientific Geotechnical Society (ISGS)",
+          "Iraqi Scientific Society for Concrete (ISSC)",
+          "University of Basrah"
+        ]
+      },
+      {
+        "orcid": "0000-0002-8880-6601",
+        "name": "Alistair",
+        "affiliation": [
+          "Auckland City Hospital",
+          "British Society of Skeletal Radiology",
+          "City St George's, University of London",
+          "Epsom and St Helier University Hospitals NHS Trust",
+          "General Medical Council",
+          "Great Ormond Street Hospital for Children NHS Foundation Trust",
+          "King's College London",
+          "Kingston Hospital NHS Trust",
+          "Lincoln County Hospital",
+          "National Health Service",
+          "Nottingham University Hospitals NHS Trust",
+          "Royal College of Radiologists",
+          "Royal College of Surgeons",
+          "Royal Marsden NHS Foundation Trust",
+          "St George\u2019s University Hospitals NHS Foundation Trust",
+          "The Royal Society of Medicine",
+          "United Lincolnshire Hospitals NHS Trust",
+          "University College London",
+          "University of Nottingham"
+        ]
+      },
+      {
+        "orcid": "0000-0002-1882-0248",
+        "name": "None",
+        "affiliation": [
+          "King's College London",
+          "Middlesex University",
+          "Open University",
+          "St. George's University of London",
+          "University College, University of Wales"
+        ]
+      },
+      {
+        "orcid": "0000-0001-5856-8406",
+        "name": "Pari Shams",
+        "affiliation": []
+      },
+      {
+        "orcid": "0009-0002-6127-1624",
+        "name": "Serena",
+        "affiliation": [
+          "City St George's University of London",
+          "General Medical Council",
+          "Great Ormond Street Hospital",
+          "Imperial College London",
+          "Royal College of Paediatrics and Child Health",
+          "Royal College of Pathologists",
+          "St George\u2019s University Hospitals NHS Foundation Trust",
+          "University College, London"
+        ]
+      }
+    ]
+  },
+  {
+    "author_id": "-",
+    "name": "Pranava Madhyastha",
+    "affiliation": "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom",
+    "co-authors": [
+      "",
+      "E Jim\u00e9nez-Ruiz",
+      "A Clay",
+      "E Jim\u00c3\u0160nez-Ruiz",
+      "P Madhyastha"
+    ],
+    "candidates": [
+      {
+        "orcid": "0009-0004-8073-0624",
+        "name": "Hussein",
+        "affiliation": [
+          "Arab Physical Society (ArPS)",
+          "Independent Researcher",
+          "International Association for Bridge and Structural Engineering )IABSE(",
+          "International Society for Soil Mechanics and Geotechnical Engineering (ISSMGE)",
+          "Iraqi Scientific Geotechnical Society (ISGS)",
+          "Iraqi Scientific Society for Concrete (ISSC)",
+          "University of Basrah"
+        ]
+      },
+      {
+        "orcid": "0000-0002-4438-8161",
+        "name": "Pranava",
+        "affiliation": [
+          "City, University of London",
+          "Imperial College London",
+          "The Alan Turing Institute",
+          "Universitat Polit\u00e8cnica de Catalunya"
+        ]
+      },
+      {
+        "orcid": "0000-0002-8880-6601",
+        "name": "Alistair",
+        "affiliation": [
+          "Auckland City Hospital",
+          "British Society of Skeletal Radiology",
+          "City St George's, University of London",
+          "Epsom and St Helier University Hospitals NHS Trust",
+          "General Medical Council",
+          "Great Ormond Street Hospital for Children NHS Foundation Trust",
+          "King's College London",
+          "Kingston Hospital NHS Trust",
+          "Lincoln County Hospital",
+          "National Health Service",
+          "Nottingham University Hospitals NHS Trust",
+          "Royal College of Radiologists",
+          "Royal College of Surgeons",
+          "Royal Marsden NHS Foundation Trust",
+          "St George\u2019s University Hospitals NHS Foundation Trust",
+          "The Royal Society of Medicine",
+          "United Lincolnshire Hospitals NHS Trust",
+          "University College London",
+          "University of Nottingham"
+        ]
+      },
+      {
+        "orcid": "0000-0002-1882-0248",
+        "name": "None",
+        "affiliation": [
+          "King's College London",
+          "Middlesex University",
+          "Open University",
+          "St. George's University of London",
+          "University College, University of Wales"
+        ]
+      },
+      {
+        "orcid": "0000-0001-5856-8406",
+        "name": "Pari Shams",
+        "affiliation": []
+      }
+    ]
+  },
+  {
+    "author_id": "G-wG3xMAAAAJ",
+    "name": "Jingbo He",
+    "affiliation": "Technische Universit\u00e4t Dresden, Helmholtzstr. 10, 01069 Dresden, Germany",
+    "co-authors": [
+      "Q Lu",
+      "L Liu",
+      "J Pang",
+      "L Zhang",
+      "W Shi",
+      "S Huang",
+      "Y Yin",
+      "X Lu",
+      "X Sun",
+      "Y Yang"
+    ],
+    "candidates": [
+      {
+        "orcid": "0009-0000-3653-2840",
+        "name": "Jingbo",
+        "affiliation": [
+          "Technische Universit\u00e4t Dresden"
+        ]
+      },
+      {
+        "orcid": "0000-0003-1870-0729",
+        "name": "Matthias",
+        "affiliation": [
+          "Fraunhofer Society",
+          "IEEE Foundation",
+          "Technische Universit\u00e4t Chemnitz Fakult\u00e4t f\u00fcr Informatik",
+          "fieger consulting & software design"
+        ]
+      },
+      {
+        "orcid": "0000-0001-6772-8889",
+        "name": "Andrey",
+        "affiliation": [
+          "Technische Universit\u00e4t Dresden",
+          "Ufa State Aviation Technical University",
+          "University of Stuttgart"
+        ]
+      },
+      {
+        "orcid": "0000-0002-5710-6530",
+        "name": "Christian",
+        "affiliation": [
+          "Technische Universit\u00e4t Dresden"
+        ]
+      },
+      {
+        "orcid": "0000-0002-6997-794X",
+        "name": "Helmut",
+        "affiliation": [
+          "Carl-von-Ossietzky-Gymnasium",
+          "Institute for Water Management",
+          "Technische Universit\u00e4t Dresden",
+          "Technische Universit\u00e4t Dresden Fachrichtung Wasserwesen"
+        ]
+      }
+    ]
+  }
+]

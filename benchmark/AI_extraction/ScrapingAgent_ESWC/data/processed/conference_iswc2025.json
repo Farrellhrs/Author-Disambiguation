@@ -1,0 +1,664 @@
+{
+  "title": "ISWC 2025 \u2014 The 24th International Semantic Web Conference",
+  "location": "Nara, Japan \u2014 Nara Prefectural Convention Center",
+  "start_date": "2025-11-02",
+  "end_date": "2025-11-06",
+  "topics": ["Semantic Web", "Linked Data", "Semantic Technologies"],
+  "url": "https://iswc2025.semanticweb.org/#/",
+  "year": 2025,
+  "publisher": "ISWC (International Semantic Web Conference)",
+  "committees": [
+    { "name": "Frank van Harmelen", "role": "Conference Chair" },
+    { "name": "Sheila McIlraith", "role": "Program Chair" },
+    { "name": "Dimitris Plexousakis", "role": "Program Chair" },
+    {
+      "name": "Riichiro Mizoguchi",
+      "role": "Local Chair; Local Organizing Committee Chair (LOC Chair)"
+    },
+    { "name": "Vipul Kashyap", "role": "Tutorial Co-Chair" },
+    {
+      "name": "Takahira Yamaguchi",
+      "role": "Tutorial Co-Chair; Local Organizing Committee member"
+    },
+    { "name": "Natasha Noy", "role": "Workshop Chair" },
+    { "name": "Jeremy J. Carroll", "role": "Posters Chair" },
+    {
+      "name": "Stefan Decker",
+      "role": "Demos Chair; Program Committee member"
+    },
+    {
+      "name": "Steffen Staab",
+      "role": "Meta-data Chair; Program Committee member"
+    },
+    { "name": "Michel Klein", "role": "Semantic Web Challenge Co-Chair" },
+    { "name": "Ubbo Visser", "role": "Semantic Web Challenge Co-Chair" },
+    {
+      "name": "Jun-ichi Akahani",
+      "role": "Industrial Track Co-Chair; Local Organizing Committee member"
+    },
+    { "name": "Dean Allemang", "role": "Industrial Track Co-Chair" },
+    {
+      "name": "Akira Maeda",
+      "role": "Sponsor Co-Chair; Local Organizing Committee member"
+    },
+    {
+      "name": "Massimo Paolucci",
+      "role": "Sponsor Co-Chair; Program Committee member"
+    },
+    { "name": "York Sure", "role": "Sponsor Co-Chair" },
+    {
+      "name": "Hiroshi Tsuda",
+      "role": "Exhibition Chair; Local Organizing Committee member"
+    },
+    { "name": "Akiko Inaba", "role": "Publicity Chair" },
+    { "name": "Hamish Cunningham", "role": "Senior Program Committee member" },
+    { "name": "Oren Etzioni", "role": "Senior Program Committee member" },
+    { "name": "Jerome Euzenat", "role": "Senior Program Committee member" },
+    { "name": "Tim Finin", "role": "Senior Program Committee member" },
+    { "name": "Carole Goble", "role": "Senior Program Committee member" },
+    { "name": "Benjamin Grosof", "role": "Senior Program Committee member" },
+    { "name": "Alon Halevy", "role": "Senior Program Committee member" },
+    { "name": "Ian Horrocks", "role": "Senior Program Committee member" },
+    { "name": "Toru Ishida", "role": "Senior Program Committee member" },
+    { "name": "Boris Katz", "role": "Senior Program Committee member" },
+    { "name": "Craig Knoblock", "role": "Senior Program Committee member" },
+    { "name": "Nick Kushmerick", "role": "Senior Program Committee member" },
+    { "name": "Deborah McGuinness", "role": "Senior Program Committee member" },
+    { "name": "John Mylopoulos", "role": "Senior Program Committee member" },
+    { "name": "Wolfgang Nejdl", "role": "Senior Program Committee member" },
+    { "name": "Zbigniew Ras", "role": "Senior Program Committee member" },
+    { "name": "Michel Scholl", "role": "Senior Program Committee member" },
+    { "name": "Guus Schreiber", "role": "Senior Program Committee member" },
+    { "name": "Rudi Studer", "role": "Senior Program Committee member" },
+    { "name": "Katia Sycara", "role": "Senior Program Committee member" },
+    {
+      "name": "Hideaki Takeda",
+      "role": "Senior Program Committee member; Local Organizing Committee member"
+    },
+    { "name": "Karl Aberer", "role": "Program Committee member" },
+    { "name": "Bernd Amann", "role": "Program Committee member" },
+    { "name": "Jose Luis Ambite", "role": "Program Committee member" },
+    { "name": "Grigoris Antoniou", "role": "Program Committee member" },
+    { "name": "Jean Francois Baget", "role": "Program Committee member" },
+    { "name": "Sean Bechhofer", "role": "Program Committee member" },
+    { "name": "Zohra Bellahsene", "role": "Program Committee member" },
+    { "name": "Abraham Bernstein", "role": "Program Committee member" },
+    { "name": "Kalina Bontcheva", "role": "Program Committee member" },
+    { "name": "Paolo Bouquet", "role": "Program Committee member" },
+    { "name": "Jeffrey M. Bradshaw", "role": "Program Committee member" },
+    { "name": "Francois Bry", "role": "Program Committee member" },
+    { "name": "Mark Burstein", "role": "Program Committee member" },
+    { "name": "Diego Calvanese", "role": "Program Committee member" },
+    { "name": "Pierre-Antoine Champin", "role": "Program Committee member" },
+    { "name": "Vinay Chaudhri", "role": "Program Committee member" },
+    { "name": "Gregory Cobena", "role": "Program Committee member" },
+    {
+      "name": "Nigel Collier",
+      "role": "Program Committee member; Local Organizing Committee member"
+    },
+    { "name": "Oscar Corcho", "role": "Program Committee member" },
+    { "name": "Isabel Cruz", "role": "Program Committee member" },
+    { "name": "Hasan Davulcu", "role": "Program Committee member" },
+    { "name": "Mike Dean", "role": "Program Committee member" },
+    { "name": "Thierry Declerck", "role": "Program Committee member" },
+    { "name": "Grit Denker", "role": "Program Committee member" },
+    { "name": "Ian Dickinson", "role": "Program Committee member" },
+    { "name": "Ying Ding", "role": "Program Committee member" },
+    { "name": "An Hai Doan", "role": "Program Committee member" },
+    { "name": "John Domingue", "role": "Program Committee member" },
+    { "name": "Andreas Eberhart", "role": "Program Committee member" },
+    { "name": "Boi Faltings", "role": "Program Committee member" },
+    { "name": "Richard Fikes", "role": "Program Committee member" },
+    { "name": "Dana Florescu", "role": "Program Committee member" },
+    { "name": "Aldo Gangemi", "role": "Program Committee member" },
+    { "name": "Yolanda Gil", "role": "Program Committee member" },
+    { "name": "Fausto Giounchiglia", "role": "Program Committee member" },
+    { "name": "Asun Gomez-Perez", "role": "Program Committee member" },
+    { "name": "Marko Grobelnik", "role": "Program Committee member" },
+    { "name": "Michael Gruninger", "role": "Program Committee member" },
+    { "name": "Nicola Guarino", "role": "Program Committee member" },
+    { "name": "R Guha", "role": "Program Committee member" },
+    { "name": "Mohand Said Hacid", "role": "Program Committee member" },
+    { "name": "Wendy Hall", "role": "Program Committee member" },
+    { "name": "Jeff Heflin", "role": "Program Committee member" },
+    {
+      "name": "Masahiro Hori",
+      "role": "Program Committee member; Local Organizing Committee member"
+    },
+    { "name": "Herman ter Horst", "role": "Program Committee member" },
+    { "name": "Michael Huhns", "role": "Program Committee member" },
+    { "name": "Rick Hull", "role": "Program Committee member" },
+    { "name": "Jane Hunter", "role": "Program Committee member" },
+    { "name": "Zack Ives", "role": "Program Committee member" },
+    { "name": "Anupam Joshi", "role": "Program Committee member" },
+    { "name": "Subbarao Kambhampati", "role": "Program Committee member" },
+    { "name": "Roger (Buzz) King", "role": "Program Committee member" },
+    { "name": "David Kinny", "role": "Program Committee member" },
+    { "name": "Atanas Kiryakov", "role": "Program Committee member" },
+    {
+      "name": "Yasuhiko Kitamura",
+      "role": "Program Committee member; Local Organizing Committee member"
+    },
+    { "name": "Matthias Klusch", "role": "Program Committee member" },
+    { "name": "Manolis Koubarakis", "role": "Program Committee member" },
+    { "name": "Yannis Labrou", "role": "Program Committee member" },
+    { "name": "Ora Lassila", "role": "Program Committee member" },
+    { "name": "Thibaud Latour", "role": "Program Committee member" },
+    { "name": "Georg Lausen", "role": "Program Committee member" },
+    { "name": "Chen Li", "role": "Program Committee member" },
+    { "name": "Robert MacGregor", "role": "Program Committee member" },
+    { "name": "David Martin", "role": "Program Committee member" },
+    { "name": "Mihhail Matskin", "role": "Program Committee member" },
+    { "name": "Masaki Matsudaira", "role": "Program Committee member" },
+    { "name": "Diana Maynard", "role": "Program Committee member" },
+    { "name": "Brian McBride", "role": "Program Committee member" },
+    { "name": "Frank McCabe", "role": "Program Committee member" },
+    { "name": "Drew McDermott", "role": "Program Committee member" },
+    { "name": "Lucas McDowell", "role": "Program Committee member" },
+    { "name": "Sergey Melnik", "role": "Program Committee member" },
+    { "name": "Pavlos Moraitis", "role": "Program Committee member" },
+    { "name": "Mark Musen", "role": "Program Committee member" },
+    { "name": "Tim Oates", "role": "Program Committee member" },
+    { "name": "Bijan Parsia", "role": "Program Committee member" },
+    { "name": "Peter Patel-Schneider", "role": "Program Committee member" },
+    { "name": "Terry Payne", "role": "Program Committee member" },
+    { "name": "Paulo Pinheiro da Silva", "role": "Program Committee member" },
+    { "name": "Alan Rector", "role": "Program Committee member" },
+    { "name": "Chantal Reynaud", "role": "Program Committee member" },
+    { "name": "Mark Roantree", "role": "Program Committee member" },
+    { "name": "Marie-Christine Rousset", "role": "Program Committee member" },
+    { "name": "Henryk Rybinski", "role": "Program Committee member" },
+    { "name": "Norman Sadeh", "role": "Program Committee member" },
+    { "name": "Fereidoon Sadri", "role": "Program Committee member" },
+    { "name": "Ulrike Sattler", "role": "Program Committee member" },
+    { "name": "Nigel Shadbolt", "role": "Program Committee member" },
+    { "name": "Wolf Siberski", "role": "Program Committee member" },
+    { "name": "Michael Sintek", "role": "Program Committee member" },
+    { "name": "Andrzej Skowron", "role": "Program Committee member" },
+    { "name": "Lynn Andrea Stein", "role": "Program Committee member" },
+    { "name": "Heiner Stuckenschmidt", "role": "Program Committee member" },
+    { "name": "Gerd Stumme", "role": "Program Committee member" },
+    { "name": "Said Tabet", "role": "Program Committee member" },
+    { "name": "Val Tannen", "role": "Program Committee member" },
+    { "name": "Yannis Tzitzikas", "role": "Program Committee member" },
+    { "name": "Andrzej Uszok", "role": "Program Committee member" },
+    { "name": "Dan Vodislav", "role": "Program Committee member" },
+    { "name": "Christopher Welty", "role": "Program Committee member" },
+    { "name": "Kevin Wilkinson", "role": "Program Committee member" },
+    { "name": "Steve Willmott", "role": "Program Committee member" },
+    { "name": "Michael Wooldridge", "role": "Program Committee member" },
+    { "name": "Guizhen Yang", "role": "Program Committee member" },
+    { "name": "Yiyu Yao", "role": "Program Committee member" },
+    {
+      "name": "Ning Zhong",
+      "role": "Program Committee member; Local Organizing Committee member"
+    },
+    { "name": "Djamel Zighed", "role": "Program Committee member" },
+    {
+      "name": "Jun-ichi Akahani",
+      "role": "Local Organizing Committee member; Industrial Track Co-Chair"
+    },
+    { "name": "Kazuo Asakawa", "role": "Local Organizing Committee member" },
+    {
+      "name": "Nigel Collier",
+      "role": "Local Organizing Committee member; Program Committee member"
+    },
+    { "name": "Kiyoshi Hara", "role": "Local Organizing Committee member" },
+    { "name": "Koiti Hasida", "role": "Local Organizing Committee member" },
+    {
+      "name": "Tsukasa Hirashima",
+      "role": "Local Organizing Committee member"
+    },
+    {
+      "name": "Masahiro Hori",
+      "role": "Local Organizing Committee member; Program Committee member"
+    },
+    { "name": "Mitsuru Ikeda", "role": "Local Organizing Committee member" },
+    {
+      "name": "Toru Ishida",
+      "role": "Local Organizing Committee member; Senior Program Committee member"
+    },
+    { "name": "Noriaki Izumi", "role": "Local Organizing Committee member" },
+    { "name": "Akifumi Kambara", "role": "Local Organizing Committee member" },
+    {
+      "name": "Yasuhiko Kitamura",
+      "role": "Local Organizing Committee member; Program Committee member"
+    },
+    {
+      "name": "Yoshinobu Kitamura",
+      "role": "Local Organizing Committee member"
+    },
+    { "name": "Kiyoshi Kogure", "role": "Local Organizing Committee member" },
+    { "name": "Ken Kuriyama", "role": "Local Organizing Committee member" },
+    {
+      "name": "Akira Maeda",
+      "role": "Local Organizing Committee member; Sponsor Co-Chair"
+    },
+    { "name": "Katashi Nagao", "role": "Local Organizing Committee member" },
+    { "name": "Yukio Osawa", "role": "Local Organizing Committee member" },
+    { "name": "Nobuo Saitoh", "role": "Local Organizing Committee member" },
+    { "name": "Hideo Shimazu", "role": "Local Organizing Committee member" },
+    { "name": "Kazuo Sumita", "role": "Local Organizing Committee member" },
+    {
+      "name": "Hideaki Takeda",
+      "role": "Local Organizing Committee member; Senior Program Committee member"
+    },
+    {
+      "name": "Shinichiro Tanaka",
+      "role": "Local Organizing Committee member (Auditor)"
+    },
+    {
+      "name": "Hiroshi Tsuda",
+      "role": "Local Organizing Committee member; Exhibition Chair"
+    },
+    { "name": "Jun-ichi Tsujii", "role": "Local Organizing Committee member" },
+    {
+      "name": "Takahira Yamaguchi",
+      "role": "Local Organizing Committee member; Tutorial Co-Chair"
+    },
+    { "name": "Toshio Yokoi", "role": "Local Organizing Committee member" },
+    {
+      "name": "Ning Zhong",
+      "role": "Local Organizing Committee member; Program Committee member"
+    }
+  ],
+  "important_dates": [
+    { "name": "Conference dates", "date": "November 2-6, 2025" },
+    { "name": "Conference month mention", "date": "November 2025" },
+    { "name": "Copyright year", "date": "\u00a92025" }
+  ],
+  "papers_accepted": [
+    {
+      "title": "Towards Queryable Verifiable Credentials",
+      "authors": [
+        "Shang Ferheng Karim",
+        "Aisha Kelifa",
+        "Amanda Marie Hols\u00e6ter Kj\u00e6r",
+        "Shanshan Jiang",
+        "Sondre S\u00f8rb\u00f8",
+        "Dumitru Roman"
+      ],
+      "url": "https://iswc2025.semanticweb.org/#/program/acceptedpapers#D21"
+    },
+    {
+      "title": "Decentralized based Generative AI Framework with Solid",
+      "authors": [
+        "Ahmad Cahyono Adi",
+        "Dhea Anggita",
+        "Kabul Kurniawan"
+      ],
+      "url": "https://iswc2025.semanticweb.org/#/program/acceptedpapers#D22"
+    },
+    {
+      "title": "LOAMA: Low-code ODRL Access Management Application",
+      "authors": [
+        "Wout Slabbinck",
+        "Lennert De Rouck",
+        "Joachim Van Herwegen",
+        "Wouter Termont",
+        "Beatriz Esteves",
+        "Ruben Verborgh"
+      ],
+      "url": "https://iswc2025.semanticweb.org/#/program/acceptedpapers#D23"
+    },
+    {
+      "title": "SynSem-Align (Demo): Ontology-Driven KG Extraction via Syntactic Candidate Mining and Paraphrase-Based Equivalence Filtering",
+      "authors": [
+        "Rikuto Sasaki",
+        "Masahito Yasui",
+        "Kazuhiro Takeuchi"
+      ],
+      "url": "https://iswc2025.semanticweb.org/#/program/acceptedpapers#D24"
+    },
+    {
+      "title": "Attributes, Taxonomies and Semantic alignment for Automated Research Software Classification",
+      "authors": [
+        "Jenifer Tabita Ciuciu-Kiss"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Viewsari: Enabling New Perspectives on the Renaissance with a Knowledge Graph of Giorgio Vasari\u2019s The Lives",
+      "authors": [
+        "Sarah Rebecca Ondraszek"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Large Language Models as Assistants for Ontology Engineering",
+      "authors": [
+        "Javad Saeedizade"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Towards Provable Provenance and Privacy-Preserving Queries in Decentralised Data Architectures",
+      "authors": [
+        "Jesse Wright"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Extracting problem-solving knowledge from LLMs with reasoning abilities",
+      "authors": [
+        "Maxime Haurel"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Quality Without Borders: A Modular Approach to Unified Knowledge Graph Assessment",
+      "authors": [
+        "Gabriele Tuozzo"
+      ],
+      "url": ""
+    },
+    {
+      "title": "A Knowledge-Guided Hybrid Learning Framework for Semantic Constraint Integration in Time Series Models",
+      "authors": [
+        "Simon Burbach"
+      ],
+      "url": ""
+    },
+    {
+      "title": "SLAi: Symbolic Language for Artificial Intelligence Systems",
+      "authors": [
+        "Alexis Ellis"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Enhancing Recommendation Systems Using Large Language Models and Personalized Knowledge Graphs",
+      "authors": [
+        "Fernando Spadea"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Open Knowledge Extraction from Dialogue Using In-Context Learning",
+      "authors": [
+        "Kelsey Rook"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Examining the Representation of Uncertainty in Knowledge Graphs for Copolymer Chemistry",
+      "authors": [
+        "Sarah T. Bachinger"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Formalizing Repairs for Wikidata Constraint Violations: A Taxonomy and Empirical Analysis",
+      "authors": [
+        "Nicolas Ferranti",
+        "Axel Polleres",
+        "Dayane Guimaraes",
+        "Jairo Souza"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Beyond Manual Labels: Unsupervised Graph-Based Explanations for Error Analysis in Image Classifiers",
+      "authors": [
+        "Youmna Ismaeil",
+        "Jan Hendrik Metzen",
+        "Trung-Kien Tran",
+        "Hendrik Blockeel",
+        "Daria Stepanova"
+      ],
+      "url": ""
+    },
+    {
+      "title": "GLIDE: Knowledge Graph Linking using Distance-Aware Embeddings",
+      "authors": [
+        "Alexander Becker",
+        "Axel-Cyrille Ngonga Ngomo",
+        "Mohamed Ahmed Sherif"
+      ],
+      "url": ""
+    },
+    {
+      "title": "CompoST: A Benchmark for Analyzing the Ability of LLMs To Compositionally Interpret Questions in a QALD Setting",
+      "authors": [
+        "David Maria Schmidt",
+        "Raoul Schubert",
+        "Philipp Cimiano"
+      ],
+      "url": ""
+    },
+    {
+      "title": "HealthEQKG: A Knowledge Graph and Data Model for Health Equity Research",
+      "authors": [
+        "Evgeny Kharlamov"
+      ],
+      "url": ""
+    },
+    {
+      "title": "A Domain Ontology for Ishikawa Diagrams to Enhance Root Cause Analysis",
+      "authors": [
+        "Navapat Nananukul",
+        "Mayank Kejriwal"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Co-creating an Ontology of Online Gender-Based Harms: An Interdisciplinary Perspective",
+      "authors": [
+        "Christian Fleiner",
+        "Duo Yang",
+        "Simon Vandevelde",
+        "Joost Vennekens"
+      ],
+      "url": ""
+    },
+    {
+      "title": "COTTAS: Columnar Triple Table Storage for Efficient and Compressed RDF Management",
+      "authors": [
+        "Miriam Fernandez",
+        "Alba Catalina Morales Tirado",
+        "Angel Pavon-Perez",
+        "Keely Duddin",
+        "Min Zhang",
+        "Ksenia Bakina",
+        "Arosha Bandara",
+        "Rose Capdevila",
+        "Lisa Lazard",
+        "Olga Jurasz"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Benchmarking Knowledge Editing using Logical Rules",
+      "authors": [
+        "Juli\u00e1n Arenas-Guerrero",
+        "Sebasti\u00e1n Ferrada"
+      ],
+      "url": ""
+    },
+    {
+      "title": "SSBD Ontology: A Two-Tier Approach for Interoperable Bioimaging Metadata",
+      "authors": [
+        "Tatiana Moteu Ngoli",
+        "N'Dah Jean Kouagou",
+        "Hamada Zahera",
+        "Axel-Cyrille Ngonga Ngomo"
+      ],
+      "url": ""
+    },
+    {
+      "title": "From Legal Texts to Structured Knowledge: A Comprehensive Pipeline for Legal Text Summarization",
+      "authors": [
+        "Yuki Yamagata",
+        "Koji Kyoda",
+        "Hiroya Itoga",
+        "Emi Fujisawa",
+        "Shuichi Onami"
+      ],
+      "url": ""
+    },
+    {
+      "title": "SHACL Dashboard: Analyzing Data Quality Reports over Large-Scale Knowledge Graphs",
+      "authors": [
+        "Ahmad Sakor",
+        "Kuldeep Singh",
+        "Maria-Esther Vidal"
+      ],
+      "url": ""
+    },
+    {
+      "title": "MontoFlow \u2013 A Maritime Ontology Framework for Modeling Ship Sensory Systems",
+      "authors": [
+        "Johannes M\u00e4kelburg",
+        "Zenon Zacouris",
+        "Jin Ke",
+        "Maribel Acosta"
+      ],
+      "url": ""
+    },
+    {
+      "title": "MammoTab 25: A Large-Scale Dataset for Semantic Table Interpretation -- Training, Testing, and Detecting Weaknesses",
+      "authors": [
+        "Pavle Ivanovic",
+        "Simon Burbach",
+        "Maria Maleshkova"
+      ],
+      "url": ""
+    },
+    {
+      "title": "GeoOutageKG: A Multimodal Geospatiotemporal Knowledge Graph for Multiresolution Power Outage Analysis",
+      "authors": [
+        "Marco Cremaschi",
+        "Federico Belotti",
+        "Jennifer D'Souza",
+        "Matteo Palmonari"
+      ],
+      "url": ""
+    },
+    {
+      "title": "gpuRDF2vec -- Scalable RDF2Vec using GPUs",
+      "authors": [
+        "Ethan Frakes",
+        "Yinghui Wu",
+        "Roger French",
+        "Mengjie Li"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Are LLMs Really Knowledgeable for Knowledge Graph Completion?",
+      "authors": [
+        "Martin B\u00f6ckling",
+        "Heiko Paulheim"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Tackling the Write-to-Read Web of Data with Trustflows",
+      "authors": [
+        "Masanobu Usuda",
+        "Norio Yamagata",
+        "Shoichiro Kobayashi",
+        "Tatsuya Shindo",
+        "Yuki Yamada",
+        "Hiroshi Yamagata"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Aligning ESG Controversy Data with International Guidelines through Semi-Automatic Ontology Construction",
+      "authors": [
+        "Ben De Meester",
+        "Julian Andr\u00e9s Rojas",
+        "Femke Ongenae",
+        "Pieter Colpaert",
+        "Ruben Verborgh"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Jelly-Patch: a Fast Format for Recording Changes in RDF Datasets",
+      "authors": [
+        "Tsuyoshi Iwata",
+        "Guillaume Comte",
+        "Melissa Flores",
+        "Ryoma Kondo",
+        "Ryohei Hisano"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Bio-KGvec2go: Serving up-to-date Dynamic Biomedical Knowledge Graph Embeddings",
+      "authors": [
+        "Piotr Sowi\u0144ski",
+        "Kacper Grzymkowski",
+        "Anastasiya Danilenka"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Constraint-Aware Ontology Engineering for Information Extraction from Financial Contracts",
+      "authors": [
+        "Hamid Ahmad",
+        "Heiko Paulheim",
+        "Rita T. Sousa"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Prompt Compression for Dialog Navigation with Need-Oriented Environmental Knowledge Base and Large Language Models",
+      "authors": [
+        "Ryoma Kondo",
+        "Shamik Kundu",
+        "Muneaki Imai",
+        "Kyosuke Tomoda",
+        "Yuki Takazawa",
+        "Ryohei Hisano"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Interpreting User Needs with LLMs-based Conversational Agents and Knowledge Graphs: An Earth Observation Use Case",
+      "authors": [
+        "Hiroaki Shimoma",
+        "Sudesna Chakraborty",
+        "Takeshi Morita"
+      ],
+      "url": ""
+    },
+    {
+      "title": "TyRaL: End-to-End Document-level Relation Extraction via Type-Constrained Rule Learning",
+      "authors": [
+        "Antoine Dupuy",
+        "Nathalie Aussenac-Gilles",
+        "Christophe Baehr",
+        "Cassia Trojahn"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Human-Friendly Explanation for Ontology-based Concept Similarity: Design and Development",
+      "authors": [
+        "Mierzhati Alimu",
+        "Xiaowang Zhang",
+        "Chaochao Du"
+      ],
+      "url": ""
+    },
+    {
+      "title": "JSimELHExplainer: A Robust JAVA Library for Explainable Semantic Similarity for ELH Description Logic Ontology",
+      "authors": [
+        "Watanee Jearanaiwongkul",
+        "Teeradaj Racharak"
+      ],
+      "url": ""
+    },
+    {
+      "title": "Learned Indexing for Efficient Querying on Knowledge Graphs",
+      "authors": [
+        "Teeradaj Racharak",
+        "Watanee Jearanaiwongkul"
+      ],
+      "url": ""
+    }
+  ]
+}

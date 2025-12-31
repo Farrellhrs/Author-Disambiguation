@@ -1,0 +1,106 @@
+[
+  {
+    "name": "Workshop dates",
+    "date": "2014-10-19 to 2014-10-20"
+  },
+  {
+    "name": "Conference dates",
+    "date": "2014-10-19 to 2014-10-23"
+  },
+  {
+    "name": "Research Track Abstract Submission",
+    "date": "2014-05-01"
+  },
+  {
+    "name": "Research Track Full Paper Submission",
+    "date": "2014-05-09"
+  },
+  {
+    "name": "Research Track Full Paper Submission (Extended)",
+    "date": "2014-05-12"
+  },
+  {
+    "name": "Research Track Notification",
+    "date": "2014-07-03"
+  },
+  {
+    "name": "In-Use Track Abstract Submission",
+    "date": "2014-05-01"
+  },
+  {
+    "name": "In-Use Track Full Paper Submission",
+    "date": "2014-05-09"
+  },
+  {
+    "name": "In-Use Track Full Paper Submission (Extended)",
+    "date": "2014-05-12"
+  },
+  {
+    "name": "In-Use Track Notification",
+    "date": "2014-07-03"
+  },
+  {
+    "name": "Industry Track Abstract Submission",
+    "date": "2014-07-10"
+  },
+  {
+    "name": "Industry Track Notification",
+    "date": "2014-07-31"
+  },
+  {
+    "name": "Replication, Benchmark, Data and Software Track Abstract Submission",
+    "date": "2014-05-01"
+  },
+  {
+    "name": "Replication, Benchmark, Data and Software Track Full Paper Submission",
+    "date": "2014-05-09"
+  },
+  {
+    "name": "Replication, Benchmark, Data and Software Track Full Paper Submission (Extended)",
+    "date": "2014-05-12"
+  },
+  {
+    "name": "Replication, Benchmark, Data and Software Track Notification",
+    "date": "2014-07-03"
+  },
+  {
+    "name": "Workshop Proposals Submission",
+    "date": "2014-03-19"
+  },
+  {
+    "name": "Workshop Proposals Notification",
+    "date": "2014-04-16"
+  },
+  {
+    "name": "Tutorial Proposals Submission",
+    "date": "2014-04-23"
+  },
+  {
+    "name": "Tutorial Proposals Notification",
+    "date": "2014-05-21"
+  },
+  {
+    "name": "Poster and Demo Proposals Submission",
+    "date": "2014-07-10"
+  },
+  {
+    "name": "Poster and Demo Proposals Submission (Extended)",
+    "date": "2014-07-17"
+  },
+  {
+    "name": "Poster and Demo Proposals Notification",
+    "date": "2014-07-31"
+  },
+  {
+    "name": "Poster and Demo Proposals Notification (Extended)",
+    "date": "2014-08-07"
+  },
+  {
+    "name": "Doctoral Consortium Papers Submission",
+    "date": "2014-05-30"
+  },
+  {
+    "name": "Doctoral Consortium Papers Notification",
+    "date": "2014-07-08"
+  }
+]

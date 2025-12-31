@@ -1,0 +1,628 @@
+[
+    {
+        "title": "2025 IEEE Conference on AgriFood Electronics (CAFE)",
+        "location": "Montevideo, Uruguay (Venue: Universidad Cat\u00f3lica del Uruguay)",
+        "start_date": "8 October 2025",
+        "end_date": "10 October 2025",
+        "topics": [
+            "Precision agriculture",
+            "RFID and traceability in agribusiness",
+            "Climate change and global warming",
+            "Smart livestock farming",
+            "Food safety and processing",
+            "Sustainable and smart agro-systems",
+            "Sensors and sensor technologies",
+            "Internet of Things (IoT) and edge computing",
+            "Edge AI",
+            "Artificial intelligence and image processing",
+            "RFID technology",
+            "Embedded systems",
+            "Robotics and automation",
+            "Renewable energy technology in agriculture"
+        ],
+        "url": "https://2025.ieee-cafe.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE CASS) / IEEE",
+        "submission_date": "23 June 2025",
+        "organizers": [
+            "Alfredo Arnaud (General Chair)",
+            "Joel Gak (Program/Technical Chair)",
+            "Universidad Cat\u00f3lica del Uruguay",
+            "IEEE Circuits and Systems Society (CASS)"
+        ]
+    },
+    {
+        "title": "2025 IEEE Asia Pacific Conference on Circuits and Systems (APCCAS 2025)",
+        "location": "Busan, South Korea (Venue: Busan Exhibition & Convention Center - BEXCO; description also mentions Paradise Hotel, Busan)",
+        "start_date": "12 October 2025",
+        "end_date": "15 October 2025",
+        "topics": [
+            "Next-Generation Circuits and Systems",
+            "Semiconductor / Silicon technologies",
+            "Intelligent applications (AI/ML for circuits and systems)",
+            "Theory, design and implementation of circuits and systems",
+            "Computer-aided design of circuits",
+            "Signal processing and systems",
+            "Technical paper presentations and exhibitions",
+            "Interdisciplinary applications of circuits and systems"
+        ],
+        "url": "http://apccas2025.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE CASS) / IEEE",
+        "submission_date": "11 Jul 2025",
+        "organizers": [
+            "Kyung Ki Kim (General Chair)",
+            "IEEE Circuits and Systems Society (Organizer/Sponsor)",
+            "Conference Catalysts, LLC (site created/maintained by)"
+        ]
+    },
+    {
+        "title": "2025 IFIP/IEEE 33rd International Conference on Very Large Scale Integration (VLSI-SoC)",
+        "location": "Puerto Varas, Chile",
+        "start_date": "2025-10-12",
+        "end_date": "2025-10-15",
+        "topics": [
+            "Very Large Scale Integration (VLSI)",
+            "System-on-Chip (SoC)"
+        ],
+        "url": "https://asic-chile.cl/vlsisoc/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE CASS)",
+        "submission_date": "2025-06-14 (Extended)",
+        "organizers": [
+            "Victor Grimblatt (General Chair)",
+            "Pierre-Emmanuel Gaillardon (General Chair)",
+            "Ricardo Reis (Program/Technical Chair)",
+            "Patrick Groeneveld (Program/Technical Chair)",
+            "IFIP TC 10 WG 10.5",
+            "IEEE CASS",
+            "IEEE CEDA",
+            "ACM SIGDA"
+        ]
+    },
+    {
+        "title": "2025 22nd International SoC Design Conference",
+        "location": "Paradise Hotel Busan, Busan, South Korea",
+        "start_date": "15 October 2025",
+        "end_date": "18 October 2025",
+        "topics": [
+            "Analog and digital circuit and system design",
+            "Theory",
+            "Simulation",
+            "Modeling",
+            "Experimental implementations and experiences",
+            "Emerging technologies in the system-on-a-chip (SoC) area",
+            "Semiconductor circuits and systems"
+        ],
+        "url": "https://isocc.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE CASS)",
+        "submission_date": "18 July 2025 (Extended)",
+        "organizers": [
+            "Yong Sin Kim (General Chair)",
+            "Minkyu Je (Program/Technical Chair)",
+            "Kea-Tiong (Samuel) Tang (Program/Technical Chair)"
+        ]
+    },
+    {
+        "title": "2025 IEEE Biomedical Circuits and Systems Conference",
+        "location": "Abu Dhabi, UAE",
+        "start_date": "16 October 2025",
+        "end_date": "18 October 2025",
+        "topics": [
+            "Medicine",
+            "Life sciences",
+            "Physical sciences",
+            "Engineering",
+            "Medical devices",
+            "Healthcare systems",
+            "Circuits and systems engineering",
+            "Interdisciplinary biomedical research and development"
+        ],
+        "url": "https://2025.ieee-biocas.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE)",
+        "submission_date": "6 Jun 2025",
+        "organizers": [
+            "Mohamad Sawan",
+            "Ibrahim (Abe) Elfadel",
+            "Pedram Mohseni",
+            "Pamela Abshire",
+            "Zhihua Wang",
+            "Mohamed Atef"
+        ]
+    },
+    {
+        "title": "2025 IEEE/ACM International Conference On Computer Aided Design",
+        "location": "Munich, Germany",
+        "start_date": "2025-10-26",
+        "end_date": "2025-10-30",
+        "topics": [
+            "Electronic Design Automation (EDA)",
+            "Device-level CAD",
+            "Circuit-level CAD",
+            "System-level CAD",
+            "Post-CMOS design",
+            "Computer-aided design"
+        ],
+        "url": "https://2025.iccad.com/",
+        "year": 2025,
+        "publisher": "IEEE and ACM",
+        "submission_date": "2025-04-14",
+        "organizers": [
+            "Robert Wille (General Chair)",
+            "Deming Chen (Program/Technical Chair)",
+            "IEEE",
+            "ACM",
+            "IEEE Circuits and Systems Society"
+        ]
+    },
+    {
+        "title": "2025 IEEE International Symposium on Integrated Circuits and Systems (ISICAS 2025)",
+        "location": "Hyatt Regency, Qingdao, China",
+        "start_date": "2025-10-26",
+        "end_date": "2025-10-27",
+        "topics": [
+            "Advances in Integrated Circuits and Systems (Bridging the Gap between Design and Implementation)",
+            "Integrated circuits",
+            "Integrated systems",
+            "IC design",
+            "Circuit implementation",
+            "Circuit theory and analysis",
+            "Special-issue submissions / journal collaborations (TCAS-I, TCAS-II, TVLSI, TCASAI)"
+        ],
+        "url": "https://2025.ieee-isicas.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE CASS)",
+        "submission_date": "6 Mar 2025 (Extended)",
+        "organizers": [
+            "Yongfu Li",
+            "Weisheng Zhao",
+            "Mohamad Sawan"
+        ]
+    },
+    {
+        "title": "2025 IEEE Nordic Circuits and Systems Conference (NorCAS 2025)",
+        "location": "Riga, Latvia",
+        "start_date": "2025-10-28",
+        "end_date": "2025-10-29",
+        "topics": [
+            "electronics design",
+            "complex digital systems",
+            "advanced analog circuits",
+            "mixed-mode (mixed-signal) circuits",
+            "system-on-chip (SoC)",
+            "circuits and systems"
+        ],
+        "url": "https://events.tuni.fi/norcas/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE CASS)",
+        "submission_date": "2025-08-15",
+        "organizers": [
+            "Jari Nurmi",
+            "Dmitrijs Piku\u013cins"
+        ]
+    },
+    {
+        "title": "2025 IEEE Workshop on Signal Processing Systems (SiPS)",
+        "location": "Kowloon, Hong Kong (The Hong Kong Polytechnic University)",
+        "start_date": "1 November 2025",
+        "end_date": "4 November 2025",
+        "topics": [
+            "Design of signal processing systems",
+            "Implementation of signal processing systems",
+            "Application of signal processing systems",
+            "Architecture and design methods for signal processing systems",
+            "Current and future R&D challenges in academia and industry related to signal processing systems"
+        ],
+        "url": "https://events.polyu.edu.hk/sips2025/home",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE)",
+        "submission_date": "30 Jun 2025",
+        "organizers": [
+            "Wei Liu (General Chair)",
+            "Brian Telfer (General Chair)",
+            "Xinmiao Zhang (Program/Technical Chair)",
+            "Rodrigo C. de Lamare (Program/Technical Chair)"
+        ]
+    },
+    {
+        "title": "2025 IEEE 32nd International Conference on Electronics Circuits and Systems (ICECS 2025)",
+        "location": "Marrakech, Morocco",
+        "start_date": "2025-11-17",
+        "end_date": "2025-11-19",
+        "topics": [
+            "Electronics",
+            "Circuits",
+            "Systems",
+            "Circuit theory",
+            "Circuit analysis",
+            "Computer-aided design (CAD)",
+            "Design of circuits and systems",
+            "Implementation of circuits",
+            "Signal processing applications"
+        ],
+        "url": "https://ieee-icecs2025.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE)",
+        "submission_date": "2025-06-30",
+        "organizers": [
+            "Mohamed Tabaa",
+            "Mohamad Sawan",
+            "Ahmed Madian",
+            "Edoardo Bonizzoni",
+            "Fabrice Monteiro",
+            "IEEE Circuits and Systems Society"
+        ]
+    },
+    {
+        "title": "2025 International Conference on Visual Communications and Image Processing",
+        "location": "Klagenfurt, Austria (Das Seepark W\u00f6rthersee Resort)",
+        "start_date": "1 December 2025",
+        "end_date": "4 December 2025",
+        "topics": [
+            "Visual communications",
+            "Image processing",
+            "Visual signal processing",
+            "Visual communications and processing applications",
+            "New technology frontiers and use cases in visual signal processing and communication"
+        ],
+        "url": "https://vcip2025.itec.aau.at/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society / IEEE",
+        "submission_date": "21 Jul 2025 (Extended)",
+        "organizers": [
+            "Lu Yu",
+            "Shan Liu",
+            "Christian Timmerer",
+            "Hadi Amirpour",
+            "Fernando Peirera",
+            "Carla Pagliari"
+        ]
+    },
+    {
+        "title": "2025 International Conference on Microelectronics (ICM 2025)",
+        "location": "Cairo, Egypt",
+        "start_date": "14 December 2025",
+        "end_date": "17 December 2025",
+        "topics": [],
+        "url": "https://www.ieee-icm.org/index.html",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE CASS)",
+        "submission_date": "29 Sep 2025",
+        "organizers": [
+            "Ahmed Madian",
+            "Mohamad Sawan",
+            "Adnan Harb",
+            "Abdallah Kassem",
+            "Fouad Hajj Hassan"
+        ]
+    },
+    {
+        "title": "2026 IEEE 31st Asia and South Pacific Design Automation Conference",
+        "location": "Lantau, Hong Kong",
+        "start_date": "19 January 2026",
+        "end_date": "22 January 2026",
+        "topics": [
+            "Electronic Design Automation (EDA)",
+            "VLSI and systems",
+            "LSI design",
+            "Design automation",
+            "Technical papers and tutorials",
+            "Designers' Forum (design case studies)"
+        ],
+        "url": "https://www.aspdac.com/",
+        "year": 2026,
+        "publisher": "IEEE Circuits and Systems Society (IEEE)",
+        "submission_date": "4 Jul 2025",
+        "organizers": [
+            "Tsung-Yi Ho (General Chair)",
+            "Takashi Sato (Program/Technical Chair)",
+            "IEEE Circuits and Systems Society"
+        ]
+    },
+    {
+        "title": "2025 IEEE International Symposium on Circuits and Systems",
+        "location": "London, UK",
+        "start_date": "2025-05-25",
+        "end_date": "2025-05-28",
+        "topics": [
+            "Technology Disruption and Society (theme)",
+            "Theory of circuits and systems",
+            "Design of circuits and systems",
+            "Implementation of circuits and systems",
+            "Technical conference sessions",
+            "Poster sessions",
+            "Live demonstration sessions"
+        ],
+        "url": "https://2025.ieee-iscas.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE)",
+        "submission_date": "2024-10-28",
+        "organizers": [
+            "Izzet Kale",
+            "Andreas Demosthenous",
+            "Alison Burdett"
+        ]
+    },
+    {
+        "title": "2025 38th SBC/SBMicro/IEEE Symposium on Integrated Circuits and Systems Design",
+        "location": "Manaus, Amazonas, Brazil",
+        "start_date": "2025-08-25",
+        "end_date": "2025-08-29",
+        "topics": [
+            "Integrated circuits and systems design",
+            "Test of integrated circuits and systems",
+            "Electronic design automation (EDA)",
+            "Design and test methodologies"
+        ],
+        "url": "https://ieee-cas.org/event/conference/2025-38th-sbcsbmicroieee-symposium-integrated-circuits-and-systems-design",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE CASS)",
+        "submission_date": "2025-04-28",
+        "organizers": [
+            "Ricardo Reis",
+            "Edgard L.O. Silva",
+            "Cristina Meinhardt",
+            "Gracieli Posser"
+        ]
+    },
+    {
+        "title": "2025 IEEE European Solid-State Electronics Research Conference (ESSERC)",
+        "location": "Munich, Germany",
+        "start_date": "8 September 2025",
+        "end_date": "11 September 2025",
+        "topics": [
+            "Solid-state devices",
+            "Solid-state circuits",
+            "Device-and-circuit joint topics",
+            "Semiconductor technology",
+            "System-on-chip (SoC) design",
+            "IC design",
+            "Semiconductor fabrication / industry (e.g., \"Fabs in Europe\")",
+            "Focus sessions on special topics of devices and circuits",
+            "Tutorials and workshops"
+        ],
+        "url": "https://www.esserc2025.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE)",
+        "submission_date": "4 Apr 2025",
+        "organizers": [
+            "Christoph Kutter (General Chair)",
+            "Maurits Ortmanns (Program/Technical Chair)",
+            "ESSERC Steering Committee",
+            "Technical University of Munich (host/venue)"
+        ]
+    },
+    {
+        "title": "2025 20th International Conference on PhD Research in Microelectronics and Electronics",
+        "location": "Taormina, Italy (Hotel Caparena)",
+        "start_date": "21 September 2025",
+        "end_date": "24 September 2025",
+        "topics": [
+            "Microelectronics",
+            "Electronics",
+            "PhD research in microelectronics and electronics",
+            "Circuit theory and analysis",
+            "Computer-aided design (CAD) of circuits",
+            "Implementation of circuits and systems",
+            "Signal processing"
+        ],
+        "url": "https://prime-conference.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE CASS) / IEEE",
+        "submission_date": "24 Apr 2025 (Extended)",
+        "organizers": [
+            "Salvatore Pennisi",
+            "Alfio Dario Grasso",
+            "Gianluca Giustolisi",
+            "Marcel Runge",
+            "Elisabetta Moisello"
+        ]
+    },
+    {
+        "title": "2025 Embedded Systems Week",
+        "location": "Taipei, Taiwan",
+        "start_date": "2025-09-28",
+        "end_date": "2025-10-03",
+        "topics": [
+            "Hardware design for embedded systems",
+            "Software design for embedded systems",
+            "Intelligent and connected computing systems",
+            "Embedded systems research and development",
+            "CASES (conference)",
+            "CODES+ISSS (conference)",
+            "EMSOFT (conference)",
+            "MEMOCODE (symposium)",
+            "Workshops",
+            "Tutorials",
+            "Education classes"
+        ],
+        "url": "https://esweek.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE CASS)",
+        "submission_date": "2025-03-23",
+        "organizers": [
+            "Tei-Wei Kuo",
+            "Andy Pimentel",
+            "Jeronimo Castrillon",
+            "Christophe Dubach",
+            "Prabhat Mishra",
+            "Paul Bogdan",
+            "Martina Maggio",
+            "Borzoo Bonakdarpour"
+        ]
+    },
+    {
+        "title": "2025 38th IEEE International System-on-Chip Conference (SOCC 2025)",
+        "location": "Dubai, U.A.E.",
+        "start_date": "29 September 2025",
+        "end_date": "1 October 2025",
+        "topics": [
+            "SoC architectures",
+            "System-level design",
+            "Logic and circuit design",
+            "Process technology",
+            "Test and verification",
+            "Design tools",
+            "Application scenarios",
+            "System-on-Chip (SoC) devices",
+            "System-in-Package (SiP) devices",
+            "Digital, analog, optical, RF and MEMS integration",
+            "Chiplet integration and packaging",
+            "Storage and memory",
+            "Security",
+            "Reliability",
+            "Power management",
+            "On-chip and off-chip communication",
+            "AI-based edge devices and accelerators",
+            "Emerging applications (communication, entertainment, medical, smart mobility)"
+        ],
+        "url": "https://www.ieee-socc.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE CASS)",
+        "submission_date": "12 May 2025",
+        "organizers": [
+            "Magdy Bayoumi (General Chair)",
+            "Fatma Taher (General Chair)",
+            "Hussain Al Ahmad (General Chair)",
+            "Kasem Khalil (Program/Technical Chair)",
+            "Husameldin Mukhtar (Program/Technical Chair)",
+            "Li Zhang (Program/Technical Chair)"
+        ]
+    },
+    {
+        "title": "2025 IEEE Conference on AgriFood Electronics (CAFE)",
+        "location": "Montevideo, Uruguay (Universidad Cat\u00f3lica del Uruguay)",
+        "start_date": "2025-10-08",
+        "end_date": "2025-10-10",
+        "topics": [
+            "precision agriculture",
+            "RFID and traceability within the agribusiness",
+            "climate change and global warming (resilience/mitigation)",
+            "smart livestock farming",
+            "food safety & processing",
+            "sustainable & smart agro-systems",
+            "sensors / sensor technologies",
+            "IoT & edge computing",
+            "edge AI",
+            "AI & image processing",
+            "RFID technology",
+            "embedded systems",
+            "robotics & automation / modern robotics",
+            "renewable energy technology in agriculture"
+        ],
+        "url": "https://2025.ieee-cafe.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE CASS) / IEEE",
+        "submission_date": "2025-06-23 (Extended)",
+        "organizers": [
+            "Alfredo Arnaud (General Chair)",
+            "Joel Gak (Program/Technical Chair)",
+            "Universidad Cat\u00f3lica del Uruguay (Venue / Local host)",
+            "IEEE Circuits and Systems Society (Organizer / Sponsor)"
+        ]
+    },
+    {
+        "title": "2025 IEEE Asia Pacific Conference on Circuits and Systems (APCCAS 2025)",
+        "location": "Busan, South Korea (Paradise Hotel; Busan Exhibition & Convention Center - BEXCO)",
+        "start_date": "12 October 2025",
+        "end_date": "15 October 2025",
+        "topics": [
+            "Next-Generation Circuits and Systems from Silicon to Intelligence",
+            "Circuits and systems theory",
+            "Analysis",
+            "Computer-aided design",
+            "Practical implementation of circuits",
+            "Semiconductor technologies",
+            "Intelligent applications",
+            "Signal processing"
+        ],
+        "url": "http://apccas2025.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society (IEEE)",
+        "submission_date": "11 Jul 2025",
+        "organizers": [
+            "IEEE Circuits and Systems Society",
+            "General Chair: Kyung Ki Kim",
+            "Conference Catalysts, LLC (site/management)"
+        ]
+    },
+    {
+        "title": "2025 IFIP/IEEE 33rd International Conference on Very Large Scale Integration (VLSI-SoC)",
+        "location": "Puerto Varas, Chile",
+        "start_date": "12 October 2025",
+        "end_date": "15 October 2025",
+        "topics": [
+            "Very Large Scale Integration (VLSI)",
+            "System-on-Chip (SoC)",
+            "Integrated Circuits and Systems",
+            "VLSI and SoC design"
+        ],
+        "url": "https://asic-chile.cl/vlsisoc/",
+        "year": 2025,
+        "publisher": "IEEE (IEEE Circuits and Systems Society)",
+        "submission_date": "14 June 2025 (Extended)",
+        "organizers": [
+            "IFIP TC 10 WG 10.5",
+            "IEEE Circuits and Systems Society (IEEE CASS)",
+            "IEEE CEDA",
+            "ACM SIGDA",
+            "Victor Grimblatt (General Chair)",
+            "Pierre-Emmanuel Gaillardon (General Chair)",
+            "Ricardo Reis (Program/Technical Chair)",
+            "Patrick Groeneveld (Program/Technical Chair)"
+        ]
+    },
+    {
+        "title": "2025 22nd International SoC Design Conference (ISOCC 2025)",
+        "location": "Busan, South Korea (Paradise Hotel Busan)",
+        "start_date": "15 October 2025",
+        "end_date": "18 October 2025",
+        "topics": [
+            "Semiconductor circuits and systems",
+            "Analog circuit and system design",
+            "Digital circuit and system design",
+            "Theory",
+            "Simulation",
+            "Modeling",
+            "Experimental implementations and experiences",
+            "Emerging technologies in system-on-a-chip (SoC) area"
+        ],
+        "url": "https://isocc.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society",
+        "submission_date": "18 Jul 2025",
+        "organizers": [
+            "Yong Sin Kim (General Chair)",
+            "Minkyu Je (Program/Technical Chair)",
+            "Kea-Tiong (Samuel) Tang (Program/Technical Chair)"
+        ]
+    },
+    {
+        "title": "2025 IEEE Biomedical Circuits and Systems Conference (BioCAS 2025)",
+        "location": "Abu Dhabi, UAE (Khalifa University)",
+        "start_date": "2025-10-16",
+        "end_date": "2025-10-18",
+        "topics": [
+            "Biomedical circuits and systems",
+            "Medical devices",
+            "Healthcare systems",
+            "Biomedical signal processing",
+            "Circuit and system design for biomedical applications",
+            "Interdisciplinary research at the interface of medicine, life sciences, physical sciences, and engineering"
+        ],
+        "url": "https://2025.ieee-biocas.org/",
+        "year": 2025,
+        "publisher": "IEEE Circuits and Systems Society",
+        "submission_date": "2025-06-06",
+        "organizers": [
+            "Mohamad Sawan",
+            "Ibrahim (Abe) Elfadel",
+            "Pedram Mohseni",
+            "Pamela Abshire",
+            "Zhihua Wang",
+            "Mohamed Atef"
+        ]
+    }
+]

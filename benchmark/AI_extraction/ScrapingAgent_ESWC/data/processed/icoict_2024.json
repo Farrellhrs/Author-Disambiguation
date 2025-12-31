@@ -1,0 +1,82 @@
+{
+  "title": "The 12th International Conference on Information and Communication Technology (ICoICT 2024)",
+  "location": "Bandung, Indonesia",
+  "start_date": "2024-08-07",
+  "end_date": "2024-08-08",
+  "topics": [
+    "Sustainable Intelligence for continous and impactful Digital Innovations",
+    "Information and Communication Technology"
+  ],
+  "url": "https://2024.icoict.org/",
+  "year": 2024,
+  "publisher": "Telkom University Indonesia and Multimedia University Malaysia",
+  "important_dates": [
+    { "name": "Conference Location/Date (header)", "date": "2024-08-07" },
+    { "name": "Conference Location/Date (header) - end", "date": "2024-08-08" },
+    { "name": "CALL FOR PAPER (Timeline Round 1)", "date": "2023-11-01" },
+    {
+      "name": "PAPER SUBMISSION DEADLINE (Timeline Round 1)",
+      "date": "2024-01-15"
+    },
+    {
+      "name": "NOTIFICATION OF PAPERS ACCEPTANCE (Timeline Round 1)",
+      "date": "2024-02-22"
+    },
+    {
+      "name": "SUBMISSION OF CAMERA-READY (Timeline Round 1)",
+      "date": "2024-03-31"
+    },
+    {
+      "name": "AUTHOR REGISTRATION DEADLINE (Timeline Round 1)",
+      "date": "2024-04-30"
+    },
+    {
+      "name": "CALL FOR PAPER | ROUND 2 (Timeline Round 2)",
+      "date": "2024-02-01"
+    },
+    {
+      "name": "PAPER SUBMISSION DEADLINE | ROUND 2 (Timeline Round 2)",
+      "date": "2024-06-07"
+    },
+    {
+      "name": "NOTIFICATION OF PAPERS ACCEPTANCE (Timeline Round 2)",
+      "date": "2024-06-30"
+    },
+    {
+      "name": "SUBMISSION OF CAMERA-READY (Timeline Round 2)",
+      "date": "2024-07-15"
+    },
+    {
+      "name": "AUTHOR REGISTRATION DEADLINE (Timeline Round 2)",
+      "date": "2024-07-30"
+    },
+    { "name": "CONFERENCE DATE (Timeline Round 2)", "date": "2024-08-07" },
+    {
+      "name": "CONFERENCE DATE (Timeline Round 2) - end",
+      "date": "2024-08-08"
+    },
+    { "name": "Conference Location/Date (body)", "date": "2024-08-07" },
+    { "name": "Conference Location/Date (body) - end", "date": "2024-08-08" }
+  ],
+  "committees": [],
+  "accepted_papers": [
+    "Conference dates (ICoICT 2016) \u2014 May 25-27, 2016",
+    "Full paper submission deadline (extended) \u2014 February 15, 2016",
+    "Full paper submission deadline (original / struck-through) \u2014 January 18, 2016",
+    "Announcement: The Keynote Speakers have been updated \u2014 18/04/2016",
+    "Announcement: The Participant Registration have been posted \u2014 18/04/2016",
+    "Announcement: The Tutorial Speakers have been posted \u2014 15/04/2016",
+    "Announcement: The Panel Discussion Speakers have been posted \u2014 15/04/2016",
+    "Announcement: The Deadline for conference paper have been extended \u2014 18/01/2016",
+    "Announcement: The Registration have been updated \u2014 04/01/2016",
+    "Announcement: The Speakers have been updated \u2014 04/01/2016",
+    "Announcement: The Speakers have been posted \u2014 27/08/2015",
+    "Announcement: The Important Dates have been updated \u2014 25/08/2015",
+    "Announcement: The Call for Papers have been posted \u2014 23/08/2015",
+    "Announcement: The Program Committees have been posted \u2014 23/08/2015",
+    "Announcement: The Steering Committees have been posted \u2014 23/08/2015",
+    "Announcement: The Organizing Committees have been posted \u2014 23/08/2015",
+    "Announcement: The Important Dates have been posted \u2014 23/08/2015",
+    "submission_deadlines_found"
+  ]
+}

@@ -1,0 +1,1232 @@
+{
+  "created": [
+    {
+      "title": "Extracting novel facts from tables for knowledge graph completion",
+      "author": "Benno Kruit",
+      "qid": "Q137382590"
+    },
+    {
+      "title": "Tab2know: Building a knowledge base from tables in scientific papers",
+      "author": "Benno Kruit",
+      "qid": "Q137382591"
+    },
+    {
+      "title": "Predicting the diagnostic information of tandem mass spectra of environmentally relevant compounds using machine learning",
+      "author": "Benno Kruit",
+      "qid": "Q137382594"
+    },
+    {
+      "title": "Takco: A platform for extracting novel facts from tables",
+      "author": "Benno Kruit",
+      "qid": "Q137382595"
+    },
+    {
+      "title": "Results of semtab 2024",
+      "author": "Benno Kruit",
+      "qid": "Q137382596"
+    },
+    {
+      "title": "Wikary: A Dataset of N-ary Wikipedia Tables Matched to Qualified Wikidata Statements.",
+      "author": "Benno Kruit",
+      "qid": "Q137382597"
+    },
+    {
+      "title": "Extracting n-ary facts from wikipedia table clusters",
+      "author": "Benno Kruit",
+      "qid": "Q137382599"
+    },
+    {
+      "title": "Towards a Semantic Model for Textual Entailment Annotation",
+      "author": "Benno Kruit",
+      "qid": "Q137382600"
+    },
+    {
+      "title": "Retrieval-based Question Answering with Passage Expansion using a Knowledge Graph",
+      "author": "Benno Kruit",
+      "qid": "Q137382601"
+    },
+    {
+      "title": "Minimalist Entity Disambiguation for Mid-Resource Languages",
+      "author": "Benno Kruit",
+      "qid": "Q137382603"
+    },
+    {
+      "title": "Column Vocabulary Association (CVA): semantic interpretation of dataless tables",
+      "author": "Benno Kruit",
+      "qid": "Q137382605"
+    },
+    {
+      "title": "Generative expression constrained knowledge-based decoding for open data",
+      "author": "Benno Kruit",
+      "qid": "Q137382607"
+    },
+    {
+      "title": "Constrained LLM-Based Query Generation for Question Answering on Official Statistics",
+      "author": "Benno Kruit",
+      "qid": "Q137382608"
+    },
+    {
+      "title": "Understanding Distantly Supervised Relation Extraction through Semantic Error Analysis",
+      "author": "Benno Kruit",
+      "qid": "Q137382609"
+    },
+    {
+      "title": "Extracting new knowledge from web tables: novelty or confidence",
+      "author": "Benno Kruit",
+      "qid": "Q137382610"
+    },
+    {
+      "title": "A Proof-Based Annotation Platform of Textual Entailment",
+      "author": "Benno Kruit",
+      "qid": "Q137382612"
+    },
+    {
+      "title": "Annotating by Proving using SemAnTE",
+      "author": "Benno Kruit",
+      "qid": "Q137382613"
+    },
+    {
+      "title": "Using a first-order theorem prover in the SemAnTE framework",
+      "author": "Benno Kruit",
+      "qid": "Q137382616"
+    },
+    {
+      "title": "Linked Open Simulations: An Ontology-Based Approach for System Dynamics Models on Insight Maker",
+      "author": "Benno Kruit",
+      "qid": "Q137382618"
+    },
+    {
+      "title": "An empirical examination of the mechanisms mediating between high-performance work systems and the performance of Japanese organizations.",
+      "author": "Jieying Chen",
+      "qid": "Q137382619"
+    },
+    {
+      "title": "Corporate social responsibility: An overview and new research directions: Thematic issue on corporate social responsibility",
+      "author": "Jieying Chen",
+      "qid": "Q137382620"
+    },
+    {
+      "title": "THROUGH THE LOOKING GLASS OF A SOCIAL SYSTEM: CROSS\u2010LEVEL EFFECTS OF HIGH\u2010PERFORMANCE WORK SYSTEMS ON EMPLOYEES\u2019ATTITUDES",
+      "author": "Jieying Chen",
+      "qid": "Q137382621"
+    },
+    {
+      "title": "Extending the chain of relationships among organizational justice, social exchange, and employee reactions: The role of contract violations",
+      "author": "Jieying Chen",
+      "qid": "Q137382622"
+    },
+    {
+      "title": "An examination of crossover and spillover effects of spousal and expatriate cross-cultural adjustment on expatriate outcomes.",
+      "author": "Jieying Chen",
+      "qid": "Q137382623"
+    },
+    {
+      "title": "An integrative view of international experience",
+      "author": "Jieying Chen",
+      "qid": "Q137382624"
+    },
+    {
+      "title": "A critical review of expatriate adjustment research through a multiple stakeholder view: Progress, emerging trends, and prospects",
+      "author": "Jieying Chen",
+      "qid": "Q137382625"
+    },
+    {
+      "title": "Employment flexibility and firm performance: Examining the interaction effects of employment mode, environmental dynamism, and technological intensity",
+      "author": "Jieying Chen",
+      "qid": "Q137382626"
+    },
+    {
+      "title": "Where do we go from here? New perspectives on the black box in strategic human resource management research",
+      "author": "Jieying Chen",
+      "qid": "Q137382627"
+    },
+    {
+      "title": "Employee self-enhancement motives and job performance behaviors: investigating the moderating effects of employee role ambiguity and managerial perceptions of employee commitment.",
+      "author": "Jieying Chen",
+      "qid": "Q137382628"
+    },
+    {
+      "title": "Top management team functional diversity and organizational innovation in China: The moderating effects of environment",
+      "author": "Jieying Chen",
+      "qid": "Q137382629"
+    },
+    {
+      "title": "Do high-commitment work systems affect creativity? A multilevel combinational approach to employee creativity.",
+      "author": "Jieying Chen",
+      "qid": "Q137382631"
+    },
+    {
+      "title": "Me or we? The role of personality and justice as other-centered antecedents to innovative citizenship behaviors within organizations.",
+      "author": "Jieying Chen",
+      "qid": "Q137382632"
+    },
+    {
+      "title": "Matching leadership styles with employment modes: Strategic human resource management perspective",
+      "author": "Jieying Chen",
+      "qid": "Q137382633"
+    },
+    {
+      "title": "Antecedents and consequences of the perceived adjustment of Japanese expatriates in the USA",
+      "author": "Jieying Chen",
+      "qid": "Q137382634"
+    },
+    {
+      "title": "The role of goal orientation during expatriation: A cross-sectional and longitudinal investigation.",
+      "author": "Jieying Chen",
+      "qid": "Q137382635"
+    },
+    {
+      "title": "Disentangling the effects of CEO turnover and succession on organizational capabilities: A social network perspective",
+      "author": "Jieying Chen",
+      "qid": "Q137382636"
+    },
+    {
+      "title": "Too many motives? The interactive effects of multiple motives on organizational citizenship behavior.",
+      "author": "Jieying Chen",
+      "qid": "Q137382637"
+    },
+    {
+      "title": "Applying uncertainty management theory to employee voice behavior: An integrative investigation",
+      "author": "Jieying Chen",
+      "qid": "Q137382639"
+    },
+    {
+      "title": "The Roles of International Nonwork Experiences",
+      "author": "Jieying Chen",
+      "qid": "Q137382640"
+    },
+    {
+      "title": "Comparison of texture features based on Gabor filters",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382641"
+    },
+    {
+      "title": "Trainable COSFIRE filters for vessel delineation with application to retinal images",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382643"
+    },
+    {
+      "title": "Contour detection based on nonclassical receptive field inhibition",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382644"
+    },
+    {
+      "title": "Edge and line oriented contour detection: State of the art",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382645"
+    },
+    {
+      "title": "MED-NODE: A computer-assisted melanoma diagnosis system using non-dermoscopic images",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382648"
+    },
+    {
+      "title": "Non-linear operator for oriented texture",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382649"
+    },
+    {
+      "title": "Audio surveillance of roads: A system for detecting anomalous sounds",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382651"
+    },
+    {
+      "title": "Distance sets for shape filters and shape recognition",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382652"
+    },
+    {
+      "title": "Contour and boundary detection improved by surround suppression of texture edges",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382653"
+    },
+    {
+      "title": "Computational models of visual neurons specialised in the detection of periodic and aperiodic oriented visual stimuli: bar and grating cells",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382654"
+    },
+    {
+      "title": "Survey of feature selection and extraction techniques for stock market prediction",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382655"
+    },
+    {
+      "title": "Reliable detection of audio events in highly noisy environments",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382656"
+    },
+    {
+      "title": "A framework for feature selection through boosting",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382658"
+    },
+    {
+      "title": "Systolic Parallel Processing",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382659"
+    },
+    {
+      "title": "Trainable COSFIRE filters for keypoint detection and pattern recognition",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382661"
+    },
+    {
+      "title": "Artistic edge and corner enhancing smoothing",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382663"
+    },
+    {
+      "title": "Suppression of contour perception by band-limited noise and its relation to nonclassical receptive field inhibition",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382665"
+    },
+    {
+      "title": "Biologically motivated computationally intensive approaches to image pattern recognition",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382666"
+    },
+    {
+      "title": "A CORF computational model of a simple cell that relies on LGN input outperforms the Gabor function model",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382667"
+    },
+    {
+      "title": "Automatic detection of vascular bifurcations in segmented retinal images using trainable COSFIRE filters",
+      "author": "Peter Kruizinga",
+      "qid": "Q137382668"
+    },
+    {
+      "title": "Message-oriented middleware for smart grids",
+      "author": "Godfried Webers",
+      "qid": "Q137382669"
+    },
+    {
+      "title": "A pilot for proactive maintenance in industry 4.0",
+      "author": "Godfried Webers",
+      "qid": "Q137382670"
+    },
+    {
+      "title": "Q-NiGHT: Adding qos to data centric storage in non-uniform sensor networks",
+      "author": "Godfried Webers",
+      "qid": "Q137382671"
+    },
+    {
+      "title": "Convergence of Smart Grid ICT architectures for the last mile",
+      "author": "Godfried Webers",
+      "qid": "Q137382672"
+    },
+    {
+      "title": "The arrowhead framework architecture",
+      "author": "Godfried Webers",
+      "qid": "Q137382674"
+    },
+    {
+      "title": "Dealing with nonuniformity in data centric storage for wireless sensor networks",
+      "author": "Godfried Webers",
+      "qid": "Q137382677"
+    },
+    {
+      "title": "Message oriented middleware with QoS support for smart grids",
+      "author": "Godfried Webers",
+      "qid": "Q137382678"
+    },
+    {
+      "title": "QoS-as-a-Service in the Local Cloud",
+      "author": "Godfried Webers",
+      "qid": "Q137382680"
+    },
+    {
+      "title": "Arrowhead compliant virtual market of energy",
+      "author": "Godfried Webers",
+      "qid": "Q137382682"
+    },
+    {
+      "title": "A methodology for the design of safety-compliant and secure communication of autonomous vehicles",
+      "author": "Godfried Webers",
+      "qid": "Q137382683"
+    },
+    {
+      "title": "Distributed erasure coding in data centric storage for wireless sensor networks",
+      "author": "Godfried Webers",
+      "qid": "Q137382684"
+    },
+    {
+      "title": "An open source framework approach to support condition monitoring and maintenance",
+      "author": "Godfried Webers",
+      "qid": "Q137382685"
+    },
+    {
+      "title": "The MANTIS book: cyber physical system based proactive collaborative maintenance",
+      "author": "Godfried Webers",
+      "qid": "Q137382687"
+    },
+    {
+      "title": "A novel relay selection game in cooperative wireless networks based on combinatorial optimization",
+      "author": "Godfried Webers",
+      "qid": "Q137382689"
+    },
+    {
+      "title": "Hivory: Range queries on hierarchical voronoi overlays",
+      "author": "Godfried Webers",
+      "qid": "Q137382691"
+    },
+    {
+      "title": "RoutesMobilityModel: easy realistic mobility simulation using external information services",
+      "author": "Godfried Webers",
+      "qid": "Q137382694"
+    },
+    {
+      "title": "The ENCOURAGE ICT architecture for heterogeneous smart grids",
+      "author": "Godfried Webers",
+      "qid": "Q137382697"
+    },
+    {
+      "title": "A model with applications for data survivability in critical infrastructures",
+      "author": "Godfried Webers",
+      "qid": "Q137382698"
+    },
+    {
+      "title": "Machine learning-based algorithms to estimate thermal dynamics of residential buildings with energy flexibility",
+      "author": "Godfried Webers",
+      "qid": "Q137382700"
+    },
+    {
+      "title": "Towards secure middleware for embedded peer-to-peer systems: Objectives and requirements",
+      "author": "Godfried Webers",
+      "qid": "Q137382702"
+    },
+    {
+      "title": "Generative adversarial text to image synthesis",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382703"
+    },
+    {
+      "title": "Zero-Shot Learning-The Good, the Bad and the Ugly",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382704"
+    },
+    {
+      "title": "Evaluation of Output Embeddings for Fine-Grained Image Classification",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382706"
+    },
+    {
+      "title": "Feature Generating Networks for Zero-Shot Learning",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382708"
+    },
+    {
+      "title": "Learning deep representations of fine-grained visual descriptions",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382709"
+    },
+    {
+      "title": "Label-embedding for image classification",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382710"
+    },
+    {
+      "title": "Learning what and where to draw",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382711"
+    },
+    {
+      "title": "Latent embeddings for zero-shot classification",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382712"
+    },
+    {
+      "title": "Generalized Zero-and Few-Shot Learning via Aligned Variational Autoencoders",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382714"
+    },
+    {
+      "title": "Label-embedding for attribute-based classification",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382715"
+    },
+    {
+      "title": "Generating visual explanations",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382716"
+    },
+    {
+      "title": "f-VAEGAN-D2: A Feature Generating Framework for Any-Shot Learning",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382720"
+    },
+    {
+      "title": "Multimodal explanations: Justifying decisions and pointing to the evidence",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382721"
+    },
+    {
+      "title": "A research agenda for hybrid intelligence: augmenting human intellect with collaborative, adaptive, responsible, and explainable artificial intelligence",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382724"
+    },
+    {
+      "title": "Textual Explanations for Self-Driving Vehicles",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382725"
+    },
+    {
+      "title": "Explainable AI: the new 42?",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382727"
+    },
+    {
+      "title": "Attribute prototype network for zero-shot learning",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382729"
+    },
+    {
+      "title": "Learning to generate images of outdoor scenes from attributes and semantic layouts",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382731"
+    },
+    {
+      "title": "Learning Robust Representations via Multi-View Information Bottleneck",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382733"
+    },
+    {
+      "title": "Good practice in large-scale learning for image classification",
+      "author": "Stefan Schlobach",
+      "qid": "Q137382734"
+    },
+    {
+      "title": "HDL-Towards a Harmonized Dataset Model for Open Data Portals.",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382735"
+    },
+    {
+      "title": "Roomba: An extensible framework to validate and build dataset profiles",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382737"
+    },
+    {
+      "title": "What\u2019s up LOD cloud? Observing the state of linked open data cloud metadata",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382738"
+    },
+    {
+      "title": "Data quality principles in the semantic web",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382741"
+    },
+    {
+      "title": "Towards an objective assessment framework for linked data quality: Enriching dataset profiles with quality indicators",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382742"
+    },
+    {
+      "title": "Roomba: Automatic validation, correction and generation of dataset metadata",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382744"
+    },
+    {
+      "title": "3cixty@ expo milano 2015: Enabling visitors to explore a smart city",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382745"
+    },
+    {
+      "title": "The 3cixty knowledge base for expo milano 2015: Enabling visitors to explore the city",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382746"
+    },
+    {
+      "title": "Improving schema matching with linked data",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382747"
+    },
+    {
+      "title": "RUBIX: a framework for improving data integration with linked data",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382749"
+    },
+    {
+      "title": "What are the Important Properties of an Entity? Comparing Users and Knowledge Graph Point of View",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382750"
+    },
+    {
+      "title": "SNARC-An approach for aggregating and recommending contextualized social content",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382751"
+    },
+    {
+      "title": "Rapid Graph Generation from Job Descriptions: Combining Taxonomies and LLMs",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382753"
+    },
+    {
+      "title": "Enabling Self-Service Data Provisioning Through Semantic Enrichment of Data",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382755"
+    },
+    {
+      "title": "Beyond generic skills: creating capability-centric, company-specific knowledge graphs from job descriptions",
+      "author": "Henri Egle Sorotos",
+      "qid": "Q137382757"
+    },
+    {
+      "title": "Implementation of artificial intelligence for financial process innovation of commercial banks",
+      "author": "Ahmad Assaf",
+      "qid": "Q137382787"
+    },
+    {
+      "title": "Analysis of the impact of fintech firms\u2019 lending on the expansion of service base companies in Jordan",
+      "author": "Ahmad Assaf",
+      "qid": "Q137382788"
+    },
+    {
+      "title": "Hotspots and trends of financial technology (FinTech) research: A bibliometric analysis",
+      "author": "Ahmad Assaf",
+      "qid": "Q137382789"
+    },
+    {
+      "title": "Islamic Financing Mechanisms for Renewable Energy Projects: Mapping Research Trends and Future Directions",
+      "author": "Ahmad Assaf",
+      "qid": "Q137382790"
+    },
+    {
+      "title": "Exploring the relationship between Fintech solutions and HRM efficiency in Jordanian banking",
+      "author": "Ahmad Assaf",
+      "qid": "Q137382792"
+    },
+    {
+      "title": "IMPLEMENTATION OF ARTIFICIAL INTELLIGENCE FOR FINANCIAL 1 INTRODUCTION Artificial intelligence (AI) is the intelligence of robots, not humans. Most academic textbooks \u2026",
+      "author": "Ahmad Assaf",
+      "qid": "Q137382793"
+    },
+    {
+      "title": "Profitability Indicators and Stock Price Dynamics: Insights from the Saudi Islamic Banking Sector [2014\u20132023]",
+      "author": "Ahmad Assaf",
+      "qid": "Q137382794"
+    },
+    {
+      "title": "Federated database systems for managing distributed, heterogeneous, and autonomous databases",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382796"
+    },
+    {
+      "title": "An overview of workflow management: From process modeling to workflow automation infrastructure",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382797"
+    },
+    {
+      "title": "The SSN ontology of the W3C semantic sensor network incubator group",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382798"
+    },
+    {
+      "title": "Machine learning for Internet of Things data analysis: A survey",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382799"
+    },
+    {
+      "title": "Quality of service for workflows and web service processes",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382801"
+    },
+    {
+      "title": "OBSERVER: An approach for query processing in global information systems based on interoperation across pre-existing ontologies",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382802"
+    },
+    {
+      "title": "Semantic sensor web",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382803"
+    },
+    {
+      "title": "Changing Focus on Interoperability in Information Systems: From System, Syntax, Structure to Semantics",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382804"
+    },
+    {
+      "title": "Web service semantics-wsdl-s",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382805"
+    },
+    {
+      "title": "METEOR-S web service annotation framework",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382806"
+    },
+    {
+      "title": "METEOR-S WSDI: A scalable P2P infrastructure of registries for semantic publication and discovery of web services",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382808"
+    },
+    {
+      "title": "System and method for creating a semantic web and its applications in browsing, searching, profiling, personalization and advertising",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382810"
+    },
+    {
+      "title": "Semantic and schematic similarities between database objects: a context-based approach",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382813"
+    },
+    {
+      "title": "A survey of hallucination in large foundation models",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382814"
+    },
+    {
+      "title": "Service level agreement in cloud computing",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382815"
+    },
+    {
+      "title": "Semantic e-workflow composition",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382817"
+    },
+    {
+      "title": "Adding semantics to web services standards",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382818"
+    },
+    {
+      "title": "Harnessing twitter\" big data\" for automatic emotion identification",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382821"
+    },
+    {
+      "title": "OntoQA: Metric-based ontology quality analysis",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382822"
+    },
+    {
+      "title": "Semantic gateway as a service architecture for iot interoperability",
+      "author": "Utkarshani Jaimini",
+      "qid": "Q137382824"
+    },
+    {
+      "title": "The ssn ontology of the w3c semantic sensor network incubator group",
+      "author": "Cory Henson",
+      "qid": "Q137382825"
+    },
+    {
+      "title": "A survey of the semantic specification of sensors",
+      "author": "Cory Henson",
+      "qid": "Q137382826"
+    },
+    {
+      "title": "Sensor search techniques for sensing as a service architecture for the internet of things",
+      "author": "Cory Henson",
+      "qid": "Q137382827"
+    },
+    {
+      "title": "The Stimulus-Sensor-Observation Ontology Design Pattern and its Integration into the Semantic Sensor Network Ontology.",
+      "author": "Cory Henson",
+      "qid": "Q137382828"
+    },
+    {
+      "title": "Context-aware sensor search, selection and ranking model for internet of things middleware",
+      "author": "Cory Henson",
+      "qid": "Q137382829"
+    },
+    {
+      "title": "The semantic sensor network ontology",
+      "author": "Cory Henson",
+      "qid": "Q137382830"
+    },
+    {
+      "title": "Semantic Sensor Network XG Final Report, W3C Incubator Group Report (2011)",
+      "author": "Cory Henson",
+      "qid": "Q137382834"
+    },
+    {
+      "title": "Farming the web of things",
+      "author": "Cory Henson",
+      "qid": "Q137382835"
+    },
+    {
+      "title": "Reasoning about sensors and compositions.",
+      "author": "Cory Henson",
+      "qid": "Q137382836"
+    },
+    {
+      "title": "Semantic-driven configuration of internet of things middleware",
+      "author": "Cory Henson",
+      "qid": "Q137382838"
+    },
+    {
+      "title": "Sensor Data Provenance: SSNO and PROV-O Together At Last.",
+      "author": "Cory Henson",
+      "qid": "Q137382840"
+    },
+    {
+      "title": "Semantic sensor network XG final report",
+      "author": "Cory Henson",
+      "qid": "Q137382843"
+    },
+    {
+      "title": "A model for efficient and accurate interaction with elastic objects in haptic virtual environments",
+      "author": "Cory Henson",
+      "qid": "Q137382844"
+    },
+    {
+      "title": "Role-based access control for data service integration",
+      "author": "Cory Henson",
+      "qid": "Q137382845"
+    },
+    {
+      "title": "Combining process and sensor ontologies to support geo-sensor data retrieval",
+      "author": "Cory Henson",
+      "qid": "Q137382846"
+    },
+    {
+      "title": "Semantics-based Plug-and-Play Configuration of Sensor Network Services.",
+      "author": "Cory Henson",
+      "qid": "Q137382848"
+    },
+    {
+      "title": "Semantic Web Enabled Smart Farm with GSN.",
+      "author": "Cory Henson",
+      "qid": "Q137382849"
+    },
+    {
+      "title": "Visualizing OWL 2 using diagrams",
+      "author": "Cory Henson",
+      "qid": "Q137382851"
+    },
+    {
+      "title": "A use case in semantic modelling and ranking for the sensor web",
+      "author": "Cory Henson",
+      "qid": "Q137382852"
+    },
+    {
+      "title": "The SSN Ontology of the Semantic Sensor Networks Incubator Group",
+      "author": "Cory Henson",
+      "qid": "Q137382853"
+    },
+    {
+      "title": "The Semantic Web",
+      "author": "Willem Broekema",
+      "qid": "Q137382877"
+    },
+    {
+      "title": "Resource description framework (RDF) model and syntax specification",
+      "author": "Willem Broekema",
+      "qid": "Q137382878"
+    },
+    {
+      "title": "OWL-S: Semantic markup for web services",
+      "author": "Willem Broekema",
+      "qid": "Q137382880"
+    },
+    {
+      "title": "DAML-S: Web service description for the semantic web",
+      "author": "Willem Broekema",
+      "qid": "Q137382881"
+    },
+    {
+      "title": "DAML-S: Semantic Markup For Web Services",
+      "author": "Willem Broekema",
+      "qid": "Q137382882"
+    },
+    {
+      "title": "The role of frame-based representation on the semantic web",
+      "author": "Willem Broekema",
+      "qid": "Q137382884"
+    },
+    {
+      "title": "Embracing\" Web 3.0\"",
+      "author": "Willem Broekema",
+      "qid": "Q137382886"
+    },
+    {
+      "title": "Web metadata: A matter of semantics",
+      "author": "Willem Broekema",
+      "qid": "Q137382887"
+    },
+    {
+      "title": "The semantic web and its languages",
+      "author": "Willem Broekema",
+      "qid": "Q137382888"
+    },
+    {
+      "title": "A semantic context-aware access control framework for secure collaborations in pervasive computing environments",
+      "author": "Willem Broekema",
+      "qid": "Q137382890"
+    },
+    {
+      "title": "DAML-S: Web service description for the semantic Web",
+      "author": "Willem Broekema",
+      "qid": "Q137382892"
+    },
+    {
+      "title": "The semantic web",
+      "author": "Willem Broekema",
+      "qid": "Q137382894"
+    },
+    {
+      "title": "Context representation and reasoning in pervasive computing: a review",
+      "author": "Willem Broekema",
+      "qid": "Q137382895"
+    },
+    {
+      "title": "Guest editors' introduction: Semantic web services",
+      "author": "Willem Broekema",
+      "qid": "Q137382896"
+    },
+    {
+      "title": "Configurable, mixed-initiative systems for planning and scheduling",
+      "author": "Willem Broekema",
+      "qid": "Q137382897"
+    },
+    {
+      "title": "sTuples: semantic tuple spaces",
+      "author": "Willem Broekema",
+      "qid": "Q137382899"
+    },
+    {
+      "title": "Resource description framework (RDF) model and syntax specification. W3C Recommendation, 1999",
+      "author": "Willem Broekema",
+      "qid": "Q137382900"
+    },
+    {
+      "title": "Daml+ oil",
+      "author": "Willem Broekema",
+      "qid": "Q137382901"
+    },
+    {
+      "title": "Method and apparatus for distributing computation closures",
+      "author": "Willem Broekema",
+      "qid": "Q137382902"
+    },
+    {
+      "title": "Describing web services using OWL-S and WSDL",
+      "author": "Willem Broekema",
+      "qid": "Q137382904"
+    },
+    {
+      "title": "Antimicrobial activities of chicken \u03b2-defensin (4 and 10) peptides against pathogenic bacteria and fungi",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382908"
+    },
+    {
+      "title": "Phylogenetic analysis using d-loop marker of mtDNA of Saudi native chicken strains",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382911"
+    },
+    {
+      "title": "Using cytochrome b gene of mtDNA as a DNA barcoding marker in chicken strains",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382913"
+    },
+    {
+      "title": "Identification of fraud (with pig stuffs) in chicken-processed meat through information of mitochondrial cytochrome b",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382914"
+    },
+    {
+      "title": "Epigallocatechin-3-gallate inhibits tax-dependent activation of nuclear factor kappa B and of matrix metalloproteinase 9 in human T-cell lymphotropic virus-1 positive leukemia \u2026",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382915"
+    },
+    {
+      "title": "DNA barcode through cytochrome b gene information of mtDNA in native chicken strains",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382918"
+    },
+    {
+      "title": "Chicken cathelicidins as potent intrinsically disordered biocides with antimicrobial activity against infectious pathogens",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382919"
+    },
+    {
+      "title": "Molecular detection of adulteration in chicken products based on mitochondrial 12S rRNA gene",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382920"
+    },
+    {
+      "title": "CHARACTERIZATION OF TWO EGYPTIAN NATIVE CHICKEN BREEDS USING GENETIC AND IMMUNOLOGICAL PARAMETERS",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382921"
+    },
+    {
+      "title": "Molecular evolution of cytochrome C oxidase-I protein of insects living in Saudi Arabia",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382922"
+    },
+    {
+      "title": "Abundance and functional roles of intrinsic disorder in the antimicrobial peptides of the NK-lysin family",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382923"
+    },
+    {
+      "title": "Biocidal activity of chicken defensin-9 against microbial pathogens",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382926"
+    },
+    {
+      "title": "New Haplotypes of the ATP Synthase Subunit 6 Gene of Mitochondrial DNA are Associated with Acute Lymphoblastic Leukemia in Saudi Arabia",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382927"
+    },
+    {
+      "title": "Anticancer activity of chicken cathelicidin peptides against different types of cancer",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382928"
+    },
+    {
+      "title": "Novel Mutations in the Displacement Loop of Mitochondrial DNA are Associated with Acute Lymphoblastic Leukemia: A Genetic Sequencing Study.",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382930"
+    },
+    {
+      "title": "Optimal Deep Transfer Learning Based Colorectal Cancer Detection and Classification Model.",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382931"
+    },
+    {
+      "title": "Molecular characterization of Saudi local chicken strains using mitochondrial DNA markers",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382934"
+    },
+    {
+      "title": "Characterization of transcription profile and structural properties of avian NK-lysin",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382935"
+    },
+    {
+      "title": "Chicken \u03b2-defensin-1 peptide as a candidate anticoccidial agent in broiler chickens",
+      "author": "Mohamed Elzarei",
+      "qid": "Q137382937"
+    }
+  ],
+  "failed": [
+    {
+      "title": "Software design pattern selection approaches: a systematic literature review",
+      "author": "Ameneh Naghdipour",
+      "qid": null
+    },
+    {
+      "title": "DPSA: A brief review for design pattern selection approaches",
+      "author": "Ameneh Naghdipour",
+      "qid": null
+    },
+    {
+      "title": "Ontology-based design pattern selection",
+      "author": "Ameneh Naghdipour",
+      "qid": null
+    },
+    {
+      "title": "Implications of semi-supervised learning for design pattern selection",
+      "author": "Ameneh Naghdipour",
+      "qid": null
+    },
+    {
+      "title": "Supporting companion planting with the copla ontology",
+      "author": "Ameneh Naghdipour",
+      "qid": null
+    },
+    {
+      "title": "Intelligent Fault Diagnosis of Cyber Physical Systems using Knowledge Graphs",
+      "author": "Ameneh Naghdipour",
+      "qid": null
+    },
+    {
+      "title": "Knowledge Representation and Engineering for Smart Diagnosis of Cyber Physical Systems",
+      "author": "Ameneh Naghdipour",
+      "qid": null
+    },
+    {
+      "title": "Knowledge Representation and Engineering for Smart Diagnosis of Cyber Physical Systems",
+      "author": "Ameneh Naghdipour",
+      "qid": null
+    },
+    {
+      "title": "Supporting companion planting with the copla ontology",
+      "author": "Benno Kruit",
+      "qid": null
+    },
+    {
+      "title": "HDL-Towards a Harmonized Dataset Model for Open Data Portals.",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "Roomba: An extensible framework to validate and build dataset profiles",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "What\u2019s up LOD cloud? Observing the state of linked open data cloud metadata",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "Data quality principles in the semantic web",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "Towards an objective assessment framework for linked data quality: Enriching dataset profiles with quality indicators",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "Roomba: Automatic validation, correction and generation of dataset metadata",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "3cixty@ expo milano 2015: Enabling visitors to explore a smart city",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "The 3cixty knowledge base for expo milano 2015: Enabling visitors to explore the city",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "Improving schema matching with linked data",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "RUBIX: a framework for improving data integration with linked data",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "What are the Important Properties of an Entity? Comparing Users and Knowledge Graph Point of View",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "SNARC-An approach for aggregating and recommending contextualized social content",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "Rapid Graph Generation from Job Descriptions: Combining Taxonomies and LLMs",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "Enabling Self-Service Data Provisioning Through Semantic Enrichment of Data",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "Beyond generic skills: creating capability-centric, company-specific knowledge graphs from job descriptions",
+      "author": "Kaan Karakeben",
+      "qid": null
+    },
+    {
+      "title": "Federated database systems for managing distributed, heterogeneous, and autonomous databases",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "An overview of workflow management: From process modeling to workflow automation infrastructure",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "The SSN ontology of the W3C semantic sensor network incubator group",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "Machine learning for Internet of Things data analysis: A survey",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "Quality of service for workflows and web service processes",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "OBSERVER: An approach for query processing in global information systems based on interoperation across pre-existing ontologies",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "Semantic sensor web",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "Changing Focus on Interoperability in Information Systems: From System, Syntax, Structure to Semantics",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "Web service semantics-wsdl-s",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "METEOR-S web service annotation framework",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "METEOR-S WSDI: A scalable P2P infrastructure of registries for semantic publication and discovery of web services",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "System and method for creating a semantic web and its applications in browsing, searching, profiling, personalization and advertising",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "Semantic and schematic similarities between database objects: a context-based approach",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "A survey of hallucination in large foundation models",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "Service level agreement in cloud computing",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "Semantic e-workflow composition",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "Adding semantics to web services standards",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "Harnessing twitter\" big data\" for automatic emotion identification",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "OntoQA: Metric-based ontology quality analysis",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "Semantic gateway as a service architecture for iot interoperability",
+      "author": "Amit Sheth",
+      "qid": null
+    },
+    {
+      "title": "Antimicrobial potentials and structural disorder of human and animal defensins",
+      "author": "Mohamed Elzarei",
+      "qid": null
+    }
+  ],
+  "skipped": []
+}

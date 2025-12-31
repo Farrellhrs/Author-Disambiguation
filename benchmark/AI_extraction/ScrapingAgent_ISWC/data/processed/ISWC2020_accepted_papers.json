@@ -1,0 +1,298 @@
+[
+  {
+    "title": "Revealing Secrets in SPARQL Session Level",
+    "authors": [
+      "Xinyue Zhang",
+      "Meng Wang",
+      "Muhammad Saleem",
+      "Axel-Cyrille Ngonga Ngomo",
+      "Guilin Qi",
+      "Haofen Wang"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Detecting Different Forms of Semantic Shifts in Word Embeddings via Paradigmatic and Syntagmatic Association Changes",
+    "authors": [
+      "Anna Wegmann",
+      "Florian Lemmerich",
+      "Markus Strohmaier"
+    ],
+    "url": ""
+  },
+  {
+    "title": "ExCut: Explainable Embedding-based Clustering over Knowledge Graphs",
+    "authors": [
+      "Mohamed H. Gad-Elrab",
+      "Daria Stepanova",
+      "Trung-Kien Tran",
+      "Heike Adel",
+      "Gerhard Weikum"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Fantastic Knowledge Graph Embeddings and How to Find the Right Space for Them",
+    "authors": [
+      "Mojtaba Nayyeri",
+      "Chengjin Xu",
+      "Sahar Vahdati",
+      "Nadezhda Vassilyeva",
+      "Emanuel Sallinger",
+      "Hamed Shariat Yazdi",
+      "Jens Lehmann"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Temporal Knowledge Graph Embedding Model based on Additive Time Series Decomposition",
+    "authors": [
+      "Chengjin Xu",
+      "Nayyeri Mojtaba",
+      "Fouad Alkhoury",
+      "Hamed Shariat Yazdi",
+      "Jens Lehmann"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Generating Expressive Correspondences: An Approach based on User Knowledge Needs and A-box Relation Discovery",
+    "authors": [
+      "Elodie Thi\u00e9blin",
+      "Ollivier Haemmerl\u00e9",
+      "Cassia Trojahn"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Learning Short-term Differences and Long-term Dependencies for Entity Alignment",
+    "authors": [
+      "Jia Chen",
+      "Zhixu Li",
+      "Pengpeng Zhao",
+      "An Liu",
+      "Lei Zhao",
+      "Zhigang Chen",
+      "Xiangliang Zhang"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Weakly Supervised Short Text Categorization using World Knowledge",
+    "authors": [
+      "Rima T\u00fcrker",
+      "Lei Zhang",
+      "Mehwish Alam",
+      "Harald Sack"
+    ],
+    "url": ""
+  },
+  {
+    "title": "NABU \u2013 Multilingual Graph-based Neural RDF Verbalizer",
+    "authors": [
+      "Diego Moussallem",
+      "Dwaraknath Gnaneshwar",
+      "Thiago Castro Ferreira",
+      "Axel-Cyrille Ngonga Ngomo"
+    ],
+    "url": ""
+  },
+  {
+    "title": "KnowlyBERT \u2013 Hybrid Query Answering over Language Models and Knowledge Graphs",
+    "authors": [
+      "Jan-Christoph Kalo",
+      "Leandra Fichtel",
+      "Philipp Ehler",
+      "Wolf-Tilo Balke"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Prerequisites using domain-specific Knowledge Bases",
+    "authors": [
+      "Prajna Upadhyay",
+      "Maya Ramanath"
+    ],
+    "url": ""
+  },
+  {
+    "title": "CASQAD \u2013 A New Dataset For Context-aware Spatial Question Answering",
+    "authors": [
+      "Jewgeni Rose",
+      "Jens Lehmann"
+    ],
+    "url": "http://jens-lehmann.org"
+  },
+  {
+    "title": "HDTCat: let\u2019s make HDT scale",
+    "authors": [
+      "Dennis Diefenbach",
+      "Jose M. Gimenez-Garcia"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Squirrel \u2013 Crawling RDF Knowledge Graphs on the Web",
+    "authors": [
+      "Michael R\u00f6der",
+      "Geraldo de Souza",
+      "Axel-Cyrille Ngonga Ngomo"
+    ],
+    "url": "https://dice-research.org/MichaelRoeder"
+  },
+  {
+    "title": "OBA: An Ontology-Based Framework for Creating REST APIs for Knowledge Graphs",
+    "authors": [
+      "Daniel Garijo",
+      "Maximiliano Osorio"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Sch\u00edmatos: a SHACL-based Web-Form Generator for Knowledge Graph Editing",
+    "authors": [
+      "Sergio Jos\u00e9 Rodr\u00edguez M\u00e9ndez",
+      "Jesse Wright",
+      "Armin Haller",
+      "Kerry Taylor",
+      "Pouya Ghiasnezhad Omran"
+    ],
+    "url": "https://cecs.anu.edu.au/people/sergio-j-rodriguez-mendez"
+  },
+  {
+    "title": "OWL2Bench: A Benchmark for OWL 2 Ontologies",
+    "authors": [
+      "Gunjan Singh",
+      "Sumit Bhatia",
+      "Raghava Mutharaju"
+    ],
+    "url": "http://sumitbhatia.net/"
+  },
+  {
+    "title": "RuBQ: A Russian Dataset for Question Answering over Wikidata",
+    "authors": [
+      "Vladislav Korablinov",
+      "Pavel Braslavski"
+    ],
+    "url": "http://kansas.ru/pb/"
+  },
+  {
+    "title": "Ontology to formalize gesture-controlled interfaces in Internet of Things (IoT) systems",
+    "authors": [
+      "Madhawa Perera",
+      "Armin Haller",
+      "Matt Adcock",
+      "Sergio J. Rodr\u00edguez M\u00e9ndez"
+    ],
+    "url": "https://cecs.anu.edu.au/"
+  },
+  {
+    "title": "AI-KG: an Automatically Generated Knowledge Graph of Artificial Intelligence",
+    "authors": [
+      "Danilo Dess\u00ec",
+      "Francesco Osborne",
+      "Diego Reforgiato Recupero",
+      "Davide Buscaldi",
+      "Enrico Motta",
+      "Harald Sack"
+    ],
+    "url": "http://people.unica.it/diegoreforgiato/"
+  },
+  {
+    "title": "Nanomine: A Knowledge Graph for Nanocomposite Materials Science",
+    "authors": [
+      "James McCusker",
+      "Neha Keshan",
+      "Sabbir Rashid",
+      "Michael Deagen",
+      "Cate Brinson",
+      "Deborah McGuinness"
+    ],
+    "url": "http://tw.rpi.edu/web/person/Deborah_L_McGuinness"
+  },
+  {
+    "title": "Embedding-based Entity Alignment between Knowledge Graphs",
+    "authors": [
+      "Guo",
+      "Yuzhong Qu"
+    ],
+    "url": "https://doi.org/10.24963/ijcai.2019/754",
+    "error": false
+  },
+  {
+    "title": "Enriching Knowledge Bases with Interesting Negative Statements",
+    "authors": [
+      "Hiba Arnaout",
+      "Simon Razniewski",
+      "Gerhard Weikum"
+    ],
+    "url": "https://akbc.ws/2020/papers/pSLmyZKaS",
+    "error": false
+  },
+  {
+    "title": "Relation-Aware Entity Alignment for Heterogeneous Knowledge Graphs",
+    "authors": [
+      "Yuting Wu",
+      "Xiao Liu",
+      "Yansong Feng",
+      "Zheng Wang",
+      "Rui Yan",
+      "Dongyan Zhao"
+    ],
+    "url": "https://doi.org/10.24963/ijcai.2019/733",
+    "error": false
+  },
+  {
+    "title": "Representation Learning for Attributed Multiplex Heterogeneous Network",
+    "authors": [
+      "Yukuo Cen",
+      "Xu Zou",
+      "Jianwei Zhang",
+      "Hongxia Yang",
+      "Jingren Zhou",
+      "Jie Tang"
+    ],
+    "url": "https://dl.acm.org/doi/10.1145/3292500.3330964",
+    "error": false
+  },
+  {
+    "title": "Dividing the Ontology Alignment Task with Semantic Embeddings and Logic-based Modules",
+    "authors": [
+      "Ernesto Jimenez-Ruiz",
+      "Asan Agibetov",
+      "Jiaoyan Chen",
+      "Matthias Samwald",
+      "Valerie Cross"
+    ],
+    "url": "http://ecai2020.eu/papers/792_paper.pdf",
+    "error": false
+  },
+  {
+    "title": "Learning Triple Embeddings from Knowledge Graphs",
+    "authors": [
+      "Valeria Fionda",
+      "Giuseppe Pirr\u00f2"
+    ],
+    "url": "https://doi.org/10.1609/aaai.v34i04.5800",
+    "error": false
+  },
+  {
+    "title": "Adaptive Low-level Storage of Very Large Knowledge Graphs",
+    "authors": [
+      "Jacopo Urbani",
+      "Ceriel Jacobs"
+    ],
+    "url": "https://dl.acm.org/doi/10.1145/3366423.3380246",
+    "error": false
+  },
+  {
+    "title": "Stream Reasoning Agents",
+    "authors": [
+      "Riccardo Tommasini",
+      "Davide Calvaresi",
+      "Jean-Paul Calbimonte"
+    ],
+    "url": "https://dl.acm.org/doi/abs/10.5555/3306127.3331894",
+    "error": false
+  }
+]

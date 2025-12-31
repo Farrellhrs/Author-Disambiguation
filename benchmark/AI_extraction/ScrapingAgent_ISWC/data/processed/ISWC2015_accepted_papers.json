@@ -1,0 +1,239 @@
+[
+  {
+    "title": "CogMap: A Cognitive Support Approach to Property and Instance Alignment",
+    "authors": [
+      "Jan Noessner",
+      "David Martin",
+      "Peter Yeh",
+      "Peter Patel-Schneider"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A Flexible Framework for Understanding the Dynamics of Evolving RDF Datasets",
+    "authors": [
+      "Yannis Roussakis",
+      "Ioannis Chrysakis",
+      "Kostas Stefanidis",
+      "Giorgos Flouris",
+      "Yannis Stavrakas"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Semantic Bias in Data Matching Model Selection",
+    "authors": [
+      "Mayank Kejriwal",
+      "Daniel P. Miranker"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Serving DBPedia with DOLCE - More than Just Adding a Cherry on Top",
+    "authors": [
+      "Heiko Paulheim",
+      "Aldo Gangemi"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Publishing without Publishers: a Decentralized Approach to Dissemination, Retrieval, and Archiving of Data",
+    "authors": [
+      "Tobias Kuhn",
+      "Christine Chichester",
+      "Michael Krauthammer",
+      "Michel Dumontier"
+    ],
+    "url": ""
+  },
+  {
+    "title": "General Terminology Induction in OWL",
+    "authors": [
+      "Viachaslau Sazonau",
+      "Uli Sattler",
+      "Gavin Brown"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Rewriting-based Instance Retrieval for Negated Concepts in Description Logic Ontologies",
+    "authors": [
+      "Jianfeng Du",
+      "Jeff Z. Pan"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Improving Entity Retrieval on Structured Data",
+    "authors": [
+      "Besnik Fetahu",
+      "Ujwal Gadiraju",
+      "Stefan Dietze"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Adding DL-Lite TBoxes to Proper Knowledge Bases",
+    "authors": [
+      "Giuseppe De Giacomo",
+      "Hector Levesque"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Opportunistic Linked Data Querying through Approximate Membership Metadata",
+    "authors": [
+      "Miel Vander Sande",
+      "Ruben Verborgh",
+      "Joachim Van Herwegen",
+      "Erik Mannens",
+      "Rik Van de Walle"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Interest-based RDF Update Propagation",
+    "authors": [
+      "Kemele M. Endris",
+      "Sidra Faisel",
+      "Fabrizio Orlandi",
+      "S\u00f6ren Auer",
+      "Simon Scerri"
+    ],
+    "url": ""
+  },
+  {
+    "title": "LANCE: Piercing to the Heart of Instance Matching Tools",
+    "authors": [
+      "Tzanina Saveta",
+      "Evangelia Daskalaki",
+      "Giorgos Flouris",
+      "Irini Fundulaki",
+      "Melanie Herschel",
+      "Axel-Cyrille Ngonga Ngomo"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Explaining and Suggesting Relatedness in Knowledge Graphs",
+    "authors": [
+      "Giuseppe Pirr\u00f2"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Assessing and Refining Mappings to RDF to Improve Data Quality",
+    "authors": [
+      "Sebastian Hellmann",
+      "Rik Van de Walle"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Drug Encyclopedia - a Linked Data Application for Physicians",
+    "authors": [
+      "Jakub Koz\u00e1k",
+      "Martin Ne\u010dask\u00fd",
+      "Jaroslav Pokorny"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Building and Using a Knowledge Graph to Combat Human Trafficking",
+    "authors": [
+      "Pedro Szekely",
+      "Craig Knoblock",
+      "Jason Slepicka",
+      "Chengye Yin",
+      "Andrew Philpot",
+      "Amandeep Singh",
+      "Dipsy Kapoor",
+      "Prem Natarajan",
+      "Daniel Marcu",
+      "Kevin Knight",
+      "David Stallard",
+      "Steve Minton",
+      "Brian Amanatullah",
+      "Todd Hughes",
+      "Mike Tamayo",
+      "David Flynt",
+      "Rachel Artiss",
+      "Shih-Fu Chang",
+      "Tao Chen",
+      "Subessware S. Karunamoorthy"
+    ],
+    "url": ""
+  },
+  {
+    "title": "TR Discover: A Natural Language Interface for Querying and Analyzing Interlinked Datasets",
+    "authors": [
+      "Dezhao Song",
+      "Frank Schilder",
+      "Charese Smiley",
+      "Chris Brew",
+      "Tom Zielund",
+      "Hiroko Bretz",
+      "Robert Martin",
+      "Chris Dale",
+      "John Duprey",
+      "Tim Miller",
+      "Johanna Harrison"
+    ],
+    "url": ""
+  },
+  {
+    "title": "ASSESS - Automatic Self-Assessment Using Linked Data",
+    "authors": [
+      "Lorenz B\u00fchmann",
+      "Ricardo Usbeck",
+      "Axel-Cyrille Ngonga Ngomo"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Data Access Linking and Integration with DALI: building a Safety Net for an Ocean of City Data",
+    "authors": [
+      "Vanessa Lopez",
+      "Martin Stephenson",
+      "Spyros Kotoulas",
+      "Pierpaolo Tommasi"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A Generic RDF Transformation Software and its Application to an Online Translation Service for Common Languages of Linked Data",
+    "authors": [
+      "Olivier Corby",
+      "Catherine Faron Zucker",
+      "Fabien Gandon"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Automatic Curation of Clinical Trials Data in LinkedCT",
+    "authors": [
+      "Oktie Hassanzadeh",
+      "Ren\u00e9e J Miller"
+    ],
+    "url": ""
+  },
+  {
+    "title": "LSQ: Linked SPARQL Queries Dataset",
+    "authors": [
+      "Muhammad Saleem",
+      "Muhammad Intizar Ali",
+      "Qaiser Mehmood",
+      "Aidan Hogan",
+      "Axel-Cyrille Ngonga Ngomo"
+    ],
+    "url": ""
+  },
+  {
+    "title": "FraPPE: a vocabulary to represent heterogeneous spatio-temporal data to support visual analytics",
+    "authors": [
+      "Marco Balduini",
+      "Emanuele Della Valle"
+    ],
+    "url": ""
+  }
+]

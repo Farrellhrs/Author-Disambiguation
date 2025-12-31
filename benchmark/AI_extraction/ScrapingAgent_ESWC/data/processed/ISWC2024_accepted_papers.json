@@ -1,0 +1,410 @@
+[
+  {
+    "title": "AdaptLIL: A Real-Time Adaptive Linked Indented List Visualization for Ontology Mapping",
+    "authors": [
+      "Bo Fu",
+      "Nicholas Chow"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Advancing Robotic Perception with Perceived-Entity Linking",
+    "authors": [
+      "Mark Adamik",
+      "Romana Pernisch",
+      "Ilaria Tiddi",
+      "Stefan Schlobach"
+    ],
+    "url": ""
+  },
+  {
+    "title": "BLINK: Blank Node Matching Using Embeddings",
+    "authors": [
+      "Alexander Becker",
+      "Mohamed Ahmed Sherif",
+      "Axel-Cyrille Ngonga Ngomo"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Compiling SHACL into SQL",
+    "authors": [
+      "Maxime Jakubowski",
+      "Jan Van den Bussche"
+    ],
+    "url": ""
+  },
+  {
+    "title": "CRAWD: Sampling-Based Estimation of Count-Distinct SPARQL Queries",
+    "authors": [
+      "Thi Hoang Thi Pham",
+      "Pascal Molli",
+      "Brice N\u00e9delec",
+      "Hala Skaf-Molli",
+      "Julien Aimonier-Davat"
+    ],
+    "url": ""
+  },
+  {
+    "title": "DISCIE \u2013 Discriminative Closed Information Extraction",
+    "authors": [
+      "Cedric M\u00f6ller",
+      "Ricardo Usbeck"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Distilling Event Sequence Knowledge From Large Language Models",
+    "authors": [
+      "Somin Wadhwa",
+      "Oktie Hassanzadeh",
+      "Debarun Bhattacharjya",
+      "Ken Barker",
+      "Jian Ni"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Do LLMs Really Adapt to Domains? An Ontology Learning Perspective",
+    "authors": [
+      "Huu Tan Mai",
+      "Cuong Xuan Chu",
+      "Heiko Paulheim"
+    ],
+    "url": ""
+  },
+  {
+    "title": "DUNKS: Chunking and Summarizing Large and Heterogeneous Data for Dataset Search",
+    "authors": [
+      "Qiaosheng Chen",
+      "Xiao Zhou",
+      "Zhiyang Zhang",
+      "Gong Cheng"
+    ],
+    "url": ""
+  },
+  {
+    "title": "eSPARQL: Representing and Reconciling Agnostic and Atheistic Beliefs in RDF-star knowledge graphs",
+    "authors": [
+      "Xinyi Pan",
+      "Daniel Hernandez",
+      "Philipp Seifer",
+      "Ralf L\u00e4mmel",
+      "Steffen Staab"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Expanding the Scope: Inductive Knowledge Graph Reasoning with Multi-Starting Progressive Propagation",
+    "authors": [
+      "Zhoutian Shao",
+      "Yuanning Cui",
+      "Wei Hu"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Exploiting Distant Supervision to Learn Semantic Descriptions of Tables with Overlapping Data",
+    "authors": [
+      "Binh Vu",
+      "Craig Knoblock",
+      "Basel Shbita",
+      "Fandel Lin"
+    ],
+    "url": ""
+  },
+  {
+    "title": "KROWN: A Benchmark for RDF Graph Materialisation",
+    "authors": [
+      "Dylan Van Assche",
+      "David Chaves-Fraga",
+      "Anastasia Dimou"
+    ],
+    "url": ""
+  },
+  {
+    "title": "SciHyp: A Fine-grained Dataset Describing Hypotheses and Their Components from Scientific Articles",
+    "authors": [
+      "Rosni Vasu",
+      "Cristina Sarasua",
+      "Abraham Bernstein"
+    ],
+    "url": ""
+  },
+  {
+    "title": "SparkKG-ML: A Library to Facilitate end\u2013to\u2013end Large\u2013scale Machine Learning over Knowledge Graphs in Python",
+    "authors": [
+      "Bedirhan Gergin",
+      "Charalampos Chelmis"
+    ],
+    "url": ""
+  },
+  {
+    "title": "The ICS-SEC KG: An Integrated Cybersecurity Resource for Industrial Control Systems",
+    "authors": [
+      "Kabul Kurniawan",
+      "Elmar Kiesling",
+      "Dietmar Winkler",
+      "Andreas Ekelhart"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Developing Application Profiles for Enhancing Data and Workflows in Cultural Heritage Digitisation Processes",
+    "authors": [
+      "Sebastian Barzaghi",
+      "Ivan Heibi",
+      "Arianna Moretti",
+      "Silvio Peroni"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Increasing the Accuracy of LLM Question-Answering Systems on SQL Databases with Ontologies",
+    "authors": [
+      "Dean Allemang",
+      "Juan F. Sequeda"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Integrating Large Language Models and Knowledge Graphs for Extraction and Validation of Textual Test Data",
+    "authors": [
+      "Antonio De Santis",
+      "Marco Balduini",
+      "Federico De Santis",
+      "Andrea Proia",
+      "Arsenio Leo",
+      "Marco Brambilla",
+      "Emanuele Della Valle"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Intelligent Urban Traffic Management via Semantic Interoperability across Multiple Heterogeneous Mobility Data Sources",
+    "authors": [
+      "Mario Scrocca",
+      "Marco Grassi",
+      "Marco Comerio",
+      "Valentina Anita Carriero",
+      "Tiago Delgado Dias",
+      "Ana Vieira Da Silva",
+      "Irene Celino"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Leveraging Knowledge Graphs for Earth System Dataset Discovery",
+    "authors": [
+      "Vincent Armant",
+      "Felipe Vargas-Rojas",
+      "Victoria Agazzi",
+      "Jean-Christophe Desconnets",
+      "Isabelle Mougenot",
+      "Valentina Beretta",
+      "Stephane Debard",
+      "Danai Symeonidou",
+      "Amira Mouakher",
+      "Joris Gu\u00e9rin",
+      "Thibault Catry",
+      "Emmanuel Roux"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Quality in Color: Using Knowledge Graphs for Enhanced Quality Control in an Automotive Paintshop",
+    "authors": [
+      "Bram Steenwinckel",
+      "Colin Soete",
+      "Pieter Moens",
+      "Joris Mussche",
+      "Sofie Van Hoecke",
+      "Femke Ongenae"
+    ],
+    "url": ""
+  },
+  {
+    "title": "EL++ Description Logic",
+    "authors": [
+      "Atalay Mert Ileri",
+      "Hande McGinty"
+    ],
+    "url": ""
+  },
+  {
+    "title": "N3.js Reasoner: Implementing reasoning in N3.js",
+    "authors": [
+      "Jesse Wright"
+    ],
+    "url": ""
+  },
+  {
+    "title": "The Linguistic Linked Open Data Cloud: Phenomenal Cosmic Powers\u2026 Itty Bitty Quality Space!",
+    "authors": [
+      "Pasquale Esposito",
+      "Maria Angela Pellegrino",
+      "Vittorio Scarano",
+      "Gabriele Tuozzo"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Towards Binarizing Knowledge Graph Embeddings for Node Classification",
+    "authors": [
+      "Vitor Faria de Souza",
+      "Heiko Paulheim"
+    ],
+    "url": ""
+  },
+  {
+    "title": "WikiCausal: Corpus and Evaluation Framework for Causal Knowledge Graph Construction",
+    "authors": [
+      "Oktie Hassanzadeh"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Should All Semantic Web Reasoners Include a Neural Network?",
+    "authors": [
+      "Jeff Heflin",
+      "Yifan Zhang"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Visual Causal Question and Answering with Knowledge Graph Link Prediction",
+    "authors": [
+      "Utkarshani Jaimini",
+      "Cory Henson",
+      "Amit Sheth"
+    ],
+    "url": ""
+  },
+  {
+    "title": "openCypher over RDF: Connecting Two Worlds",
+    "authors": [
+      "Michael Schmidt",
+      "Brad Bebee",
+      "Willem Broekema",
+      "Mohamed Elzarei",
+      "Carlos Manuel Lopez Enriquez",
+      "Marcin Neyman",
+      "Florian Schmedding",
+      "Andreas Steigmiller",
+      "Bryan Thompson",
+      "Geo Varkey",
+      "Gregory Todd Williams",
+      "Amanda Xiang"
+    ],
+    "url": ""
+  },
+  {
+    "title": "PKGCubes: Personalizing Multidimensional Data Analytics through Personal Knowledge Graph Cubes",
+    "authors": [
+      "Fouad Zablith",
+      "Shadi Youssef"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Farm Explorer: A Tool for Calculating Transparent Green House Gas Emissions",
+    "authors": [
+      "Milan Markovic",
+      "Stefano Germano",
+      "Daniel Garijo",
+      "Peter Edwards",
+      "Andy Li",
+      "Tewodros Ayall",
+      "Rachael Ramsey",
+      "Georgios Leontidis"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Shapes-rs: A Rust Library for handling Shapes and RDF Data in Rust",
+    "authors": [
+      "Jose Emilio Labra Gayo",
+      "\u00c1ngel Iglesias Pr\u00e9stamo",
+      "Diego Mart\u00edn Fern\u00e1ndez",
+      "Marc Antoine Arnaud"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Towards Authoring of Vocabularies and Application Profiles using Dataspecer",
+    "authors": [
+      "Jakub Kl\u00edmek",
+      "\u0160t\u011bp\u00e1n Stenchl\u00e1k",
+      "Adam Polick\u00fd",
+      "Petr \u0160koda",
+      "Martin Ne\u010dask\u00fd"
+    ],
+    "url": ""
+  },
+  {
+    "title": "University of Maryland, Baltimore County",
+    "authors": [],
+    "url": "https://www.usmd.edu",
+    "error": false
+  },
+  {
+    "title": "Accreditation",
+    "authors": [],
+    "url": "https://about.umbc.edu/accreditation/",
+    "error": false
+  },
+  {
+    "title": "Equal Opportunity",
+    "authors": [],
+    "url": "https://oei.umbc.edu/discrimination-policy/%20",
+    "error": false
+  },
+  {
+    "title": "Privacy Policy",
+    "authors": [],
+    "url": "https://privacy.umbc.edu/",
+    "error": false
+  },
+  {
+    "title": "Title IX",
+    "authors": [],
+    "url": "https://oei.umbc.edu/gender-discrimination-sexual-misconduct/",
+    "error": false
+  },
+  {
+    "title": "Web Accessibility",
+    "authors": [],
+    "url": "https://accessibility.umbc.edu/digital-content-accessibility/website-accessibility/",
+    "error": false
+  },
+  {
+    "title": "Consumer Information",
+    "authors": [],
+    "url": "https://enrollment.umbc.edu/consumer_info/",
+    "error": false
+  },
+  {
+    "title": "Subscribe to UMBC Weekly Top Stories",
+    "authors": [],
+    "url": "",
+    "error": false
+  },
+  {
+    "title": "I am interested in: Undergraduate",
+    "authors": [],
+    "url": "https://umbc.edu/go/undergrad-rfi-sites",
+    "error": false
+  },
+  {
+    "title": "I am interested in: Graduate",
+    "authors": [],
+    "url": "https://umbc.edu/go/grad-rfi-sites",
+    "error": false
+  },
+  {
+    "title": "I am interested in: Professional Masters",
+    "authors": [],
+    "url": "https://umbc.edu/go/dps-rfi-sites",
+    "error": false
+  }
+]

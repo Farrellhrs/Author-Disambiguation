@@ -1,0 +1,1314 @@
+{
+  "linked": [
+    {
+      "paper_title": "Extracting novel facts from tables for knowledge graph completion",
+      "paper_qid": "Q137382590",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Tab2know: Building a knowledge base from tables in scientific papers",
+      "paper_qid": "Q137382591",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Predicting the diagnostic information of tandem mass spectra of environmentally relevant compounds using machine learning",
+      "paper_qid": "Q137382594",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Takco: A platform for extracting novel facts from tables",
+      "paper_qid": "Q137382595",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Results of semtab 2024",
+      "paper_qid": "Q137382596",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Wikary: A Dataset of N-ary Wikipedia Tables Matched to Qualified Wikidata Statements.",
+      "paper_qid": "Q137382597",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Extracting n-ary facts from wikipedia table clusters",
+      "paper_qid": "Q137382599",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Towards a Semantic Model for Textual Entailment Annotation",
+      "paper_qid": "Q137382600",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Retrieval-based Question Answering with Passage Expansion using a Knowledge Graph",
+      "paper_qid": "Q137382601",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Minimalist Entity Disambiguation for Mid-Resource Languages",
+      "paper_qid": "Q137382603",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Column Vocabulary Association (CVA): semantic interpretation of dataless tables",
+      "paper_qid": "Q137382605",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Generative expression constrained knowledge-based decoding for open data",
+      "paper_qid": "Q137382607",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Constrained LLM-Based Query Generation for Question Answering on Official Statistics",
+      "paper_qid": "Q137382608",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Understanding Distantly Supervised Relation Extraction through Semantic Error Analysis",
+      "paper_qid": "Q137382609",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Extracting new knowledge from web tables: novelty or confidence",
+      "paper_qid": "Q137382610",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "A Proof-Based Annotation Platform of Textual Entailment",
+      "paper_qid": "Q137382612",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Annotating by Proving using SemAnTE",
+      "paper_qid": "Q137382613",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Using a first-order theorem prover in the SemAnTE framework",
+      "paper_qid": "Q137382616",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Linked Open Simulations: An Ontology-Based Approach for System Dynamics Models on Insight Maker",
+      "paper_qid": "Q137382618",
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "An empirical examination of the mechanisms mediating between high-performance work systems and the performance of Japanese organizations.",
+      "paper_qid": "Q137382619",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Corporate social responsibility: An overview and new research directions: Thematic issue on corporate social responsibility",
+      "paper_qid": "Q137382620",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "THROUGH THE LOOKING GLASS OF A SOCIAL SYSTEM: CROSS‐LEVEL EFFECTS OF HIGH‐PERFORMANCE WORK SYSTEMS ON EMPLOYEES’ATTITUDES",
+      "paper_qid": "Q137382621",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Extending the chain of relationships among organizational justice, social exchange, and employee reactions: The role of contract violations",
+      "paper_qid": "Q137382622",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "An examination of crossover and spillover effects of spousal and expatriate cross-cultural adjustment on expatriate outcomes.",
+      "paper_qid": "Q137382623",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "An integrative view of international experience",
+      "paper_qid": "Q137382624",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "A critical review of expatriate adjustment research through a multiple stakeholder view: Progress, emerging trends, and prospects",
+      "paper_qid": "Q137382625",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Employment flexibility and firm performance: Examining the interaction effects of employment mode, environmental dynamism, and technological intensity",
+      "paper_qid": "Q137382626",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Where do we go from here? New perspectives on the black box in strategic human resource management research",
+      "paper_qid": "Q137382627",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Employee self-enhancement motives and job performance behaviors: investigating the moderating effects of employee role ambiguity and managerial perceptions of employee commitment.",
+      "paper_qid": "Q137382628",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Top management team functional diversity and organizational innovation in China: The moderating effects of environment",
+      "paper_qid": "Q137382629",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Do high-commitment work systems affect creativity? A multilevel combinational approach to employee creativity.",
+      "paper_qid": "Q137382631",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Me or we? The role of personality and justice as other-centered antecedents to innovative citizenship behaviors within organizations.",
+      "paper_qid": "Q137382632",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Matching leadership styles with employment modes: Strategic human resource management perspective",
+      "paper_qid": "Q137382633",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Antecedents and consequences of the perceived adjustment of Japanese expatriates in the USA",
+      "paper_qid": "Q137382634",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The role of goal orientation during expatriation: A cross-sectional and longitudinal investigation.",
+      "paper_qid": "Q137382635",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Disentangling the effects of CEO turnover and succession on organizational capabilities: A social network perspective",
+      "paper_qid": "Q137382636",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Too many motives? The interactive effects of multiple motives on organizational citizenship behavior.",
+      "paper_qid": "Q137382637",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Applying uncertainty management theory to employee voice behavior: An integrative investigation",
+      "paper_qid": "Q137382639",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The Roles of International Nonwork Experiences",
+      "paper_qid": "Q137382640",
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Comparison of texture features based on Gabor filters",
+      "paper_qid": "Q137382641",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Trainable COSFIRE filters for vessel delineation with application to retinal images",
+      "paper_qid": "Q137382643",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Contour detection based on nonclassical receptive field inhibition",
+      "paper_qid": "Q137382644",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Edge and line oriented contour detection: State of the art",
+      "paper_qid": "Q137382645",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "MED-NODE: A computer-assisted melanoma diagnosis system using non-dermoscopic images",
+      "paper_qid": "Q137382648",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Non-linear operator for oriented texture",
+      "paper_qid": "Q137382649",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Audio surveillance of roads: A system for detecting anomalous sounds",
+      "paper_qid": "Q137382651",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Distance sets for shape filters and shape recognition",
+      "paper_qid": "Q137382652",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Contour and boundary detection improved by surround suppression of texture edges",
+      "paper_qid": "Q137382653",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Computational models of visual neurons specialised in the detection of periodic and aperiodic oriented visual stimuli: bar and grating cells",
+      "paper_qid": "Q137382654",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Survey of feature selection and extraction techniques for stock market prediction",
+      "paper_qid": "Q137382655",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Reliable detection of audio events in highly noisy environments",
+      "paper_qid": "Q137382656",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "A framework for feature selection through boosting",
+      "paper_qid": "Q137382658",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Systolic Parallel Processing",
+      "paper_qid": "Q137382659",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Trainable COSFIRE filters for keypoint detection and pattern recognition",
+      "paper_qid": "Q137382661",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Artistic edge and corner enhancing smoothing",
+      "paper_qid": "Q137382663",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Suppression of contour perception by band-limited noise and its relation to nonclassical receptive field inhibition",
+      "paper_qid": "Q137382665",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Biologically motivated computationally intensive approaches to image pattern recognition",
+      "paper_qid": "Q137382666",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "A CORF computational model of a simple cell that relies on LGN input outperforms the Gabor function model",
+      "paper_qid": "Q137382667",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Automatic detection of vascular bifurcations in segmented retinal images using trainable COSFIRE filters",
+      "paper_qid": "Q137382668",
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Message-oriented middleware for smart grids",
+      "paper_qid": "Q137382669",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "A pilot for proactive maintenance in industry 4.0",
+      "paper_qid": "Q137382670",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Q-NiGHT: Adding qos to data centric storage in non-uniform sensor networks",
+      "paper_qid": "Q137382671",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Convergence of Smart Grid ICT architectures for the last mile",
+      "paper_qid": "Q137382672",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The arrowhead framework architecture",
+      "paper_qid": "Q137382674",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Dealing with nonuniformity in data centric storage for wireless sensor networks",
+      "paper_qid": "Q137382677",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Message oriented middleware with QoS support for smart grids",
+      "paper_qid": "Q137382678",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "QoS-as-a-Service in the Local Cloud",
+      "paper_qid": "Q137382680",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Arrowhead compliant virtual market of energy",
+      "paper_qid": "Q137382682",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "A methodology for the design of safety-compliant and secure communication of autonomous vehicles",
+      "paper_qid": "Q137382683",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Distributed erasure coding in data centric storage for wireless sensor networks",
+      "paper_qid": "Q137382684",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "An open source framework approach to support condition monitoring and maintenance",
+      "paper_qid": "Q137382685",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The MANTIS book: cyber physical system based proactive collaborative maintenance",
+      "paper_qid": "Q137382687",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "A novel relay selection game in cooperative wireless networks based on combinatorial optimization",
+      "paper_qid": "Q137382689",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Hivory: Range queries on hierarchical voronoi overlays",
+      "paper_qid": "Q137382691",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "RoutesMobilityModel: easy realistic mobility simulation using external information services",
+      "paper_qid": "Q137382694",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The ENCOURAGE ICT architecture for heterogeneous smart grids",
+      "paper_qid": "Q137382697",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "A model with applications for data survivability in critical infrastructures",
+      "paper_qid": "Q137382698",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Machine learning-based algorithms to estimate thermal dynamics of residential buildings with energy flexibility",
+      "paper_qid": "Q137382700",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Towards secure middleware for embedded peer-to-peer systems: Objectives and requirements",
+      "paper_qid": "Q137382702",
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "HDL-Towards a Harmonized Dataset Model for Open Data Portals.",
+      "paper_qid": "Q137382735",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Roomba: An extensible framework to validate and build dataset profiles",
+      "paper_qid": "Q137382737",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "What’s up LOD cloud? Observing the state of linked open data cloud metadata",
+      "paper_qid": "Q137382738",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Data quality principles in the semantic web",
+      "paper_qid": "Q137382741",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Towards an objective assessment framework for linked data quality: Enriching dataset profiles with quality indicators",
+      "paper_qid": "Q137382742",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Roomba: Automatic validation, correction and generation of dataset metadata",
+      "paper_qid": "Q137382744",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "3cixty@ expo milano 2015: Enabling visitors to explore a smart city",
+      "paper_qid": "Q137382745",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The 3cixty knowledge base for expo milano 2015: Enabling visitors to explore the city",
+      "paper_qid": "Q137382746",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Improving schema matching with linked data",
+      "paper_qid": "Q137382747",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "RUBIX: a framework for improving data integration with linked data",
+      "paper_qid": "Q137382749",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "What are the Important Properties of an Entity? Comparing Users and Knowledge Graph Point of View",
+      "paper_qid": "Q137382750",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "SNARC-An approach for aggregating and recommending contextualized social content",
+      "paper_qid": "Q137382751",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Rapid Graph Generation from Job Descriptions: Combining Taxonomies and LLMs",
+      "paper_qid": "Q137382753",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Enabling Self-Service Data Provisioning Through Semantic Enrichment of Data",
+      "paper_qid": "Q137382755",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Beyond generic skills: creating capability-centric, company-specific knowledge graphs from job descriptions",
+      "paper_qid": "Q137382757",
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Implementation of artificial intelligence for financial process innovation of commercial banks",
+      "paper_qid": "Q137382787",
+      "author_name": "Ahmad Assaf",
+      "author_qid": "Q137375914",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Analysis of the impact of fintech firms’ lending on the expansion of service base companies in Jordan",
+      "paper_qid": "Q137382788",
+      "author_name": "Ahmad Assaf",
+      "author_qid": "Q137375914",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Hotspots and trends of financial technology (FinTech) research: A bibliometric analysis",
+      "paper_qid": "Q137382789",
+      "author_name": "Ahmad Assaf",
+      "author_qid": "Q137375914",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Islamic Financing Mechanisms for Renewable Energy Projects: Mapping Research Trends and Future Directions",
+      "paper_qid": "Q137382790",
+      "author_name": "Ahmad Assaf",
+      "author_qid": "Q137375914",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Exploring the relationship between Fintech solutions and HRM efficiency in Jordanian banking",
+      "paper_qid": "Q137382792",
+      "author_name": "Ahmad Assaf",
+      "author_qid": "Q137375914",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "IMPLEMENTATION OF ARTIFICIAL INTELLIGENCE FOR FINANCIAL 1 INTRODUCTION Artificial intelligence (AI) is the intelligence of robots, not humans. Most academic textbooks …",
+      "paper_qid": "Q137382793",
+      "author_name": "Ahmad Assaf",
+      "author_qid": "Q137375914",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Profitability Indicators and Stock Price Dynamics: Insights from the Saudi Islamic Banking Sector [2014–2023]",
+      "paper_qid": "Q137382794",
+      "author_name": "Ahmad Assaf",
+      "author_qid": "Q137375914",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The ssn ontology of the w3c semantic sensor network incubator group",
+      "paper_qid": "Q137382825",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "A survey of the semantic specification of sensors",
+      "paper_qid": "Q137382826",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Sensor search techniques for sensing as a service architecture for the internet of things",
+      "paper_qid": "Q137382827",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The Stimulus-Sensor-Observation Ontology Design Pattern and its Integration into the Semantic Sensor Network Ontology.",
+      "paper_qid": "Q137382828",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Context-aware sensor search, selection and ranking model for internet of things middleware",
+      "paper_qid": "Q137382829",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The semantic sensor network ontology",
+      "paper_qid": "Q137382830",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Semantic Sensor Network XG Final Report, W3C Incubator Group Report (2011)",
+      "paper_qid": "Q137382834",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Farming the web of things",
+      "paper_qid": "Q137382835",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Reasoning about sensors and compositions.",
+      "paper_qid": "Q137382836",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Semantic-driven configuration of internet of things middleware",
+      "paper_qid": "Q137382838",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Sensor Data Provenance: SSNO and PROV-O Together At Last.",
+      "paper_qid": "Q137382840",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Semantic sensor network XG final report",
+      "paper_qid": "Q137382843",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "A model for efficient and accurate interaction with elastic objects in haptic virtual environments",
+      "paper_qid": "Q137382844",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Role-based access control for data service integration",
+      "paper_qid": "Q137382845",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Combining process and sensor ontologies to support geo-sensor data retrieval",
+      "paper_qid": "Q137382846",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Semantics-based Plug-and-Play Configuration of Sensor Network Services.",
+      "paper_qid": "Q137382848",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Semantic Web Enabled Smart Farm with GSN.",
+      "paper_qid": "Q137382849",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Visualizing OWL 2 using diagrams",
+      "paper_qid": "Q137382851",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "A use case in semantic modelling and ranking for the sensor web",
+      "paper_qid": "Q137382852",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The SSN Ontology of the Semantic Sensor Networks Incubator Group",
+      "paper_qid": "Q137382853",
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The Semantic Web",
+      "paper_qid": "Q137382877",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Resource description framework (RDF) model and syntax specification",
+      "paper_qid": "Q137382878",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "OWL-S: Semantic markup for web services",
+      "paper_qid": "Q137382880",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "DAML-S: Web service description for the semantic web",
+      "paper_qid": "Q137382881",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "DAML-S: Semantic Markup For Web Services",
+      "paper_qid": "Q137382882",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The role of frame-based representation on the semantic web",
+      "paper_qid": "Q137382884",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Embracing\" Web 3.0\"",
+      "paper_qid": "Q137382886",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Web metadata: A matter of semantics",
+      "paper_qid": "Q137382887",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The semantic web and its languages",
+      "paper_qid": "Q137382888",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "A semantic context-aware access control framework for secure collaborations in pervasive computing environments",
+      "paper_qid": "Q137382890",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "DAML-S: Web service description for the semantic Web",
+      "paper_qid": "Q137382892",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "The semantic web",
+      "paper_qid": "Q137382894",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Context representation and reasoning in pervasive computing: a review",
+      "paper_qid": "Q137382895",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Guest editors' introduction: Semantic web services",
+      "paper_qid": "Q137382896",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Configurable, mixed-initiative systems for planning and scheduling",
+      "paper_qid": "Q137382897",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "sTuples: semantic tuple spaces",
+      "paper_qid": "Q137382899",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Resource description framework (RDF) model and syntax specification. W3C Recommendation, 1999",
+      "paper_qid": "Q137382900",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Daml+ oil",
+      "paper_qid": "Q137382901",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Method and apparatus for distributing computation closures",
+      "paper_qid": "Q137382902",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Describing web services using OWL-S and WSDL",
+      "paper_qid": "Q137382904",
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Antimicrobial activities of chicken β-defensin (4 and 10) peptides against pathogenic bacteria and fungi",
+      "paper_qid": "Q137382908",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Phylogenetic analysis using d-loop marker of mtDNA of Saudi native chicken strains",
+      "paper_qid": "Q137382911",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Using cytochrome b gene of mtDNA as a DNA barcoding marker in chicken strains",
+      "paper_qid": "Q137382913",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Identification of fraud (with pig stuffs) in chicken-processed meat through information of mitochondrial cytochrome b",
+      "paper_qid": "Q137382914",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Epigallocatechin-3-gallate inhibits tax-dependent activation of nuclear factor kappa B and of matrix metalloproteinase 9 in human T-cell lymphotropic virus-1 positive leukemia …",
+      "paper_qid": "Q137382915",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "DNA barcode through cytochrome b gene information of mtDNA in native chicken strains",
+      "paper_qid": "Q137382918",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Chicken cathelicidins as potent intrinsically disordered biocides with antimicrobial activity against infectious pathogens",
+      "paper_qid": "Q137382919",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Molecular detection of adulteration in chicken products based on mitochondrial 12S rRNA gene",
+      "paper_qid": "Q137382920",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "CHARACTERIZATION OF TWO EGYPTIAN NATIVE CHICKEN BREEDS USING GENETIC AND IMMUNOLOGICAL PARAMETERS",
+      "paper_qid": "Q137382921",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Molecular evolution of cytochrome C oxidase-I protein of insects living in Saudi Arabia",
+      "paper_qid": "Q137382922",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Abundance and functional roles of intrinsic disorder in the antimicrobial peptides of the NK-lysin family",
+      "paper_qid": "Q137382923",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Biocidal activity of chicken defensin-9 against microbial pathogens",
+      "paper_qid": "Q137382926",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "New Haplotypes of the ATP Synthase Subunit 6 Gene of Mitochondrial DNA are Associated with Acute Lymphoblastic Leukemia in Saudi Arabia",
+      "paper_qid": "Q137382927",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Anticancer activity of chicken cathelicidin peptides against different types of cancer",
+      "paper_qid": "Q137382928",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Novel Mutations in the Displacement Loop of Mitochondrial DNA are Associated with Acute Lymphoblastic Leukemia: A Genetic Sequencing Study.",
+      "paper_qid": "Q137382930",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Optimal Deep Transfer Learning Based Colorectal Cancer Detection and Classification Model.",
+      "paper_qid": "Q137382931",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Molecular characterization of Saudi local chicken strains using mitochondrial DNA markers",
+      "paper_qid": "Q137382934",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Characterization of transcription profile and structural properties of avian NK-lysin",
+      "paper_qid": "Q137382935",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "paper_title": "Chicken β-defensin-1 peptide as a candidate anticoccidial agent in broiler chickens",
+      "paper_qid": "Q137382937",
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "link_type": "P50_author"
+    },
+    {
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "paper_title": "Extracting novel facts from tables for knowledge graph completion",
+      "paper_qid": "Q137382590",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "paper_title": "Tab2know: Building a knowledge base from tables in scientific papers",
+      "paper_qid": "Q137382591",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Benno Kruit",
+      "author_qid": "Q137375908",
+      "paper_title": "Predicting the diagnostic information of tandem mass spectra of environmentally relevant compounds using machine learning",
+      "paper_qid": "Q137382594",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "paper_title": "An empirical examination of the mechanisms mediating between high-performance work systems and the performance of Japanese organizations.",
+      "paper_qid": "Q137382619",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "paper_title": "Corporate social responsibility: An overview and new research directions: Thematic issue on corporate social responsibility",
+      "paper_qid": "Q137382620",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Jieying Chen",
+      "author_qid": "Q86946859",
+      "paper_title": "THROUGH THE LOOKING GLASS OF A SOCIAL SYSTEM: CROSS‐LEVEL EFFECTS OF HIGH‐PERFORMANCE WORK SYSTEMS ON EMPLOYEES’ATTITUDES",
+      "paper_qid": "Q137382621",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "paper_title": "Comparison of texture features based on Gabor filters",
+      "paper_qid": "Q137382641",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "paper_title": "Trainable COSFIRE filters for vessel delineation with application to retinal images",
+      "paper_qid": "Q137382643",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Peter Kruizinga",
+      "author_qid": "Q137375910",
+      "paper_title": "Contour detection based on nonclassical receptive field inhibition",
+      "paper_qid": "Q137382644",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "paper_title": "Message-oriented middleware for smart grids",
+      "paper_qid": "Q137382669",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "paper_title": "A pilot for proactive maintenance in industry 4.0",
+      "paper_qid": "Q137382670",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Godfried Webers",
+      "author_qid": "Q137375911",
+      "paper_title": "Q-NiGHT: Adding qos to data centric storage in non-uniform sensor networks",
+      "paper_qid": "Q137382671",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "paper_title": "HDL-Towards a Harmonized Dataset Model for Open Data Portals.",
+      "paper_qid": "Q137382735",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "paper_title": "Roomba: An extensible framework to validate and build dataset profiles",
+      "paper_qid": "Q137382737",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Henri Egle Sorotos",
+      "author_qid": "Q137375912",
+      "paper_title": "What’s up LOD cloud? Observing the state of linked open data cloud metadata",
+      "paper_qid": "Q137382738",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Ahmad Assaf",
+      "author_qid": "Q137375914",
+      "paper_title": "Implementation of artificial intelligence for financial process innovation of commercial banks",
+      "paper_qid": "Q137382787",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Ahmad Assaf",
+      "author_qid": "Q137375914",
+      "paper_title": "Analysis of the impact of fintech firms’ lending on the expansion of service base companies in Jordan",
+      "paper_qid": "Q137382788",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Ahmad Assaf",
+      "author_qid": "Q137375914",
+      "paper_title": "Hotspots and trends of financial technology (FinTech) research: A bibliometric analysis",
+      "paper_qid": "Q137382789",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "paper_title": "The ssn ontology of the w3c semantic sensor network incubator group",
+      "paper_qid": "Q137382825",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "paper_title": "A survey of the semantic specification of sensors",
+      "paper_qid": "Q137382826",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Cory Henson",
+      "author_qid": "Q137375948",
+      "paper_title": "Sensor search techniques for sensing as a service architecture for the internet of things",
+      "paper_qid": "Q137382827",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "paper_title": "The Semantic Web",
+      "paper_qid": "Q137382877",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "paper_title": "Resource description framework (RDF) model and syntax specification",
+      "paper_qid": "Q137382878",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Willem Broekema",
+      "author_qid": "Q137375950",
+      "paper_title": "OWL-S: Semantic markup for web services",
+      "paper_qid": "Q137382880",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "paper_title": "Antimicrobial activities of chicken β-defensin (4 and 10) peptides against pathogenic bacteria and fungi",
+      "paper_qid": "Q137382908",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "paper_title": "Phylogenetic analysis using d-loop marker of mtDNA of Saudi native chicken strains",
+      "paper_qid": "Q137382911",
+      "link_type": "P800_notable_work"
+    },
+    {
+      "author_name": "Mohamed Elzarei",
+      "author_qid": "Q137375951",
+      "paper_title": "Using cytochrome b gene of mtDNA as a DNA barcoding marker in chicken strains",
+      "paper_qid": "Q137382913",
+      "link_type": "P800_notable_work"
+    }
+  ],
+  "failed": []
+}

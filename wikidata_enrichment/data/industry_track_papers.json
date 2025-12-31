@@ -1,0 +1,172 @@
+{
+  "source": "https://ceur-ws.org/Vol-3828/",
+  "track": "Industry",
+  "paper_count": 11,
+  "papers": [
+    {
+      "paper_number": 41,
+      "title": "Knowledge Representation and Engineering for Smart Diagnosis of Cyber Physical Systems",
+      "authors": [
+        "Ameneh Naghdipour",
+        "Benno Kruit",
+        "Jieying Chen",
+        "Peter Kruizinga",
+        "Godfried Webers",
+        "Stefan Schlobach"
+      ],
+      "authors_string": "Ameneh Naghdipour , Benno Kruit , Jieying Chen , Peter Kruizinga , Godfried Webers , Stefan Schlobach",
+      "pdf_url": "https://ceur-ws.org/Vol-3828/paper41.pdf"
+    },
+    {
+      "paper_number": 42,
+      "title": "Beyond generic skills: creating-capability centric, company-specific knowledge graphs from job descriptions",
+      "authors": [
+        "Henri Egle Sorotos",
+        "Kaan Karakeben",
+        "Ahmad Assaf"
+      ],
+      "authors_string": "Henri Egle Sorotos , Kaan Karakeben , Ahmad Assaf",
+      "pdf_url": "https://ceur-ws.org/Vol-3828/paper42.pdf"
+    },
+    {
+      "paper_number": 43,
+      "title": "Causal Knowledge Graph for Scene Understanding in Autnomous Driving",
+      "authors": [
+        "Utkarshani Jaimini",
+        "Cory Henson",
+        "Amit Sheth"
+      ],
+      "authors_string": "Utkarshani Jaimini , Cory Henson , Amit Sheth",
+      "pdf_url": "https://ceur-ws.org/Vol-3828/paper43.pdf"
+    },
+    {
+      "paper_number": 44,
+      "title": "openCypher Queries over Combined RDF and LPG Data in Amazon Neptune",
+      "authors": [
+        "Willem Broekema",
+        "Mohamed Elzarei",
+        "Ora Lassila",
+        "Carlos Manuel Lopez Enriquez",
+        "Marcin Neyman",
+        "Florian Schmedding",
+        "Michael Schmidt",
+        "Andreas Steigmiller",
+        "Geo Varkey",
+        "Gregory Todd Williams",
+        "Amanda Xiang"
+      ],
+      "authors_string": "Willem Broekema , Mohamed Elzarei , Ora Lassila , Carlos Manuel Lopez Enriquez , Marcin Neyman , Florian Schmedding , Michael Schmidt , Andreas Steigmiller , Geo Varkey , Gregory Todd Williams , Amanda Xiang",
+      "pdf_url": "https://ceur-ws.org/Vol-3828/paper44.pdf"
+    },
+    {
+      "paper_number": 45,
+      "title": "Causal Neuro-Symbolic AI for Root Cause Analysis in Smart\n     Manufacturing",
+      "authors": [
+        "Utkarshani Jaimini",
+        "Cory Henson",
+        "Amit Sheth",
+        "Ramy Harik"
+      ],
+      "authors_string": "Utkarshani Jaimini , Cory Henson , Amit Sheth , Ramy Harik",
+      "pdf_url": "https://ceur-ws.org/Vol-3828/paper45.pdf"
+    },
+    {
+      "paper_number": 46,
+      "title": "Empowering Causal Machine Learning for Large-scale Manufacturing Pipelines with Knowledge Graphs",
+      "authors": [
+        "Yuxin Zi",
+        "Cory Henson",
+        "Amit Sheth"
+      ],
+      "authors_string": "Yuxin Zi , Cory Henson , Amit Sheth",
+      "pdf_url": "https://ceur-ws.org/Vol-3828/paper46.pdf"
+    },
+    {
+      "paper_number": 47,
+      "title": "A Benchmark Knowledge Graph of Driving Scenes for Knowledge Completion Tasks",
+      "authors": [
+        "Ruwan Wickramarachchi",
+        "Cory Henson",
+        "Amit Sheth"
+      ],
+      "authors_string": "Ruwan Wickramarachchi , Cory Henson , Amit Sheth",
+      "pdf_url": "https://ceur-ws.org/Vol-3828/paper47.pdf"
+    },
+    {
+      "paper_number": 48,
+      "title": "Explainability of Quality Issues in Manufacturing: a Semantic Based Approach",
+      "authors": [
+        "Léa Charbonnier",
+        "Franco Giustozzi",
+        "Julien Saunier",
+        "Cecilia Zanni-Merk"
+      ],
+      "authors_string": "Léa Charbonnier , Franco Giustozzi , Julien Saunier , Cecilia Zanni-Merk",
+      "pdf_url": "https://ceur-ws.org/Vol-3828/paper48.pdf"
+    },
+    {
+      "paper_number": 49,
+      "title": "Knowledge Graph-Driven Neuro-Symbolic System for Intelligent Document Matching",
+      "authors": [
+        "Jans Aasman"
+      ],
+      "authors_string": "Jans Aasman",
+      "pdf_url": "https://ceur-ws.org/Vol-3828/paper49.pdf"
+    },
+    {
+      "paper_number": 50,
+      "title": "Integrating system design information using a self-defining\n     ontology",
+      "authors": [
+        "Stephen Hookway",
+        "William Norsworthy Jr."
+      ],
+      "authors_string": "Stephen Hookway , William Norsworthy Jr.",
+      "pdf_url": "https://ceur-ws.org/Vol-3828/paper50.pdf"
+    },
+    {
+      "paper_number": 51,
+      "title": "Assessing the Economic Impact of the 2024 Baltimore Bridge Collapse using RDF/OWL to Crosswalk the NAICS, SICS and GICS Industry Classification Systems",
+      "authors": [
+        "Christopher Carrino"
+      ],
+      "authors_string": "Christopher Carrino",
+      "pdf_url": "https://ceur-ws.org/Vol-3828/paper51.pdf"
+    }
+  ],
+  "unique_authors": [
+    "Ahmad Assaf",
+    "Amanda Xiang",
+    "Ameneh Naghdipour",
+    "Amit Sheth",
+    "Andreas Steigmiller",
+    "Benno Kruit",
+    "Carlos Manuel Lopez Enriquez",
+    "Cecilia Zanni-Merk",
+    "Christopher Carrino",
+    "Cory Henson",
+    "Florian Schmedding",
+    "Franco Giustozzi",
+    "Geo Varkey",
+    "Godfried Webers",
+    "Gregory Todd Williams",
+    "Henri Egle Sorotos",
+    "Jans Aasman",
+    "Jieying Chen",
+    "Julien Saunier",
+    "Kaan Karakeben",
+    "Léa Charbonnier",
+    "Marcin Neyman",
+    "Michael Schmidt",
+    "Mohamed Elzarei",
+    "Ora Lassila",
+    "Peter Kruizinga",
+    "Ramy Harik",
+    "Ruwan Wickramarachchi",
+    "Stefan Schlobach",
+    "Stephen Hookway",
+    "Utkarshani Jaimini",
+    "Willem Broekema",
+    "William Norsworthy Jr.",
+    "Yuxin Zi"
+  ]
+}

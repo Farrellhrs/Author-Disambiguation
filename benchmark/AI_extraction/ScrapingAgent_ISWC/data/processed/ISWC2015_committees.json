@@ -1,0 +1,670 @@
+[
+  {
+    "name": "Marcelo Arenas",
+    "role": "Committee Chair"
+  },
+  {
+    "name": "Oscar Corcho",
+    "role": "Committee Chair"
+  },
+  {
+    "name": "Harith Alani",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Lora Aroyo",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "S\u00f6ren Auer",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Philipp Cimiano",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Philippe Cudr\u00e9-Mauroux",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Birte Glimm",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Lalana Kagal",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Spyros Kotoulas",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "David Martin",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Axel-Cyrille Ngonga",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Natasha Noy",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Jeff Z. Pan",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Axel Polleres",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Marta Sabou",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Uli Sattler",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Juan F. Sequeda",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Tania Tudorache",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Antoine Zimmermann",
+    "role": "Senior Program Committee Member"
+  },
+  {
+    "name": "Faisal Alkhateeb",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Pramod Anantharam",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Kemafor Anyanwu",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Medha Atre",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Isabelle Augenstein",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Nathalie Aussenac-Gilles",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Payam Barnaghi",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Andrew Bate",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Christian Bizer",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Roi Blanco",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Eva Blomqvist",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Kalina Bontcheva",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Paolo Bouquet",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Loris Bozzato",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Adrian M.P. Brasoveanu",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Carlos Buil Aranda",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Paul Buitelaar",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Gregoire Burel",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Jean-Paul Calbimonte",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Diego Calvanese",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Amparo E. Cano",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Iv\u00e1n Cantador",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Irene Celino",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Pierre-Antoine Champin",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Gong Cheng",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Sam Coppens",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Isabel F. Cruz",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Bernardo Cuenca Grau",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Claudia D'Amato",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Emanuele Della Valle",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Daniele Dell'Aglio",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Stefan Dietze",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "John Domingue",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "J\u00e9r\u00f4me Euzenat",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Nicola Fanizzi",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Anna Fensel",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Miriam Fernandez",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Lorenz Fischer",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Achille Fokoue",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Enrico Franconi",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Fabien Gandon",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Aldo Gangemi",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Ra\u00fal Garc\u00eda-Castro",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Anna Lisa Gentile",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Jose Manuel Gomez-Perez",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Olaf G\u00f6rlitz",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Thomas Gottron",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Tudor Groza",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Michael Gruninger",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Christophe Gu\u00e9ret",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Giancarlo Guizzardi",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Kalpa Gunaratna",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Claudio Gutierrez",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Peter Haase",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Armin Haller",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Tom Heath",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Cory Henson",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Martin Hepp",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Pascal Hitzler",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Rinke Hoekstra",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Aidan Hogan",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Matthew Horridge",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Ian Horrocks",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Andreas Hotho",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Geert-Jan Houben",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Julia Hoxha",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Bo Hu",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Wei Hu",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Eero Hyv\u00f6nen",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Ali Intizar",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Krzysztof Janowicz",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Mustafa Jarrar",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Ernesto Jimenez-Ruiz",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Hanmin Jung",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Jaap Kamps",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "C. Maria Keet",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Matthias Klusch",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Jacek Kopecky",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Manolis Koubarakis",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Markus Kr\u00f6tzsch",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Werner Kuhn",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Agnieszka Lawrynowicz",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Freddy Lecue",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Chengkai Li",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Lei Li",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Nuno Lopes",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Vanessa Lopez",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Diana Maynard",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Robert Meusel",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Alessandra Mileo",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Iris Miliaraki",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Riichiro Mizoguchi",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Dunja Mladenic",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Boris Motik",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Enrico Motta",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Ekawit Nantajeewarawat",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Nadeschda Nikitina",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Andriy Nikolov",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Lyndon Nixon",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Bijan Parsia",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Terry Payne",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Carlos Pedrinaci",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Sujan Perera",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Jorge P\u00e9rez",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Silvio Peroni",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Robert Piro",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Dimitris Plexousakis",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Valentina Presutti",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Freddy Priyatna",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Guilin Qi",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Yves Raimond",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Ganesh Ramakrishnan",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Maya Ramanath",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Chantal Reynaud",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Mariano Rico",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Giuseppe Rizzo",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Marco Rospocher",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Matthew Rowe",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Sebastian Rudolph",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Harald Sack",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Hassan Saif",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Francois Scharffe",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Ansgar Scherp",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Stefan Schlobach",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Daniel Schwabe",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Monika Solanki",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Dezhao Song",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Milan Stankovic",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Markus Strohmaier",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Rudi Studer",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Gerd Stumme",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Vojt\u011bch Sv\u00e1tek",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Valentina Tamma",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Kerry Taylor",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Matthias Thimm",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Krishnaprasad Thirunarayan",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Ioan Toma",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Rapha\u00ebl Troncy",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Anni-Yasmin Turhan",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Jacopo Urbani",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Jacco van Ossenbruggen",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Maria Esther Vidal",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Haofen Wang",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Kewen Wang",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Zhichun Wang",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Fouad Zablith",
+    "role": "Program Committee Member"
+  },
+  {
+    "name": "Qingpeng Zhang",
+    "role": "Program Committee Member"
+  }
+]

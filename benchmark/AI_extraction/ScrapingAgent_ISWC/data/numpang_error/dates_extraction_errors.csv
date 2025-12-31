@@ -1,0 +1,74 @@
+conference_year,event_name,date_true,date_pred,error_type,_merge
+ISWC2017,Registration starts,2017-06-155,2017-06-15,Wrong Date,both
+ISWC2019,"Abstracts Due (Research, In-Use, Resource Tracks)",2019-04-03,,Missed Extraction (FN),left_only
+ISWC2019,Author Rebuttal Phase,2019-05-22,,Missed Extraction (FN),left_only
+ISWC2019,"Camera-Ready Submissions (Research, In-Use, Resource Tracks)",2019-07-02,,Missed Extraction (FN),left_only
+ISWC2019,Challenge Presentation,2019-10-30,,Missed Extraction (FN),left_only
+ISWC2019,Challenge Proposals,2019-01-25,,Missed Extraction (FN),left_only
+ISWC2019,Challenge Proposals Notifications,2019-02-15,,Missed Extraction (FN),left_only
+ISWC2019,Challenges Results Notification,2019-07-08,,Missed Extraction (FN),left_only
+ISWC2019,Conference Dates,,2019-10-26 to 2019-10-30,Hallucination/Miscategorization (FP),right_only
+ISWC2019,Doctoral Consortium,2019-10-27,,Missed Extraction (FN),left_only
+ISWC2019,Doctoral Consortium Camera-Ready Submissions,2019-06-14,,Missed Extraction (FN),left_only
+ISWC2019,Doctoral Consortium Notifications,2019-05-17,,Missed Extraction (FN),left_only
+ISWC2019,Doctoral Consortium Submissions,2019-04-17,,Missed Extraction (FN),left_only
+ISWC2019,End of Early Registration,2019-08-16,,Missed Extraction (FN),left_only
+ISWC2019,End of Standard Registration,2019-10-12,,Missed Extraction (FN),left_only
+ISWC2019,"Full Papers Due (Research, In-Use, Resource Tracks)",2019-04-10,,Missed Extraction (FN),left_only
+ISWC2019,Industry Papers Camera-Ready Submissions,2019-08-29,,Missed Extraction (FN),left_only
+ISWC2019,Industry Papers Notifications,2019-07-24,,Missed Extraction (FN),left_only
+ISWC2019,Industry Papers Submission,2019-06-28,,Missed Extraction (FN),left_only
+ISWC2019,Industry Track,2019-10-28,,Missed Extraction (FN),left_only
+ISWC2019,Journal Track Camera-Ready Submissions,2019-07-18,,Missed Extraction (FN),left_only
+ISWC2019,Journal Track Notification,2019-06-27,,Missed Extraction (FN),left_only
+ISWC2019,Journal Track Submission,2019-05-29,,Missed Extraction (FN),left_only
+ISWC2019,Main Conference,2019-10-28,,Missed Extraction (FN),left_only
+ISWC2019,Outrageous Idea,2019-10-29,,Missed Extraction (FN),left_only
+ISWC2019,Outrageous Ideas Camera-Ready Submissions,2019-07-26,,Missed Extraction (FN),left_only
+ISWC2019,Outrageous Ideas Papers Notifications,2019-07-19,,Missed Extraction (FN),left_only
+ISWC2019,Outrageous Ideas Submissions,2019-06-28,,Missed Extraction (FN),left_only
+ISWC2019,"Paper Notifications (Research, In-Use, Resource Tracks)",2019-06-18,,Missed Extraction (FN),left_only
+ISWC2019,Poster & Demo Camera-Ready Submissions,2019-08-29,,Missed Extraction (FN),left_only
+ISWC2019,Poster & Demo Notifications,2019-07-24,,Missed Extraction (FN),left_only
+ISWC2019,Poster & Demo Submission,2019-06-28,,Missed Extraction (FN),left_only
+ISWC2019,Student Grant Application,2019-07-12,,Missed Extraction (FN),left_only
+ISWC2019,Student Grant Application Deadline,2019-08-05,,Missed Extraction (FN),left_only
+ISWC2019,Student Grant Notification,2019-08-07,,Missed Extraction (FN),left_only
+ISWC2019,Workshop & Tutorial Proposals,2019-01-23,,Missed Extraction (FN),left_only
+ISWC2019,Workshop & Tutorial Proposals Notifications,2019-02-15,,Missed Extraction (FN),left_only
+ISWC2019,Workshop Camera-Ready Submissions,2019-08-29,,Missed Extraction (FN),left_only
+ISWC2019,Workshop Papers Notifications,2019-07-24,,Missed Extraction (FN),left_only
+ISWC2019,Workshop Papers Submission,2019-06-28,,Missed Extraction (FN),left_only
+ISWC2019,Workshops & Tutorials,2019-10-26,,Missed Extraction (FN),left_only
+ISWC2020,"Abstract Submission Deadline (Research, In-use, and Resource tracks)",2020-03-27,2020-05-15,Wrong Date,both
+ISWC2020,"Abstract Submission Deadline (Research, In-use, and Resource tracks)",2020-05-15,2020-03-27,Wrong Date,both
+ISWC2020,Author rebuttal phase,2020-05-25 to 2020-05-29,2020-07-13 to 2020-07-16,Wrong Date,both
+ISWC2020,Author rebuttal phase,2020-07-13 to 2020-07-16,2020-05-25 to 2020-05-29,Wrong Date,both
+ISWC2020,Camera-ready submissions (Research and In-use tracks),2020-07-03,2020-08-24,Wrong Date,both
+ISWC2020,Camera-ready submissions (Research and In-use tracks),2020-08-24,2020-07-03,Wrong Date,both
+ISWC2020,Doctoral Consortium camera-ready submissions,2020-07-03,2020-08-03,Wrong Date,both
+ISWC2020,Doctoral Consortium camera-ready submissions,2020-08-03,2020-07-03,Wrong Date,both
+ISWC2020,Doctoral Consortium notifications,2020-06-19,2020-07-06,Wrong Date,both
+ISWC2020,Doctoral Consortium notifications,2020-07-06,2020-06-19,Wrong Date,both
+ISWC2020,Doctoral Consortium submissions Deadline,2020-05-18,2020-06-01,Wrong Date,both
+ISWC2020,Doctoral Consortium submissions Deadline,2020-06-01,2020-05-18,Wrong Date,both
+ISWC2020,End of Standard Registration,TBD,,Missed Extraction (FN),left_only
+ISWC2020,Industry papers camera-ready submissions,2020-08-21,2020-09-21,Wrong Date,both
+ISWC2020,Industry papers camera-ready submissions,2020-09-21,2020-08-21,Wrong Date,both
+ISWC2020,Industry papers notifications,2020-07-31,2020-09-11,Wrong Date,both
+ISWC2020,Industry papers notifications,2020-09-11,2020-07-31,Wrong Date,both
+ISWC2020,Industry papers submissions,2020-06-26,2020-08-10,Wrong Date,both
+ISWC2020,Industry papers submissions,2020-08-10,2020-06-26,Wrong Date,both
+ISWC2020,"Paper Submission Deadline (Research, In-use, and Resource tracks)",2020-04-03,2020-05-22,Wrong Date,both
+ISWC2020,"Paper Submission Deadline (Research, In-use, and Resource tracks)",2020-05-22,2020-04-03,Wrong Date,both
+ISWC2020,"Paper notifications (Research, In-use, and Resource tracks)",2020-06-19,2020-08-03,Wrong Date,both
+ISWC2020,"Paper notifications (Research, In-use, and Resource tracks)",2020-08-03,2020-06-19,Wrong Date,both
+ISWC2020,Posters & Demos track notifications,2020-07-31,2020-09-11,Wrong Date,both
+ISWC2020,Posters & Demos track notifications,2020-09-11,2020-07-31,Wrong Date,both
+ISWC2020,Posters & Demos track submissions,2020-06-26,2020-08-17,Wrong Date,both
+ISWC2020,Posters & Demos track submissions,2020-08-17,2020-06-26,Wrong Date,both
+ISWC2020,Resource track camera-ready submissions,2020-07-03,2020-08-18,Wrong Date,both
+ISWC2020,Resource track camera-ready submissions,2020-08-18,2020-07-03,Wrong Date,both
+ISWC2020,Sister Conference track camera-ready submissions,TBD,,Missed Extraction (FN),left_only
+ISWC2020,Workshop camera-ready submissions,TBD,,Missed Extraction (FN),left_only
+ISWC2020,Workshops & Tutorials,TBD,,Missed Extraction (FN),left_only

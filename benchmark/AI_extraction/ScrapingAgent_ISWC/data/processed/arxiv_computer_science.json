@@ -1,0 +1,597 @@
+[
+    {
+        "title": "Error: conference URL required",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": [
+            {
+                "name": "",
+                "abstract": "",
+                "authors": []
+            },
+            {
+                "name": "",
+                "abstract": "",
+                "authors": []
+            }
+        ]
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Request for conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Missing information",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Request for conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "error",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Missing conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Request for conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": [
+            {
+                "name": "",
+                "abstract": "",
+                "authors": []
+            }
+        ]
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Formal Languages and Automata Theory (arXiv cs.FL)",
+        "location": "Online (arXiv)",
+        "start_date": "2025-10-17",
+        "end_date": "2025-10-23",
+        "topics": [
+            "Formal Languages and Automata Theory (cs.FL)",
+            "Machine Learning (cs.LG)",
+            "Logic in Computer Science (cs.LO)",
+            "Programming Languages (cs.PL)",
+            "Artificial Intelligence (cs.AI)",
+            "Information Theory (cs.IT)",
+            "Dynamical Systems (math.DS)",
+            "Group Theory (math.GR)",
+            "Cellular Automata and Lattice Gases (nlin.CG)",
+            "Discrete Mathematics (cs.DM)",
+            "Machine Learning (stat.ML)"
+        ],
+        "url": "https://arxiv.org/list/cs.FL/recent",
+        "year": 2025,
+        "publisher": "arXiv (Cornell University)",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "arXiv recent submissions \u2014 cs.GL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Computer Science \u2014 Graphics and Learning (cs.GL)"
+        ],
+        "url": "https://arxiv.org/list/cs.GL/recent",
+        "year": 0,
+        "publisher": "arXiv",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Request for conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Request for conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "18th International Conference on Computer-Supported Collaborative Learning (CSCL 2025)",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "CSCL",
+            "Computer-Supported Collaborative Learning",
+            "Collaborative learning",
+            "Large language models",
+            "Conversational agents",
+            "Multi-party collaboration",
+            "Service design"
+        ],
+        "url": "https://repository.isls.org/handle/1/11211",
+        "year": 2025,
+        "publisher": "International Society of the Learning Sciences",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": [
+            {
+                "name": "LLM Bazaar: A Service Design for Supporting Collaborative Learning with an LLM-Powered Multi-Party Collaboration Infrastructure",
+                "abstract": "For nearly two decades, conversational agents have played a critical role in structuring interactions in collaborative learning, shaping group dynamics, and supporting student engagement. The recent integration of large language models (LLMs) into these agents offers new possibilities for fostering critical thinking and collaborative problem solving. In this work, we begin with an open source collaboration support architecture called Bazaar and integrate an LLM-agent shell that enables introduction of LLM-empowered, real time, context sensitive collaborative support for group learning. This design and infrastructure paves the way for exploring how tailored LLM-empowered environments can reshape collaborative learning outcomes and interaction patterns.",
+                "authors": [
+                    "Wu, Zhen",
+                    "Shi, Jiaxin",
+                    "Murray, R. Charles",
+                    "Ros\u00e9, Carolyn",
+                    "San Andres, Micah"
+                ]
+            },
+            {
+                "name": "Source record URL (requested)",
+                "abstract": "Original provided URL for extraction",
+                "authors": [
+                    "https://repository.isls.org//handle/1/11832"
+                ]
+            },
+            {
+                "name": "Extracted record URL",
+                "abstract": "URL identified on the site as the conference record",
+                "authors": [
+                    "https://repository.isls.org/handle/1/11211"
+                ]
+            }
+        ]
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Missing conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Missing conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Please provide the conference website URL",
+        "location": "N/A",
+        "start_date": "N/A",
+        "end_date": "N/A",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": [
+            {
+                "name": "",
+                "abstract": "",
+                "authors": []
+            }
+        ]
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Missing conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Error: Conference URL required",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "https://arxiv.org/list/math.NA/recent",
+        "year": 0,
+        "publisher": "Cornell University; Simons Foundation; arXiv",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Missing conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Missing conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Missing conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Request for conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "Request for conference URL",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "arXiv \u2014 Computer Science > Security and Privacy (cs.SC) \u2014 Recent submissions",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Computer Science",
+            "Security and Privacy",
+            "cs.SC"
+        ],
+        "url": "https://arxiv.org/list/cs.SC/recent",
+        "year": 0,
+        "publisher": "arXiv (Cornell University); Simons Foundation",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": "",
+        "important_dates": [],
+        "committees": [],
+        "accepted_papers": []
+    }
+]

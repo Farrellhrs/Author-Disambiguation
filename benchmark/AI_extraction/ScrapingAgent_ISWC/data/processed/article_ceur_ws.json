@@ -1,0 +1,256 @@
+[
+  {
+    "title": "OSKGC: A benchmark for Ontology Schema-based Knowledge Graph Construction from Text",
+    "authors": [
+      {
+        "name": "Dali Wang",
+        "affiliations": ["Waseda University"],
+        "email": "dlwang@fuji.waseda.jp"
+      },
+      {
+        "name": "Mizuho Iwaihara",
+        "affiliations": ["Waseda University"],
+        "email": "iwaihara@waseda.jp"
+      }
+    ],
+    "abstract": "Knowledge graph construction is a critical task in natural language processing, providing structured information that supports downstream applications such as recommendation systems and question answering. To ensure the accuracy and completeness of the information stored in knowledge graphs, it is essential to continuously update them based on new textual data while maintaining consistency with the existing knowledge graph architecture. To this end, constructing knowledge graphs from text based on a predefined ontology schema is crucial. However, existing benchmark only considers simplistic schema, lacking subsumptions. A new task shall be constructed, that requires not only accurate extraction of factual triples, but also structural alignment between the constructed knowledge graph and the predefined hierarchical ontology schema. For benchmarking this task, we introduce OSKGC, a benchmark dataset specifically designed for ontology schema-based knowledge graph construction, along with a new evaluation metric that measures the structural similarity between the constructed knowledge graphs and the predefined ontology schema. Compared to existing datasets, OSKGC ensures alignment between textual data, triples, and the ontology schema, provides fine-grained ontology annotations, and incorporates hierarchy within the ontology schema. To validate the utility of OSKGC, we propose two baseline methods under joint extraction and pipeline settings and conduct experiments using several mainstream large language models."
+  },
+  {
+    "title": "Towards Evaluating Knowledge Graph Construction and Ontology Learning with LLMs without Test Data Leakage",
+    "authors": [
+      {
+        "name": "Heiko Paulheim",
+        "affiliations": ["University of Mannheim, Germany"],
+        "email": "heiko.paulheim@uni-mannheim.de"
+      }
+    ],
+    "abstract": "The use of Large Language Models (LLMs) becomes increasingly popular for knowledge graph construction\nand ontology learning. Very often, methods and tools using LLMs for those tasks are evaluated on existing\nknowledge graphs and ontologies, which are publicly available on the Web. In cases of very popular ontologies\nand knowledge graphs, there might be additional material such as tutorials and publications. Thus, it can be\nassumed that the test data has been seen by the LLM, and it is questionable if the results transfer to a case of\nunseen data (which is where those models are intended to be employed).\nIn this paper, we propose a different method of evaluating LLMs for knowledge graph construction and\nontology learning. We suggest using a secondary LLM to create test data for one-time use on the fly. This also\nallows for repeating experiments and computing standard deviations and confidence intervals, which facilitates\nadditional statements about the robustness of different approaches. We demonstrate our suggested approach\non two original ontologies, and discuss different observations when comparing results between original and\ngenerated test data."
+  },
+  {
+    "title": "Text2KGBench-LettrIA: A Refined Benchmark for Text2Graph Systems",
+    "authors": [
+      {
+        "name": "Julien Plu",
+        "affiliations": ["LettrIA, Paris, France"],
+        "email": "julien@lettria.com"
+      },
+      {
+        "name": "Oscar Moreno Escobar",
+        "affiliations": ["LettrIA, Paris, France"],
+        "email": "oscar@lettria.com"
+      },
+      {
+        "name": "Edouard Trouillez",
+        "affiliations": ["LettrIA, Paris, France"],
+        "email": "edouard@lettria.com"
+      },
+      {
+        "name": "Axelle Gapin",
+        "affiliations": ["LettrIA, Paris, France"],
+        "email": ""
+      },
+      {
+        "name": "Pasquale Lisena",
+        "affiliations": ["EURECOM, Sophia Antipolis, France"],
+        "email": "pasquale.lisena@eurecom.fr"
+      },
+      {
+        "name": "Thibault Ehrhart",
+        "affiliations": ["EURECOM, Sophia Antipolis, France"],
+        "email": "thibault.ehrhart@eurecom.fr"
+      },
+      {
+        "name": "Rapha\u00ebl Troncy",
+        "affiliations": ["EURECOM, Sophia Antipolis, France"],
+        "email": "raphael.troncy@eurecom.fr"
+      }
+    ],
+    "abstract": "Recent advances in Large Language Models (LLMs) have catalyzed significant research into automated knowledge\ngraph (KG) construction from text, a fundamental challenge at the intersection of natural language processing and\nsemantic web technologies. However, the reliability of evaluating model performance is hindered by limitations\nin existing benchmarks like Text2KGBench, which exhibit shortcomings in data quality, ontological consistency,\nand structural design. To address these issues, this paper introduces Text2KGBench-LettrIA, a substantially\nrevised and curated benchmark derived from the DBpedia-WebNLG portion of Text2KGBench. Our primary\ncontributions include: (1) the systematic refinement of 19 domain ontologies to enforce hierarchical structure and\nformal typing; (2) a complete re-annotation of 4,860 sentences, yielding over 14,000 high-fidelity triples under a\nstrict set of annotation guidelines; and (3) the introduction of an enriched data format with enhanced metadata to\nensure reproducibility and support multifaceted evaluation. We demonstrate the utility of our benchmark by\nevaluating a suite of both proprietary and open-weights LLMs in zero-shot and fine-tuned settings, respectively.\nOur results reveal a key finding: smaller, fine-tuned open-weights models can achieve superior F1 accuracy\ncompared to their larger, proprietary counterparts, underscoring the critical role of high-quality, schema-aligned\ntraining data."
+  },
+  {
+    "title": "Noise or Nuance: An Investigation Into Useful Information and Filtering For LLM Driven AKBC",
+    "authors": [
+      {
+        "name": "Alex Clay",
+        "affiliations": [
+          "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom"
+        ],
+        "email": "alex.clay@city.ac.uk"
+      },
+      {
+        "name": "Ernesto Jim\u00e9nez-Ruiz",
+        "affiliations": [
+          "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom"
+        ],
+        "email": "ernesto.jimenez-ruiz@city.ac.uk"
+      },
+      {
+        "name": "Pranava Madhyastha",
+        "affiliations": [
+          "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom",
+          "The Alan Turing Institute, British Library, 96 Euston Rd., London NW1 2DB, United Kingdom"
+        ],
+        "email": "pranava.madhyastha@city.ac.uk"
+      }
+    ],
+    "abstract": "RAG and fine-tuning are prevalent strategies for improving the quality of LLM outputs. However, in constrained situations, such as that of the 2025 LM-KBC challenge, such techniques are restricted. In this work we investigate three facets of the triple completion task: generation, quality assurance, and LLM response parsing. Our work finds that in this constrained setting: additional information improves generation quality, LLMs can be effective at filtering poor quality triples, and the tradeoff between flexibility and consistency with LLM response parsing is setting dependent."
+  },
+  {
+    "title": "Towards Temporal Knowledge-Base Creation for Fine-Grained Opinion Analysis with Language Models",
+    "authors": [
+      {
+        "name": "Gaurav Negi",
+        "affiliations": [
+          "Insight Research Ireland Centre for Data Analytics, Data Science Institute, University of Galway"
+        ],
+        "email": "gaurav.negi@insight-centre.org"
+      },
+      {
+        "name": "Atul Kr. Ojha",
+        "affiliations": [
+          "Insight Research Ireland Centre for Data Analytics, Data Science Institute, University of Galway"
+        ],
+        "email": "atulkumar.ojha@insight-centre.org"
+      },
+      {
+        "name": "Omnia Zayed",
+        "affiliations": [
+          "Insight Research Ireland Centre for Data Analytics, Data Science Institute, University of Galway"
+        ],
+        "email": "omnia.zayed@insight-centre.org"
+      },
+      {
+        "name": "Paul Buitelaar",
+        "affiliations": [
+          "Insight Research Ireland Centre for Data Analytics, Data Science Institute, University of Galway"
+        ],
+        "email": "paul.buitelaar@insight-centre.org"
+      }
+    ],
+    "abstract": "We propose a scalable method for constructing a temporal opinion knowledge base with large language models (LLMs) as automated annotators. Despite the demonstrated utility of time-series opinion analysis of text for downstream applications such as forecasting and trend analysis, existing methodologies underexploit this potential due to the absence of temporally grounded fine-grained annotations. Our approach addresses this gap by integrating well-established opinion mining formulations into a declarative LLM annotation pipeline, enabling structured opinion extraction without manual prompt engineering. We define three data models grounded in sentiment and opinion mining literature, serving as schemas for structured representation. We perform rigorous quantitative evaluation of our pipeline using human-annotated test samples. We carry out the final annotations using two separate LLMs, and inter-annotator agreement is computed label-wise across the fine-grained opinion dimensions, analogous to human annotation protocols. The resulting knowledge base encapsulates time-aligned, structured opinions and is compatible with applications in Retrieval-Augmented Generation (RAG), temporal question answering, and timeline summarisation."
+  },
+  {
+    "title": "Qualitative Coding in the Age of AI: An Ontology-Driven Approach",
+    "authors": [
+      {
+        "name": "Daniil Dobriy",
+        "affiliations": [
+          "Vienna University of Economics and Business, Austria"
+        ],
+        "email": "daniil.dobriy@wu.ac.at"
+      },
+      {
+        "name": "Axel Polleres",
+        "affiliations": [
+          "Vienna University of Economics and Business, Austria"
+        ],
+        "email": "axel.polleres@wu.ac.at"
+      }
+    ],
+    "abstract": "Qualitative coding is an essential methodological tool in qualitative research. Although various tools exist to support manual qualitative coding, the process remains highly resource-intensive, requiring significant time and expertise. It is further complicated by inconsistent reporting of coding protocols, differing interpretations of inter-coder reliability metrics, and difficulties in achieving conceptual agreement among coders \u2013 all of which contribute to the broader replication crisis in science. Meanwhile, large language models have demonstrated remarkable abilities to understand context across diverse tasks and are increasingly applied to information and, in combination with semantic web technologies, knowledge extraction. In this work, we define qualitative coding process as a knowledge base construction task and propose an ontology-mediated approach to automating qualitative coding, formalising key aspects of the methodology and reliability assessment using semantic web standards. We evaluate the reliability of this approach through a concrete implementation and case study, finding that qualitative coding can benefit substantially from AI-driven automation \u2013 especially when the underlying coding ontology is well-defined and domain-relevant constraints are explicitly codified."
+  },
+  {
+    "title": "LM-KBC 2025: 4th Challenge on Knowledge Base Construction from Pre-trained Language Models",
+    "authors": [
+      {
+        "name": "Jan-Christoph Kalo",
+        "affiliations": ["University of Amsterdam"],
+        "email": "j.c.kalo@uva.nl"
+      },
+      {
+        "name": "Simon Razniewski",
+        "affiliations": ["ScaDS.AI & TU Dresden"],
+        "email": "simon.razniewski@tu-dresden.de"
+      },
+      {
+        "name": "Bohui Zhang",
+        "affiliations": ["King\u2019s College London"],
+        "email": "bohui.zhang@kcl.ac.uk"
+      },
+      {
+        "name": "Tuan-Phong Nguyen",
+        "affiliations": ["VNU University of Engineering and Technology"],
+        "email": "tuanphong@vnu.edu.vn"
+      }
+    ],
+    "abstract": "Pretrained language models (LMs) have significantly advanced a variety of semantic tasks and have shown promise as sources of knowledge elicitation. While prior work has studied this ability through probing or prompting, the potential of LMs for large-scale knowledge base construction remains underexplored. The fourth edition of the LM-KBC Challenge invited participants to build knowledge bases directly from LMs, given specific subjects and relations. Unlike existing probing benchmarks, the challenge imposed no simplifying assumptions on relation cardinality\u2014allowing a subject entity to be linked to zero, one, or multiple object entities. To ensure accessibility, the challenge featured a single track based the same LLM to be used by all participants. Five submissions were received, which explored a variety of ideas from self-consistency, self-RAG, reasoning, and prompt optimization."
+  },
+  {
+    "title": "ReWiSe: Relation-Wise Self-consistency for LLM Probing",
+    "authors": [
+      {
+        "name": "Edouard Albert-Roulhac",
+        "affiliations": ["LAMA-WeST Lab", "Polytechnique Montr\u00e9al"],
+        "email": "edouard.albert-roulhac@polymtl.ca"
+      },
+      {
+        "name": "Amal Zouaq",
+        "affiliations": ["LAMA-WeST Lab", "Polytechnique Montr\u00e9al"],
+        "email": "amal.zouaq@polymtl.ca"
+      }
+    ],
+    "abstract": "Large Language Models (LLMs) learn facts and general knowledge from unstructured data. Evaluating the knowledge within an LLM and extracting it from its parametric memory are challenging tasks as models hallucinate and use a stochastic generation process. The LM-KBC competition challenges participants to propose an approach to construct a Knowledge Graph with an LLM and no external corpus. In this work, we propose a new approach called ReWiSe which uses chain-of-thought reasoning and relation-wise self-consistency. We create a synthetic chain-of-thought dataset with reasoning paths designed for the limited set of relations in the challenge. This synthetic dataset is then used as few-shot samples to make predictions. Chain-of-Thought reasoning provides gains for relations such as countryLandBordersCountry, where structured strategies (e.g., geographic enumeration) guide the model toward more complete answers. We finally propose to adapt self-consistency with a relation-wise approach that adapts to relation cardinality and schema. Our results show that relation-wise self-consistency leads to strong performance gains on the LM-KBC benchmark. Using 20 sampled generations, ReWiSe won the 2025 edition of LM-KBC with a Macro-F1 score of 44% (the baseline is 21%). The implementation is available at https://github.com/Lama-West/ReWiSe."
+  },
+  {
+    "title": "Judge, Generator, Executioner: Utilizing an LLM for KBC",
+    "authors": [
+      {
+        "name": "Alex Clay",
+        "affiliations": [
+          "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom"
+        ],
+        "email": "alex.clay@city.ac.uk"
+      },
+      {
+        "name": "Ernesto Jim\u00e9nez-Ruiz",
+        "affiliations": [
+          "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom"
+        ],
+        "email": "ernesto.jimenez-ruiz@city.ac.uk"
+      },
+      {
+        "name": "Pranava Madhyastha",
+        "affiliations": [
+          "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom",
+          "The Alan Turing Institute, British Library, 96 Euston Rd., London NW1 2DB, United Kingdom"
+        ],
+        "email": "pranava.madhyastha@city.ac.uk"
+      }
+    ],
+    "abstract": "In this work, we introduce our submission to the 2025 LM-KBC Challenge. In keeping with the spirit of the challenge, we avoided using additional tools or information; to explore the degree to which the LLM was able to holistically handle the task of triple completion. We found that candidate filtering is crucial to refining the quality of the generated triples, as all filters we introduced improved on our baseline. This is further improved upon with the addition of more initial tail candidates per triple, which highlights the LLM's potential to act as both the generator of candidates and judge of quality in triple completion tasks."
+  },
+  {
+    "title": "Examining 4-bit quantized Qwen3-8B for object prediction",
+    "authors": [
+      {
+        "name": "Irene Mary Sam",
+        "affiliations": [
+          "MosAIk, Universit\u00e9 de Lorraine, CNRS, LORIA, F-54000 Nancy, France"
+        ],
+        "email": "irene-mary.sam@loria.fr"
+      }
+    ],
+    "abstract": "This is the system description paper for the solution that was presented as part of the LM-KBC challenge at ISWC 2025. The challenge involved predicting the object(s) of a triple given the subject and the relation, and can thus be considered a knowledge base completion task. This paper contains details on the proposed solution, and the results of that system based on the evaluation metrics and test data provided by the organisers. The approach adopted was one that involved manual prompt design, and the results obtained include modest gains on both recall as well as the macro F1 score. Also reported are some additional experiments regarding quantization and prompting strategy."
+  },
+  {
+    "title": "Combining Self-Retrieval-Augmented Generation with Divide-and-Conquer for Language Model-based Knowledge Base Construction",
+    "authors": [
+      {
+        "name": "Jingbo He",
+        "affiliations": [
+          "Technische Universit\u00e4t Dresden, Helmholtzstr. 10, 01069 Dresden, Germany"
+        ],
+        "email": "jingbo.he@mailbox.tu-dresden.de"
+      },
+      {
+        "name": "Simon Razniewski",
+        "affiliations": [
+          "Technische Universit\u00e4t Dresden, Helmholtzstr. 10, 01069 Dresden, Germany",
+          "ScaDS.AI Dresden/Leipzig"
+        ],
+        "email": "simon.razniewski@tu-dresden.de"
+      }
+    ],
+    "abstract": "Knowledge base construction from language models (LMs) without external retrieval presents unique challenges. Therefore, we present a hybrid, LM-only system for the LM-KBC 2025 challenge [1], which requires constructing knowledge bases using a fixed model (Qwen3-8B) without fine-tuning or external retrieval. Our method combines Self-RAG for general relations with a divide-and-conquer module specialized for awardWonBy. Self-RAG follows a description-first, then extraction-second design with strict output specifications (names-only or one-number-only) to reduce reliance on brittle post-hoc cleaning; numeric answers are normalized to a canonical digit form. The divide-and-conquer module aggregates candidates from constrained, names-only subqueries and filters them with a strict name validator. Evaluation uses the organizers\u2019 official string-matching metric. On the hidden test leaderboard, our system achieves the 2nd place out of 5 participants, and improves macro-F1 from 0.212 (baseline) to 0.405 ( +0.194; \u223c+91.5% relative improvement), with large gains on companyTradesAtStockExchange (+0.339), personHasCityOfDeath (+0.330), and countryLandBordersCountry (+0.162)."
+  }
+]

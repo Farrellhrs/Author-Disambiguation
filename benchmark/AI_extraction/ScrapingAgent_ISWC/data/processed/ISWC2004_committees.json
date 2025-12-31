@@ -1,0 +1,194 @@
+[
+  {
+    "name": "Frank van Harmelen",
+    "role": "Conference Chair"
+  },
+  {
+    "name": "Sheila McIlraith",
+    "role": "Program Chair"
+  },
+  {
+    "name": "Dimitris Plexousakis",
+    "role": "Program Chair"
+  },
+  {
+    "name": "Riichiro Mizoguchi",
+    "role": "Local Chair"
+  },
+  {
+    "name": "Vipul Kashyap",
+    "role": "Tutorial Co-Chair"
+  },
+  {
+    "name": "Takahira Yamaguchi",
+    "role": "Tutorial Co-Chair"
+  },
+  {
+    "name": "Natasha Noy",
+    "role": "Workshop Chair"
+  },
+  {
+    "name": "Jeremy J. Carroll",
+    "role": "Posters Chair"
+  },
+  {
+    "name": "Stefan Decker",
+    "role": "Demos Chair"
+  },
+  {
+    "name": "Steffen Staab",
+    "role": "Meta-data Chair"
+  },
+  {
+    "name": "Michel Klein",
+    "role": "Semantic Web Challenge Co-Chair"
+  },
+  {
+    "name": "Ubbo Visser",
+    "role": "Semantic Web Challenge Co-Chair"
+  },
+  {
+    "name": "Jun-ichi Akahani",
+    "role": "Industrial Track Co-Chair"
+  },
+  {
+    "name": "Dean Allemang",
+    "role": "Industrial Track Co-Chair"
+  },
+  {
+    "name": "Akira Maeda",
+    "role": "Sponsor Co-Chair"
+  },
+  {
+    "name": "Massimo Paolucci",
+    "role": "Sponsor Co-Chair"
+  },
+  {
+    "name": "York Sure",
+    "role": "Sponsor Co-Chair"
+  },
+  {
+    "name": "Hiroshi Tsuda",
+    "role": "Exhibition Chair"
+  },
+  {
+    "name": "Akiko Inaba",
+    "role": "Publicity Chair"
+  },
+  {
+    "name": "Riichiro Mizoguchi",
+    "role": "LOC Chair"
+  },
+  {
+    "name": "Jun-ichi Akahani",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Kazuo Asakawa",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Nigel Collier",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Kiyoshi Hara",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Koiti Hasida",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Tsukasa Hirashima",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Masahiro Hori",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Mitsuru Ikeda",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Toru Ishida",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Noriaki Izumi",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Akifumi Kambara",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Yasuhiko Kitamura",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Yoshinobu Kitamura",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Kiyoshi Kogure",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Ken Kuriyama",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Akira Maeda",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Katashi Nagao",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Yukio Osawa",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Nobuo Saitoh",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Hideo Shimazu",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Kazuo Sumita",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Hideaki Takeda",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Shinichiro Tanaka",
+    "role": "LOC Auditor"
+  },
+  {
+    "name": "Hiroshi Tsuda",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Jun-ichi Tsujii",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Takahira Yamaguchi",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Toshio Yokoi",
+    "role": "LOC Member"
+  },
+  {
+    "name": "Ning Zhong",
+    "role": "LOC Member"
+  }
+]

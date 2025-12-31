@@ -1,0 +1,204 @@
+{
+    "disambiguated_at": "2025-10-29T20:42:54.737948",
+    "authors": [
+        {
+            "matched_orcid": "0000-0003-1707-4842",
+            "confidence": "high",
+            "reason": "Author name (Nandana Mihindukulasooriya) matches candidate's given name; candidate lists IBM Research including Thomas J. Watson Research Center (NY), matching the paper affiliation (IBM Research, New York). Other candidates have different names/affiliations, so this is a clear match.",
+            "metadata": {
+                "name": "Nandana Mihindukulasooriya",
+                "affiliations": "IBM Research AI, SMIEEE",
+                "email": "Verified email at ibm.com",
+                "website": "https://www.linkedin.com/in/nandanamihindu/",
+                "interests": [
+                    {
+                        "title": "Semantic Web",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:semantic_web",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Asemantic_web"
+                    },
+                    {
+                        "title": "Linked Data",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:linked_data",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Alinked_data"
+                    },
+                    {
+                        "title": "Knowledge Graphs",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:knowledge_graphs",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aknowledge_graphs"
+                    },
+                    {
+                        "title": "NLP",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:nlp",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anlp"
+                    },
+                    {
+                        "title": "KBQA",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:kbqa",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Akbqa"
+                    }
+                ],
+                "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=obOPbVQAAAAJ&citpid=4",
+                "id": "obOPbVQAAAAJ"
+            }
+        },
+        {
+            "name": "Sanju Tiwari",
+            "error": "'author_id'"
+        },
+        {
+            "matched_orcid": "0000-0001-5242-302X",
+            "confidence": "high",
+            "reason": "Candidate has given name 'Daniil' and lists Vienna University of Economics and Business as an affiliation matching the paper; co-author network (e.g., A. Polleres) and institutional context align. Other candidates have different given names despite some sharing the same institution.",
+            "metadata": {
+                "name": "Daniel Dobriy",
+                "affiliations": "WU Vienna University of Economics and Business",
+                "email": "Verified email at wu.ac.at",
+                "website": "http://dobriy.org/",
+                "interests": [
+                    {
+                        "title": "Neuro-Symbolic AI",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:neuro_symbolic_ai",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aneuro_symbolic_ai"
+                    },
+                    {
+                        "title": "Knowledge Graphs",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:knowledge_graphs",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aknowledge_graphs"
+                    },
+                    {
+                        "title": "Semantic Web",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:semantic_web",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Asemantic_web"
+                    },
+                    {
+                        "title": "Ontologies",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:ontologies",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aontologies"
+                    },
+                    {
+                        "title": "RAG",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:rag",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Arag"
+                    }
+                ],
+                "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=RDjymzIAAAAJ&citpid=3",
+                "id": "RDjymzIAAAAJ"
+            }
+        },
+        {
+            "matched_orcid": "0000-0001-6128-3356",
+            "confidence": "high",
+            "reason": "Strong name match (Finn / Finn \u00c5rup Nielsen / F\u00c5 Nielsen variants) and direct affiliation match with Technical University of Denmark (DTU). No other candidate matches the given name; co-author patterns and institutional context are consistent.",
+            "metadata": {
+                "name": "Finn \u00c5rup Nielsen",
+                "affiliations": "Associate Professor, DTU Compute, Technical University of Denmark",
+                "email": "Verified email at imm.dtu.dk",
+                "website": "http://people.compute.dtu.dk/faan/",
+                "interests": [
+                    {
+                        "title": "Wikidata",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:wikidata",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Awikidata"
+                    },
+                    {
+                        "title": "meta-analysis",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:meta_analysis",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Ameta_analysis"
+                    },
+                    {
+                        "title": "sentiment analysis",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:sentiment_analysis",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Asentiment_analysis"
+                    },
+                    {
+                        "title": "Wikipedia",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:wikipedia",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Awikipedia"
+                    },
+                    {
+                        "title": "neuroinformatics",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:neuroinformatics",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aneuroinformatics"
+                    }
+                ],
+                "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_128.png",
+                "id": "9cagBQYAAAAJ"
+            }
+        },
+        {
+            "matched_orcid": "0000-0002-3905-7878",
+            "confidence": "medium",
+            "reason": "Name strongly matches ('Tek Raj' vs 'Tek Raj Chhetri') and the candidate lists Massachusetts Institute of Technology among affiliations, matching the paper's McGovern Institute / MIT affiliation. Co-author/publication network could not be verified from provided data, so confidence is not high.",
+            "metadata": {
+                "name": "Tek Raj Chhetri",
+                "affiliations": "Postdoc, MIT; Founder, CAIR-Nepal;",
+                "email": "Verified email at mit.edu",
+                "website": "https://tekrajchhetri.com/",
+                "interests": [
+                    {
+                        "title": "Knowledge Graphs",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:knowledge_graphs",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aknowledge_graphs"
+                    },
+                    {
+                        "title": "Privacy",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:privacy",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aprivacy"
+                    },
+                    {
+                        "title": "AI",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:ai",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aai"
+                    },
+                    {
+                        "title": "Distributed Systems",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:distributed_systems",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Adistributed_systems"
+                    }
+                ],
+                "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=QfpwmIIAAAAJ&citpid=7",
+                "id": "QfpwmIIAAAAJ"
+            }
+        },
+        {
+            "matched_orcid": "0000-0001-5670-1146",
+            "confidence": "high",
+            "reason": "Name matches and candidate lists Vienna University of Economics and Business (paper affiliation) and TU Wien \u2014 strong affiliation overlap. Other candidates lack matching affiliation or have different given names.",
+            "metadata": {
+                "name": "Axel Polleres",
+                "affiliations": "Vienna University of Economics and Business (WU - Wirtschaftsuniversit\u00e4t Wien)",
+                "email": "Verified email at wu.ac.at",
+                "website": "http://www.polleres.net/",
+                "interests": [
+                    {
+                        "title": "Data & Knowledge Management",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:data_%26_knowledge_management",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Adata_%2526_knowledge_management"
+                    },
+                    {
+                        "title": "Artificial Intelligence",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:artificial_intelligence",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aartificial_intelligence"
+                    },
+                    {
+                        "title": "Logic Programming",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:logic_programming",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Alogic_programming"
+                    },
+                    {
+                        "title": "Semantic Web",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:semantic_web",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Asemantic_web"
+                    },
+                    {
+                        "title": "Knowledge Graphs",
+                        "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:knowledge_graphs",
+                        "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aknowledge_graphs"
+                    }
+                ],
+                "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=R-SmVOYAAAAJ&citpid=4",
+                "id": "R-SmVOYAAAAJ"
+            }
+        }
+    ]
+}

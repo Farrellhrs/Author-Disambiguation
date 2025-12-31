@@ -1,0 +1,149 @@
+[
+  {
+    "title": "A Bayesian Network Approach to Ontology Mapping",
+    "authors": [
+      "Rong Pan",
+      "Zhongli Ding",
+      "Yang Yu",
+      "Yun Peng"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#1"
+  },
+  {
+    "title": "A Framework for Handling Inconsistency in Changing Ontologies",
+    "authors": [
+      "Peter Haase",
+      "Frank van Harmelen",
+      "Zhisheng Huang",
+      "Heiner Stuckenschmidt",
+      "York Sure"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#2"
+  },
+  {
+    "title": "A General Diagnosis Method for Ontologies",
+    "authors": [
+      "Gerhard Friedrich",
+      "Kostyantyn Shchekotykhin"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#3"
+  },
+  {
+    "title": "A Large Scale Taxonomy Mapping Evaluation",
+    "authors": [
+      "Paolo Avesani",
+      "Fausto Giunchiglia",
+      "Mikalai Yatskevich"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#4"
+  },
+  {
+    "title": "A Little Semantic Web Goes a Long Way in Biology",
+    "authors": [
+      "Katy Wolstencroft",
+      "Andy Brass",
+      "Ian Horrocks",
+      "Phillip Lord",
+      "Ulrike Sattler",
+      "Robert Stevens",
+      "Daniele Turi"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#5"
+  },
+  {
+    "title": "A Method to Combine Linguistic Ontology-Mapping Techniques",
+    "authors": [
+      "Willem Robert von Hage"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#6"
+  },
+  {
+    "title": "A Strategy for Automated Meaning Negotiation in Distributed Information Retrieval",
+    "authors": [
+      "Vadim Ermolayev",
+      "Natalya Keberle",
+      "Wolf-Ekkehard Matzke",
+      "Vladimir Vladimirov"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#7"
+  },
+  {
+    "title": "A String Metric for Ontology Alignment",
+    "authors": [
+      "Giorgos Stoilos",
+      "Giorgos Stamou",
+      "Stefanos Kollias"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#8"
+  },
+  {
+    "title": "Ontologies are us: A unified model of social networks and semantics",
+    "authors": [
+      "Peter Mika"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#30"
+  },
+  {
+    "title": "Ontology Change Detection using a Version Log",
+    "authors": [
+      "Peter Plessers",
+      "Olga De Troyer"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#31"
+  },
+  {
+    "title": "Ontology Design Patterns for Semantic Web Content",
+    "authors": [
+      "Aldo Gangemi"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#32"
+  },
+  {
+    "title": "Ontology Mapping Discovery with Uncertainty",
+    "authors": [
+      "Prasenjit Mitra",
+      "Natasha Noy",
+      "Anuj R. Jaiswal"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#33"
+  },
+  {
+    "title": "Preferential Reasoning on a Web of Trust",
+    "authors": [
+      "Stijn Heymans",
+      "Davy Van Nieuwenborgh",
+      "Dirk Vermeir"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#34"
+  },
+  {
+    "title": "Provenance-based Validation of E-Science Experiments",
+    "authors": [
+      "Sylvia C Wong",
+      "Simon Miles",
+      "Weijian Fang",
+      "Paul Groth",
+      "Luc Moreau"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#35"
+  },
+  {
+    "title": "Piggy Bank: Experience The Semantic Web Within Your Web Browser",
+    "authors": [
+      "David Huynh",
+      "Stefano Mazzocchi",
+      "David Karger"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#36"
+  },
+  {
+    "title": "Querying Ontologies: A Controlled English Interface for End-users",
+    "authors": [
+      "Abraham Bernstein",
+      "Esther Kaufmann",
+      "Anne Goehring",
+      "Christoph Kiefer"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2005/iswc2005.semanticweb.org/CFS_ResearchAcademic_Full.html#37"
+  }
+]

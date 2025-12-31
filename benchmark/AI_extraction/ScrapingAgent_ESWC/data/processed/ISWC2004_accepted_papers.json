@@ -1,0 +1,135 @@
+[
+  {
+    "title": "Query Answering for OWL-DL with Rules",
+    "authors": [
+      "Boris Motik",
+      "Ulrike Sattler",
+      "Rudi Studer"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Structure-Based Partitioning of Large Concept Hierarchies",
+    "authors": [
+      "Heiner Stuckenschmidt",
+      "Michel Klein"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A comparison of RDF query language proposals",
+    "authors": [
+      "Peter Haase",
+      "Jeen Broekstra",
+      "Andreas Eberhart",
+      "Raphael Volz"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Bibster - A Semantics-Based Bibliographic Peer-to-Peer System",
+    "authors": [
+      "Peter Haase",
+      "Jeen Broekstra",
+      "Marc Ehrig",
+      "Maarten Menken",
+      "Peter Mika",
+      "Michal Plechawski",
+      "Pawel Pyszlak",
+      "Bjorn Schnizler",
+      "Ronny Siebes",
+      "Steffen Staab",
+      "Christoph Tempich"
+    ],
+    "url": ""
+  },
+  {
+    "title": "An API for ontology alignment",
+    "authors": [
+      "Jerome Euzenat"
+    ],
+    "url": ""
+  },
+  {
+    "title": "From Software APIs to Web Service Ontologies: a Semi-Automatic Extraction Method",
+    "authors": [
+      "Marta Sabou"
+    ],
+    "url": ""
+  },
+  {
+    "title": "From Tables to Frames",
+    "authors": [
+      "Aleskander Pivk",
+      "Philipp Cimiano",
+      "York Sure"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Towards a Symptom Ontology for Semantic Web Applications",
+    "authors": [
+      "Kenneth Baclawski",
+      "Christopher Matheus",
+      "Mieczyslaw Kokar",
+      "Jerzy Letkowski",
+      "Paul Kogut"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Contexts for the Semantic Web",
+    "authors": [
+      "Ramanathan Guha",
+      "Richard Fikes",
+      "Rob McCool"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Working with Multiple Ontologies on the Semantic Web",
+    "authors": [
+      "Bernardo Cuenca Grau",
+      "Bijan Parsia",
+      "Evren Sirin"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Tracking Changes During Ontology Evolution",
+    "authors": [
+      "Natalya F. Noy",
+      "Sandhya Kunnatur",
+      "Michel Klein",
+      "Mark A. Musen"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Using Vampire to Reason with OWL",
+    "authors": [
+      "Dmitry Tsarkov",
+      "Alexandre Riazanov",
+      "Sean Bechhofer",
+      "Ian Horrocks"
+    ],
+    "url": ""
+  },
+  {
+    "title": "What Would It Mean to Blog on the Semantic Web?",
+    "authors": [
+      "Dennis Quan",
+      "David Karger"
+    ],
+    "url": ""
+  },
+  {
+    "title": "ASSAM: A tool for semi-automatically annotating Web Services with semantic metadata",
+    "authors": [
+      "Andreas Hess",
+      "Eddie Johnston",
+      "Nicholas Kushmerick"
+    ],
+    "url": ""
+  }
+]

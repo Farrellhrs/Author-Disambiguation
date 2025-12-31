@@ -1,0 +1,324 @@
+[
+  {
+    "title": "Analysis of a Real Online Social Network using Semantic Web Frameworks",
+    "authors": [
+      "Guillaume Ereteo",
+      "Michel Buffa",
+      "Fabien Gandon",
+      "Olivier Corby"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Policy Aware Content Reuse on the Web",
+    "authors": [
+      "Oshani Seneviratne",
+      "Lalana Kagal",
+      "Tim Berners-Lee"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Social Trust Based Web Service Composition",
+    "authors": [
+      "Ugur Kuter",
+      "Jennifer Golbeck"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Multi Visualisation and Dynamic Query for Effective Exploration of Semantic Data",
+    "authors": [
+      "Daniela Petrelli",
+      "Suvodeep Mazumdar",
+      "Aba-Sah Dadzie",
+      "Fabio Ciravegna"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Parallel Materialization of the Finite RDFS Closure for Hundreds of Millions of Triples",
+    "authors": [
+      "Jesse Weaver",
+      "James Hendler"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A Decomposition-based Approach to Optimizing Conjunctive Query Answering in OWL DL",
+    "authors": [
+      "Jianfeng Du",
+      "Guilin Qi",
+      "Jeff Z. Pan",
+      "Yi-Dong Shen"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Scalable Distributed Reasoning using MapReduce",
+    "authors": [
+      "Jacopo Urbani",
+      "Spyros Kotoulas",
+      "Eyal Oren",
+      "Frank van Harmelen"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Towards Lightweight and Robust Large Scale Emergent Knowledge Processing",
+    "authors": [
+      "Vit Novacek",
+      "Stefan Decker"
+    ],
+    "url": ""
+  },
+  {
+    "title": "On Detecting High-Level Changes in RDF/S KBs",
+    "authors": [
+      "Vicky Papavassiliou",
+      "Giorgos Flouris",
+      "Irini Fundulaki",
+      "Dimitris Kotzinos",
+      "Vassilis Christophides"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Graph-Based Ontology Construction from Heterogenous Evidences",
+    "authors": [
+      "Christoph Boehm",
+      "Philip Groth",
+      "Ulf Leser"
+    ],
+    "url": ""
+  },
+  {
+    "title": "OntoCase - Automatic Ontology Enrichment Based on Ontology Design Patterns",
+    "authors": [
+      "Eva Blomqvist"
+    ],
+    "url": ""
+  },
+  {
+    "title": "What Four Million Mappings Can Tell You About Two Hundred Ontologies",
+    "authors": [
+      "Amir Ghazvinian",
+      "Natalya Noy",
+      "Clement Jonquet",
+      "Nigam Shah",
+      "Mark Musen"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Actively Learning Ontology Matching via User Interaction",
+    "authors": [
+      "Feng Shi",
+      "Juanzi Li",
+      "Jie Tang",
+      "Guotong Xie",
+      "Hanyu Li"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Modeling and Query Patterns for Process Retrieval in OWL",
+    "authors": [
+      "Gerd Groener",
+      "Steffen Staab"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper323.pdf"
+  },
+  {
+    "title": "A Decomposition-based Approach to Optimizing Conjunctive Query Answering in OWL DL",
+    "authors": [
+      "Jianfeng Du",
+      "Guilin Qi",
+      "Jeff Z. Pan",
+      "Yi-Dong Shen"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper253.pdf"
+  },
+  {
+    "title": "Executing SPARQL Queries over the Web of Linked Data",
+    "authors": [
+      "Olaf Hartig",
+      "Christian Bizer",
+      "Johann-Christoph Freytag"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper301.pdf"
+  },
+  {
+    "title": "Concept and Role Forgetting in ALC Ontologies",
+    "authors": [
+      "Kewen Wang",
+      "Zhe Wang",
+      "Rodney Topor",
+      "Jeff Z. Pan",
+      "Grigoris Antoniou"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper423.pdf"
+  },
+  {
+    "title": "Semantically-aided business process modeling",
+    "authors": [
+      "Chiara Di Francescomarino",
+      "Chiara Ghidini",
+      "Marco Rospocher",
+      "Luciano Serafini",
+      "Paolo Tonella"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper278.pdf"
+  },
+  {
+    "title": "Optimizing QoS-Aware Semantic Web Service Composition",
+    "authors": [
+      "Freddy L\u00e9cu\u00e9"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper305.pdf"
+  },
+  {
+    "title": "Context and Domain Knowledge Enhanced Entity Spotting in Informal Text",
+    "authors": [
+      "Daniel Gruhl",
+      "Meena Nagarajan",
+      "Jan Pieper",
+      "Christine Robson",
+      "Amit Sheth"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper174.pdf"
+  },
+  {
+    "title": "Actively Learning Ontology Matching via User Interaction",
+    "authors": [
+      "Feng Shi",
+      "Juanzi Li",
+      "Jie Tang",
+      "Guotong Xie",
+      "Hanyu Li"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper206.pdf"
+  },
+  {
+    "title": "Exploiting Partial Information in Taxonomy Construction",
+    "authors": [
+      "Rob Shearer",
+      "Ian Horrocks"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper106.pdf"
+  },
+  {
+    "title": "Scalable Distributed Reasoning using MapReduce",
+    "authors": [
+      "Jacopo Urbani",
+      "Spyros Kotoulas",
+      "Eyal Oren",
+      "Frank van Harmelen"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper374.pdf"
+  },
+  {
+    "title": "RDF Databases",
+    "authors": [
+      "Matthias Broecheler",
+      "Andrea Pugliese",
+      "V. S. Subrahmanian"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper290.pdf"
+  },
+  {
+    "title": "Social Trust Based Web Service Composition",
+    "authors": [
+      "Ugur Kuter",
+      "Jennifer Golbeck"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper137.pdf"
+  },
+  {
+    "title": "Discovering and Maintaining Links on the Web of Data",
+    "authors": [
+      "Julius Volz",
+      "Christian Bizer",
+      "Martin Gaedke",
+      "Georgi Kobilarov"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper306.pdf"
+  },
+  {
+    "title": "Using Naming Authority to Rank Data and Ontologies for Web Search",
+    "authors": [
+      "Andreas Harth",
+      "Sheila Kinsella",
+      "Stefan Decker"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper403.pdf"
+  },
+  {
+    "title": "OntoCase - Automatic Ontology Enrichment Based on Ontology Design Patterns",
+    "authors": [
+      "Eva Blomqvist"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper405.pdf"
+  },
+  {
+    "title": "Decidable Order-Sorted Logic Programming for Ontologies and Rules with Argument Restructuring",
+    "authors": [
+      "Ken Kaneiwa",
+      "Philip Nguyen"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper152.pdf"
+  },
+  {
+    "title": "A Practical Approach for Scalable Conjunctive Query Answering on Acyclic EL+ Knowledge Base",
+    "authors": [
+      "Jing Mei",
+      "Shengping Liu",
+      "Guotong Xie",
+      "Aditya Kalyanpur",
+      "Achille Fokoue",
+      "Yuan Ni",
+      "Hanyu Li",
+      "Yue Pan"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper240.pdf"
+  },
+  {
+    "title": "Optimizing Web Service Composition while Enforcing Regulations",
+    "authors": [
+      "Shirin Sohrabi",
+      "Sheila A. McIlraith"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper387.pdf"
+  },
+  {
+    "title": "Exploiting User Feedback to Improve Semantic Web Service Discovery",
+    "authors": [
+      "Anna Averbakh",
+      "Daniel Krause",
+      "Dimitrios Skoutas"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper524.pdf"
+  },
+  {
+    "title": "Functions over RDF Language Elements",
+    "authors": [
+      "Bernhard Schandl"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper347.pdf"
+  },
+  {
+    "title": "Graph-Based Ontology Construction from Heterogenous Evidences",
+    "authors": [
+      "Christoph Boehm",
+      "Philip Groth",
+      "Ulf Leser"
+    ],
+    "url": "http://data.semanticweb.org/papers/iswc/2009/paper217.pdf"
+  },
+  {
+    "title": "ISWC 2009 Research Track",
+    "authors": [],
+    "url": "http://iswc2009.semanticweb.org/wiki/index.php/ISWC_2009_Research_Track.html",
+    "error": false
+  }
+]

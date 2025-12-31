@@ -1,0 +1,49 @@
+{
+  "title": "SCHOLARLY WIKIDATA: POPULATION AND EXPLORATION OF CONFERENCE DATA IN WIKIDATA USING LLMS",
+  "authors": [
+    {
+      "name": "Nandana Mihindukulasooriya",
+      "affiliations": [
+        "IBM Research, New York, USA"
+      ],
+      "email": "nandana@ibm.com"
+    },
+    {
+      "name": "Sanju Tiwari",
+      "affiliations": [
+        "Sharda University, Greater Noida, India"
+      ],
+      "email": "tiwarisanju18@ieee.org"
+    },
+    {
+      "name": "Daniil Dobriy",
+      "affiliations": [
+        "Vienna University for Economics and Business, Vienna, Austria"
+      ],
+      "email": "daniil.dobriy@wu.ac.at"
+    },
+    {
+      "name": "Finn \u00c5rup Nielsen",
+      "affiliations": [
+        "DTU Compute, Technical University of Denmark, Lyngby, Denmark"
+      ],
+      "email": "faan@dtu.dk"
+    },
+    {
+      "name": "Tek Raj Chhetri",
+      "affiliations": [
+        "McGovern Institute for Brain Research, Massachusetts Institute of Technology, Cambridge, USA",
+        "Center for Artificial Intelligence (AI) Research Nepal, Sundarharaincha-09, Nepal"
+      ],
+      "email": "tekraj.chhetri@cair-nepal.org"
+    },
+    {
+      "name": "Axel Polleres",
+      "affiliations": [
+        "Vienna University for Economics and Business, Vienna, Austria"
+      ],
+      "email": "axel.polleres@wu.ac.at"
+    }
+  ],
+  "abstract": "Several initiatives have been undertaken to conceptually model the domain of scholarly data using ontologies and to create respective Knowledge Graphs. Yet, the full potential seems unleashed, as automated means for automatic population of said ontologies are lacking, and respective initiatives from the Semantic Web community are not necessarily connected: we propose to make scholarly data more sustainably accessible by leveraging Wikidata\u2019s infrastructure and automating its population in a sustainable manner through LLMs by tapping into unstructured sources like conference Web sites and proceedings texts as well as already existing structured conference datasets. While an initial analysis shows that Semantic Web conferences are only minimally represented in Wikidata, we argue that our methodology can help to populate, evolve and maintain scholarly data as a community within Wikidata.\n\nOur main contributions include (a) an analysis of ontologies for representing scholarly data to identify gaps and relevant entities/properties in Wikidata, (b) semi-automated extraction \u2013 requiring (minimal) manual validation \u2013 of conference metadata (e.g., acceptance rates, organizer roles, programme committee members, best paper awards, keynotes, and sponsors) from websites and proceedings texts using LLMs. Finally, we discuss (c) extensions to visualization tools in the Wikidata context for data exploration of the generated scholarly data. Our study focuses on data from 105 Semantic Web-related conferences and extends/adds more than 6000 entities in Wikidata. It is important to note that the method can be more generally applicable beyond Semantic Web-related conferences for enhancing Wikidata\u2019s utility as a comprehensive scholarly resource."
+}

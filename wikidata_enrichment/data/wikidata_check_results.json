@@ -1,0 +1,401 @@
+{
+  "in_wikidata": [
+    {
+      "name": "Stefan Schlobach",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0002-3282-1597"
+      ],
+      "papers": [
+        "Knowledge Representation and Engineering for Smart Diagnosis of Cyber Physical Systems"
+      ],
+      "wikidata": {
+        "qid": "Q57235666",
+        "name": "Stefan Schlobach",
+        "description": "researcher",
+        "orcid": "0000-0002-3282-1597",
+        "match_source": "orcid"
+      }
+    },
+    {
+      "name": "Utkarshani Jaimini",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0002-1168-0684"
+      ],
+      "papers": [
+        "Causal Knowledge Graph for Scene Understanding in Autnomous Driving",
+        "Causal Neuro-Symbolic AI for Root Cause Analysis in Smart\n     Manufacturing"
+      ],
+      "wikidata": {
+        "qid": "Q56840073",
+        "name": "Utkarshani Jaimini",
+        "description": "researcher",
+        "orcid": "0000-0002-1168-0684",
+        "match_source": "orcid"
+      }
+    },
+    {
+      "name": "Amit Sheth",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0002-8141-7910",
+        "0000-0002-0021-5293"
+      ],
+      "papers": [
+        "Causal Knowledge Graph for Scene Understanding in Autnomous Driving",
+        "Causal Neuro-Symbolic AI for Root Cause Analysis in Smart\n     Manufacturing",
+        "Empowering Causal Machine Learning for Large-scale Manufacturing Pipelines with Knowledge Graphs",
+        "A Benchmark Knowledge Graph of Driving Scenes for Knowledge Completion Tasks"
+      ],
+      "wikidata": {
+        "qid": "Q4746879",
+        "name": "Amit Sheth",
+        "description": "Indian computer scientist, University of South Carolina",
+        "orcid": "0000-0002-0021-5293",
+        "match_source": "orcid"
+      }
+    },
+    {
+      "name": "Ramy Harik",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0003-1452-9653"
+      ],
+      "papers": [
+        "Causal Neuro-Symbolic AI for Root Cause Analysis in Smart\n     Manufacturing"
+      ],
+      "wikidata": {
+        "qid": "Q112343233",
+        "name": "Ramy Harik",
+        "description": "scientist",
+        "orcid": "0000-0003-1452-9653",
+        "match_source": "orcid"
+      }
+    }
+  ],
+  "not_in_wikidata": [
+    {
+      "name": "Ameneh Naghdipour",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0001-9961-4819"
+      ],
+      "papers": [
+        "Knowledge Representation and Engineering for Smart Diagnosis of Cyber Physical Systems"
+      ]
+    },
+    {
+      "name": "Benno Kruit",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0002-0228-4823"
+      ],
+      "papers": [
+        "Knowledge Representation and Engineering for Smart Diagnosis of Cyber Physical Systems"
+      ]
+    },
+    {
+      "name": "Jieying Chen",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0002-0149-567X",
+        "0009-0002-6663-1035",
+        "0000-0002-1084-2178",
+        "0000-0003-3304-5435",
+        "0009-0004-9590-5167"
+      ],
+      "papers": [
+        "Knowledge Representation and Engineering for Smart Diagnosis of Cyber Physical Systems"
+      ]
+    },
+    {
+      "name": "Peter Kruizinga",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "Knowledge Representation and Engineering for Smart Diagnosis of Cyber Physical Systems"
+      ]
+    },
+    {
+      "name": "Godfried Webers",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "Knowledge Representation and Engineering for Smart Diagnosis of Cyber Physical Systems"
+      ]
+    },
+    {
+      "name": "Henri Egle Sorotos",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "Beyond generic skills: creating-capability centric, company-specific knowledge graphs from job descriptions"
+      ]
+    },
+    {
+      "name": "Kaan Karakeben",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "Beyond generic skills: creating-capability centric, company-specific knowledge graphs from job descriptions"
+      ]
+    },
+    {
+      "name": "Ahmad Assaf",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0009-0001-2939-3237",
+        "0000-0003-4324-7946",
+        "0009-0000-8570-5373",
+        "0000-0002-0041-2625",
+        "0000-0003-0415-8705"
+      ],
+      "papers": [
+        "Beyond generic skills: creating-capability centric, company-specific knowledge graphs from job descriptions"
+      ]
+    },
+    {
+      "name": "Cory Henson",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0002-8512-3338",
+        "0000-0003-3875-3705"
+      ],
+      "papers": [
+        "Causal Knowledge Graph for Scene Understanding in Autnomous Driving",
+        "Causal Neuro-Symbolic AI for Root Cause Analysis in Smart\n     Manufacturing",
+        "Empowering Causal Machine Learning for Large-scale Manufacturing Pipelines with Knowledge Graphs",
+        "A Benchmark Knowledge Graph of Driving Scenes for Knowledge Completion Tasks"
+      ]
+    },
+    {
+      "name": "Willem Broekema",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "openCypher Queries over Combined RDF and LPG Data in Amazon Neptune"
+      ]
+    },
+    {
+      "name": "Mohamed Elzarei",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0002-2198-004X"
+      ],
+      "papers": [
+        "openCypher Queries over Combined RDF and LPG Data in Amazon Neptune"
+      ]
+    },
+    {
+      "name": "Ora Lassila",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0002-0001-9137"
+      ],
+      "papers": [
+        "openCypher Queries over Combined RDF and LPG Data in Amazon Neptune"
+      ]
+    },
+    {
+      "name": "Carlos Manuel Lopez Enriquez",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "openCypher Queries over Combined RDF and LPG Data in Amazon Neptune"
+      ]
+    },
+    {
+      "name": "Marcin Neyman",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "openCypher Queries over Combined RDF and LPG Data in Amazon Neptune"
+      ]
+    },
+    {
+      "name": "Florian Schmedding",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "openCypher Queries over Combined RDF and LPG Data in Amazon Neptune"
+      ]
+    },
+    {
+      "name": "Michael Schmidt",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0003-3165-0906",
+        "0000-0002-5998-517X",
+        "0000-0003-2812-004X",
+        "0000-0001-7151-6643",
+        "0000-0002-4492-9730"
+      ],
+      "papers": [
+        "openCypher Queries over Combined RDF and LPG Data in Amazon Neptune"
+      ]
+    },
+    {
+      "name": "Andreas Steigmiller",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "openCypher Queries over Combined RDF and LPG Data in Amazon Neptune"
+      ]
+    },
+    {
+      "name": "Geo Varkey",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "openCypher Queries over Combined RDF and LPG Data in Amazon Neptune"
+      ]
+    },
+    {
+      "name": "Gregory Todd Williams",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "openCypher Queries over Combined RDF and LPG Data in Amazon Neptune"
+      ]
+    },
+    {
+      "name": "Amanda Xiang",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "openCypher Queries over Combined RDF and LPG Data in Amazon Neptune"
+      ]
+    },
+    {
+      "name": "Yuxin Zi",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0009-0006-9694-1359"
+      ],
+      "papers": [
+        "Empowering Causal Machine Learning for Large-scale Manufacturing Pipelines with Knowledge Graphs"
+      ]
+    },
+    {
+      "name": "Ruwan Wickramarachchi",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0001-5810-1849",
+        "0000-0001-7004-8702"
+      ],
+      "papers": [
+        "A Benchmark Knowledge Graph of Driving Scenes for Knowledge Completion Tasks"
+      ]
+    },
+    {
+      "name": "Léa Charbonnier",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0009-0002-0902-9822"
+      ],
+      "papers": [
+        "Explainability of Quality Issues in Manufacturing: a Semantic Based Approach"
+      ]
+    },
+    {
+      "name": "Franco Giustozzi",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0002-2709-2625"
+      ],
+      "papers": [
+        "Explainability of Quality Issues in Manufacturing: a Semantic Based Approach"
+      ]
+    },
+    {
+      "name": "Julien Saunier",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0002-7385-4395"
+      ],
+      "papers": [
+        "Explainability of Quality Issues in Manufacturing: a Semantic Based Approach"
+      ]
+    },
+    {
+      "name": "Cecilia Zanni-Merk",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0002-5189-9154"
+      ],
+      "papers": [
+        "Explainability of Quality Issues in Manufacturing: a Semantic Based Approach"
+      ]
+    },
+    {
+      "name": "Jans Aasman",
+      "disambiguation_status": "orcid_only",
+      "google_scholar_id": null,
+      "orcid_ids": [
+        "0000-0001-6977-6710"
+      ],
+      "papers": [
+        "Knowledge Graph-Driven Neuro-Symbolic System for Intelligent Document Matching"
+      ]
+    },
+    {
+      "name": "Stephen Hookway",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "Integrating system design information using a self-defining\n     ontology"
+      ]
+    },
+    {
+      "name": "William Norsworthy Jr.",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "Integrating system design information using a self-defining\n     ontology"
+      ]
+    },
+    {
+      "name": "Christopher Carrino",
+      "disambiguation_status": "not_found",
+      "google_scholar_id": null,
+      "orcid_ids": [],
+      "papers": [
+        "Assessing the Economic Impact of the 2024 Baltimore Bridge Collapse using RDF/OWL to Crosswalk the NAICS, SICS and GICS Industry Classification Systems"
+      ]
+    }
+  ],
+  "needs_verification": []
+}

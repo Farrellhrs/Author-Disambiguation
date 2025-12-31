@@ -1,0 +1,258 @@
+[
+  {
+    "title": "Combining a DL Reasoner and a Rule Engine for Improving Entailment-based OWL Reasoning",
+    "authors": [
+      "Georgios Meditskos",
+      "Nick Bassiliades"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Improving an RCC-Derived Geospatial Approximation by OWL Axioms",
+    "authors": [
+      "Rolf Gr\u00fctter",
+      "Thomas Scharrenbach",
+      "Bettina Bauer-Messmer"
+    ],
+    "url": ""
+  },
+  {
+    "title": "OWL Datatypes: Design and Implementation",
+    "authors": [
+      "Boris Motik",
+      "Ian Horrocks"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Laconic and Precise Justifications in OWL",
+    "authors": [
+      "Matthew Horridge",
+      "Bijan Parsia",
+      "Ulrike Sattler"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Involving Domain Experts in Authoring OWL Ontologies",
+    "authors": [
+      "Vania Dimitrova",
+      "Ronald Denaux",
+      "Glen Hart",
+      "Catherine Dolbear",
+      "Ian Holt",
+      "Anthony Cohn"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Supporting Collaborative Ontology Development in Prot\u00e9g\u00e9",
+    "authors": [
+      "Tania Tudorache",
+      "Natasha Noy",
+      "Samson Tu",
+      "Mark Musen"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Identifying Potentially Important Concepts and Relations in an Ontology",
+    "authors": [
+      "Gang Wu",
+      "Juanzi Li",
+      "Ling Feng",
+      "Kehong Wang"
+    ],
+    "url": ""
+  },
+  {
+    "title": "RoundTrip Ontology Authoring",
+    "authors": [
+      "Brian Davis",
+      "Ahmad Iqbal",
+      "Adam Funk",
+      "Valentin Tablan",
+      "Kalina Bontcheva",
+      "Hamish Cunningham",
+      "Siegfried Handschuh"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Learning Concept Mappings from Instance Similarity",
+    "authors": [
+      "Shenghui Wang",
+      "Gwenn Englebienne",
+      "Stefan Schlobach"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Instanced-based mapping between thesauri and folksonomies",
+    "authors": [
+      "Christian Wartena",
+      "Rogier Brussee"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Collecting Community-Based Mappings in an Ontology Repository",
+    "authors": [
+      "Natasha Noy",
+      "Nicholas Griffith",
+      "Mark Musen"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Algebras of ontology alignment relations",
+    "authors": [
+      "J\u00e9r\u00f4me Euzenat"
+    ],
+    "url": ""
+  },
+  {
+    "title": "NSPARQL: A Navigational Language for RDF",
+    "authors": [
+      "Jorge P\u00e9rez",
+      "Marcelo Arenas",
+      "Claudio Gutierrez"
+    ],
+    "url": ""
+  },
+  {
+    "title": "An Experimental Comparison of RDF Data Management Approaches in a SPARQL Benchmark Scenario",
+    "authors": [
+      "Michael Schmidt",
+      "Thomas Hornung",
+      "Norbert Kuechlin",
+      "Georg Lausen",
+      "Christoph Pinkel"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Deploying semantic web technologies for work integrated learning in industry. A comparison: SME vs. large sized company",
+    "authors": [
+      "Ravish Bhagdev",
+      "Ajay Chakravarthy",
+      "Sam Chapman",
+      "Fabio Ciravegna",
+      "Vitaveska Lanfranchi"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Creating and Using Organisational Semantic Webs in Large Networked Organisations",
+    "authors": [
+      "Tam\u00e1s Hauer",
+      "Dmitry Rogulin",
+      "Sonja Zillner",
+      "Andrew Branson",
+      "Jetendr Shamdasani",
+      "Alexey Tsymbal",
+      "Martin Huber",
+      "Tony Solomonides",
+      "Richard McClatchey"
+    ],
+    "url": ""
+  },
+  {
+    "title": "An architecture for semantic navigation and reasoning with patient data - experiences of the Health-e-Child project",
+    "authors": [
+      "Michael Wolverton",
+      "David Martin",
+      "Ian Harrison",
+      "Jerome Thomere"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A Process Catalog for Workflow Generation",
+    "authors": [
+      "Paulo Pinheiro da Silva",
+      "Deborah McGuinness",
+      "Nicholas Del Rio",
+      "Li Ding"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Inference Web in Action: Lightweight Use of the Proof Markup Language",
+    "authors": [
+      "Shengping Liu",
+      "Yang Yang",
+      "Guo Tong Xie",
+      "Chen Wang",
+      "Feng Cao",
+      "Cassio Santos",
+      "Robert Schloss",
+      "Yue Pan",
+      "Kevin Shank",
+      "John Colgrave"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Supporting Ontology-based Dynamic Property and Classification in WebSphere Metadata Server",
+    "authors": [
+      "David de Francisco Marcos",
+      "Lyndon Nixon",
+      "Germ\u00e1n Toro del Valle"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Towards a Multimedia Content Marketplace Implementation Based on Triplespaces",
+    "authors": [],
+    "url": ""
+  },
+  {
+    "title": "Exploring Semantic Social Networks using Virtual Reality",
+    "authors": [
+      "Ciro Cattuto",
+      "Dominik Benz",
+      "Andreas Hotho",
+      "Gerd Stumme"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Semantic Grounding of Tag Relatedness in Social Bookmarking Systems",
+    "authors": [
+      "Martin Szomszor",
+      "Harith Alani",
+      "Ivan Cantador",
+      "Kieron O\u2019Hara",
+      "Nigel Shadbolt"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Semantic Modelling of User Interests based on Cross-Folksonomy Analysis",
+    "authors": [],
+    "url": ""
+  },
+  {
+    "title": "Scalable Conjunctive Query Evaluation Over Large and Expressive Knowledge Bases",
+    "authors": [
+      "Julian Dolby",
+      "Achille Fokoue",
+      "Aditya Kalyanpur",
+      "Li Ma",
+      "Edith Schonberg",
+      "Kavitha Srinivas",
+      "Xingzhi Sun"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A Kernel Revision Operator for Terminologies - Algorithms and Evaluation",
+    "authors": [
+      "Sebastian Rudolph",
+      "Markus Kr\u00f6tzsch",
+      "Pascal Hitzler"
+    ],
+    "url": ""
+  }
+]

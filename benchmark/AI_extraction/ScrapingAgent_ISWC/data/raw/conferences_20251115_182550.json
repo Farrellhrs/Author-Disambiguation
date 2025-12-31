@@ -1,0 +1,350 @@
+[
+  {
+    "title": "The 24th International Semantic Web Conference (ISWC 2025)",
+    "location": "Nara, Japan",
+    "start_date": "2025-11-02",
+    "end_date": "2025-11-06",
+    "topics": [
+      "Semantic Web",
+      "Linked Data",
+      "Knowledge Graphs",
+      "Japan",
+      "Stand-alone event"
+    ],
+    "url": "https://iswc2025.semanticweb.org/",
+    "year": 2025,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "21th International Semantic Web Conference (ISWC 2022)",
+    "location": "Hangzhou, China",
+    "start_date": "2022-10-23",
+    "end_date": "2022-10-27",
+    "topics": [
+      "Semantic Web"
+    ],
+    "url": "https://iswc2022.semanticweb.org/",
+    "year": 2022,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "International Semantic Web Conference (ISWC 2020)",
+    "location": "Virtual event (originally planned: Athens, Greece)",
+    "start_date": "November 2, 2020",
+    "end_date": "November 6, 2020",
+    "topics": [
+      "Semantic Web",
+      "Semantics",
+      "Data",
+      "Web",
+      "Knowledge graphs",
+      "Linked Data",
+      "Ontologies",
+      "Artificial Intelligence (AI)"
+    ],
+    "url": "https://iswc2020.semanticweb.org/",
+    "year": 2020,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "ISWC 2019 (18th International Semantic Web Conference)",
+    "location": "Auckland, New Zealand",
+    "start_date": "October 26, 2019",
+    "end_date": "October 30, 2019",
+    "topics": [
+      "Knowledge Graphs",
+      "Linked Data",
+      "Linked Schemas",
+      "AI on the Web",
+      "Semantic Web"
+    ],
+    "url": "https://iswc2019.semanticweb.org/",
+    "year": 2019,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "ISWC 2018 (17th International Semantic Web Conference)",
+    "location": "Monterey, California, USA",
+    "start_date": "2018-10-08",
+    "end_date": "2018-10-12",
+    "topics": [
+      "Semantic Web",
+      "Linked Data"
+    ],
+    "url": "http://iswc2018.semanticweb.org/",
+    "year": 2018,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "16th International Semantic Web Conference (ISWC 2017)",
+    "location": "Vienna, Austria",
+    "start_date": "October 21, 2017",
+    "end_date": "October 25, 2017",
+    "topics": [
+      "Semantic Web",
+      "Knowledge graphs",
+      "Research Track",
+      "In-Use Track",
+      "Resources Track",
+      "Industry Track",
+      "Posters and Demos",
+      "Workshops",
+      "Tutorials",
+      "Semantic Web Challenge",
+      "Linked Data",
+      "Ontology Matching",
+      "Visualization and Interaction for Ontologies and Linked Data",
+      "Semantic Web Technologies for the IoT",
+      "Humanities in the Semantic Web"
+    ],
+    "url": "http://iswc2017.semanticweb.org/",
+    "year": 2017,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "15th International Semantic Web Conference (ISWC 2016)",
+    "location": "Kobe, Japan",
+    "start_date": "2016-10-17",
+    "end_date": "2016-10-21",
+    "topics": [
+      "Computer Science",
+      "Semantic Web",
+      "Japan",
+      "Stand-alone event",
+      "Conference"
+    ],
+    "url": "http://iswc2016.semanticweb.org/",
+    "year": 2016,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "ISWC 2015 (14th International Semantic Web Conference)",
+    "location": "Bethlehem, PA, USA",
+    "start_date": "October 11, 2015",
+    "end_date": "October 15, 2015",
+    "topics": [
+      "Semantic Web",
+      "USA",
+      "Stand-alone event"
+    ],
+    "url": "http://iswc2015.semanticweb.org",
+    "year": 2015,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "ISWC 2014 (13th International Semantic Web Conference)",
+    "location": "Riva del Garda, Italy",
+    "start_date": "October 19, 2014",
+    "end_date": "October 23, 2014",
+    "topics": [
+      "Semantic Web",
+      "Italy",
+      "Stand-alone event"
+    ],
+    "url": "http://iswc2014.semanticweb.org",
+    "year": 2014,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "ISWC 2013 (12th International Semantic Web Conference)",
+    "location": "Sydney, Australia",
+    "start_date": "2013-10-21",
+    "end_date": "2013-10-25",
+    "topics": [
+      "Semantic Web",
+      "Australia",
+      "Stand-alone event"
+    ],
+    "url": "http://iswc2013.semanticweb.org",
+    "year": 2013,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "11th International Semantic Web Conference (ISWC 2012)",
+    "location": "Boston, USA",
+    "start_date": "November 11, 2012",
+    "end_date": "November 15, 2012",
+    "topics": [
+      "Semantic Web",
+      "ISWC",
+      "Conference"
+    ],
+    "url": "http://iswc2012.semanticweb.org/",
+    "year": 2012,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "International Semantic Web Conference 2011",
+    "location": "Bonn, Germany",
+    "start_date": "October 23, 2011",
+    "end_date": "October 27, 2011",
+    "topics": [
+      "Management of Semantic Web Data",
+      "Natural Language Processing",
+      "Ontologies and Semantics",
+      "Semantic Web Engineering",
+      "Social Semantic Web",
+      "User Interfaces to the Semantic Web",
+      "Applications of the Semantic Web"
+    ],
+    "url": "http://iswc2011.semanticweb.org/",
+    "year": 2011,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "International Semantic Web Conference 2010",
+    "location": "Shanghai, China",
+    "start_date": "2010-11-05",
+    "end_date": "2010-11-11",
+    "topics": [
+      "Semantic Web",
+      "China",
+      "Stand-alone event"
+    ],
+    "url": "http://iswc2010.semanticweb.org",
+    "year": 2010,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "ISWC 2009 (8th International Semantic Web Conference)",
+    "location": "Washington, DC, USA",
+    "start_date": "2008-10-25",
+    "end_date": "2008-10-29",
+    "topics": [
+      "Semantic Web"
+    ],
+    "url": "http://iswc2009.semanticweb.org",
+    "year": 2009,
+    "publisher": "Semantic Web Science Association (SWSA)"
+  },
+  {
+    "title": "ISWC 2008 (International Semantic Web Conference)",
+    "location": "Karlsruhe, Germany",
+    "start_date": "October 26, 2008",
+    "end_date": "October 30, 2008",
+    "topics": [
+      "Applications of the Semantic Web",
+      "Applications with clear lessons learned or evaluations",
+      "Semantic Web for large scale applications, desktops or personal information management",
+      "Semantic Web technologies for multimedia, sensors, and situational awareness",
+      "Semantic Web technologies for P2P, services, agents, grids and middleware",
+      "Management of Semantic Web Data",
+      "Languages, tools and methodologies for representing and managing Semantic Web data",
+      "Database, IR and AI technologies for the Semantic Web",
+      "Search, query, integration, and analysis on the Semantic Web",
+      "Robust and scalable knowledge management and reasoning on the Web",
+      "Machine learning and information extraction for the Semantic Web",
+      "Cleaning, assurance, trust, provenance of Semantic Web data, services and processes",
+      "Ontologies",
+      "Ontology modeling, reuse, extraction, and evolution",
+      "Ontology mapping, merging, and alignment",
+      "Searching and ranking ontologies",
+      "Ontology evaluation",
+      "Social Semantic Web",
+      "Social networks and processes on the Semantic Web",
+      "Semantic Web technologies for collaboration and cooperation",
+      "Representing and reasoning about trust, privacy, and security",
+      "User Interfaces",
+      "Visualization of and interacting with Semantic Web data",
+      "Semantic Web content creation and annotation",
+      "Mashing up Semantic Web data and processes"
+    ],
+    "url": "http://iswc2008.semanticweb.org",
+    "year": 2008,
+    "publisher": ""
+  },
+  {
+    "title": "6th International Semantic Web Conference (ISWC 2007)",
+    "location": "Busan, South Korea",
+    "start_date": "November 11, 2007",
+    "end_date": "November 15, 2007",
+    "topics": [
+      "Semantic Web"
+    ],
+    "url": "http://iswc2007.semanticweb.org/",
+    "year": 2007,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "5th International Semantic Web Conference (ISWC 2006)",
+    "location": "Athens, Georgia, USA",
+    "start_date": "2006-11-05",
+    "end_date": "2006-11-09",
+    "topics": [
+      "Semantic Web",
+      "USA",
+      "Stand-alone event"
+    ],
+    "url": "http://iswc2006.semanticweb.org",
+    "year": 2006,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "4th International Semantic Web Conference (ISWC 2005)",
+    "location": "Galway, Ireland",
+    "start_date": "2005-11-06",
+    "end_date": "2005-11-10",
+    "topics": [
+      "Semantic Web",
+      "Ireland",
+      "Stand-alone event"
+    ],
+    "url": "http://iswc2005.semanticweb.org",
+    "year": 2005,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "3rd International Semantic Web Conference (ISWC 2004)",
+    "location": "Hiroshima, Japan",
+    "start_date": "November 7, 2004",
+    "end_date": "November 11, 2004",
+    "topics": [
+      "Semantic Web",
+      "Japan",
+      "Stand-alone event"
+    ],
+    "url": "http://iswc2004.semanticweb.org",
+    "year": 2004,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "2nd International Semantic Web Conference",
+    "location": "Sanibel Island, Florida, USA",
+    "start_date": "October 20, 2003",
+    "end_date": "October 23, 2003",
+    "topics": [
+      "Semantic Web",
+      "USA",
+      "Stand-alone event"
+    ],
+    "url": "http://iswc2003.semanticweb.org",
+    "year": 2003,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "1st International Semantic Web Conference",
+    "location": "Sardinia, Italy",
+    "start_date": "2002-06-09",
+    "end_date": "2002-06-12",
+    "topics": [
+      "Semantic Web"
+    ],
+    "url": "http://iswc2002.semanticweb.org",
+    "year": 2002,
+    "publisher": "Openresearch"
+  },
+  {
+    "title": "ISWC 2001 (International Semantic Web Working Symposium - SWWS)",
+    "location": "Stanford, CA, USA",
+    "start_date": "July 30, 2001",
+    "end_date": "August 1, 2001",
+    "topics": [
+      "Semantic Web",
+      "USA",
+      "Stand-alone event"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ih/SWWS-2001/",
+    "year": 2001,
+    "publisher": "Openresearch"
+  }
+]

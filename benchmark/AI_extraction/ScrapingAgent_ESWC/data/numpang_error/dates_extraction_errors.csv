@@ -1,0 +1,20 @@
+conference_year,event_name,date_true,date_pred,error_type,_merge
+ESWC2010,Workshop Day,2010-05-30,2010-05-31,Wrong Date,both
+ESWC2010,Workshop Day,2010-05-31,2010-05-30,Wrong Date,both
+ESWC2012,Workshop and Tutorial Day,2012-05-27,2012-05-28,Wrong Date,both
+ESWC2012,Workshop and Tutorial Day,2012-05-28,2012-05-27,Wrong Date,both
+ESWC2021,Abstract Submission,2020-12-11,,Missed Extraction (FN),left_only
+ESWC2021,Abstract Submission Deadline,,2020-12-11,Hallucination/Miscategorization (FP),right_only
+ESWC2021,Author Rebuttal Phase,2021-01-25,,Missed Extraction (FN),left_only
+ESWC2021,Camera-Ready Submissions,2021-03-17,,Missed Extraction (FN),left_only
+ESWC2021,Detailed Program,,2021-06-08 to 2021-06-10,Hallucination/Miscategorization (FP),right_only
+ESWC2021,EU Project Networking Session,,2021-06-09,Hallucination/Miscategorization (FP),right_only
+ESWC2021,Final Submission (Camera Ready),,2021-03-17,Hallucination/Miscategorization (FP),right_only
+ESWC2021,Full Paper Submission,2020-12-18,,Missed Extraction (FN),left_only
+ESWC2021,Full Paper Submission Deadline,,2020-12-18,Hallucination/Miscategorization (FP),right_only
+ESWC2021,Notification of Acceptance,,2021-02-22,Hallucination/Miscategorization (FP),right_only
+ESWC2021,Paper Notifications,2021-02-22,,Missed Extraction (FN),left_only
+ESWC2021,PhD Symposium,,2021-06-07,Hallucination/Miscategorization (FP),right_only
+ESWC2021,Posters & Demos,,2021-06-09,Hallucination/Miscategorization (FP),right_only
+ESWC2021,Rebuttal Period,,2021-01-25 to 2021-01-29,Hallucination/Miscategorization (FP),right_only
+ESWC2021,Workshops & Tutorials,,2021-06-06 to 2021-06-07,Hallucination/Miscategorization (FP),right_only

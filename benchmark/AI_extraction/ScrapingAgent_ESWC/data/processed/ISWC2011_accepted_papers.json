@@ -1,0 +1,303 @@
+[
+  {
+    "title": "Semantic Search: Reconciling Expressive Querying and Exploratory Search",
+    "authors": [
+      "S\u00e9bastien Ferr\u00e9",
+      "Alice Hermann"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/01/70310176.pdf"
+  },
+  {
+    "title": "Effectively Interpreting Keyword Queries on RDF Databases with a RearView",
+    "authors": [
+      "Haizhou Fu",
+      "Kemafor Anyanwu"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/01/70310192.pdf"
+  },
+  {
+    "title": "Effective and Efficient Entity Search in RDF data",
+    "authors": [
+      "Roi Blanco",
+      "Peter Mika",
+      "Sebastiano Vigna"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/01/70310081.pdf"
+  },
+  {
+    "title": "Alignment-based trust for resource finding in semantic P2P networks",
+    "authors": [
+      "Manuel Atencia",
+      "J\u00e9r\u00f4me Euzenat",
+      "Giuseppe Pirr\u00f2",
+      "Marie-Christine Rousset"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/02/70310049.pdf"
+  },
+  {
+    "title": "ShareAlike Your Data: Self-Referential Usage Policies for the Semantic Web",
+    "authors": [
+      "Markus Kr\u00f6tzsch",
+      "Sebastian Speiser"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/02/70310352.pdf"
+  },
+  {
+    "title": "DBpedia SPARQL Benchmark Performance Assessment with Real Queries on Real Data",
+    "authors": [
+      "Mohamed Morsey",
+      "Jens Lehmann",
+      "S\u00f6ren Auer",
+      "Axel-Cyrille Ngonga Ngomo"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/03/70310448.pdf"
+  },
+  {
+    "title": "Enabling fine-grained HTTP caching of SPARQL query results",
+    "authors": [
+      "Gregory Todd Williams",
+      "Jesse Weaver"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/03/70310752.pdf"
+  },
+  {
+    "title": "ANAPSID: An Adaptive Query Processing Engine for SPARQL Endpoints",
+    "authors": [
+      "Maribel Acosta",
+      "Maria Esther Vidal",
+      "Tomas Lampo",
+      "Julio Castillo",
+      "Edna Ruckhaus"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/03/70310017.pdf"
+  },
+  {
+    "title": "Practical RDF Schema reasoning with annotated Semantic Web data",
+    "authors": [
+      "Carlos Viegas Damasio",
+      "Filipe Ferreira"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/03/70310736.pdf"
+  },
+  {
+    "title": "Decomposition and Modular Structure of BioPortal Ontologies",
+    "authors": [
+      "Andrew Winget"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/11/70310129.pdf"
+  },
+  {
+    "title": "Modelling and Analysis of User Behaviour in Online Communities",
+    "authors": [
+      "Sofia Angeletou",
+      "Matthew Rowe",
+      "Harith Alani"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/12/70310033.pdf"
+  },
+  {
+    "title": "Generating Resource Profiles by Exploiting the Context of Social Annotations",
+    "authors": [
+      "Ricardo Kawase",
+      "George Papadakis",
+      "Fabian Abel"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/12/70310288.pdf"
+  },
+  {
+    "title": "Leveraging the Semantics of Tweets for Adaptive Faceted Search on Twitter",
+    "authors": [
+      "Fabian Abel",
+      "Ilknur Celik",
+      "Geert-Jan Houben",
+      "Patrick Siehndel"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/12/70310001.pdf"
+  },
+  {
+    "title": "Extracting Semantic User Networks From Informal Communication Exchanges",
+    "authors": [
+      "Anna Lisa Gentile",
+      "Vitaveska Lanfranchi",
+      "Suvodeep Mazdumar",
+      "Fabio Ciravegna"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/12/70310208.pdf"
+  },
+  {
+    "title": "LogMap: Logic-based and Scalable Ontology Matching",
+    "authors": [
+      "Ernesto Jim\u00e9nez-Ruiz",
+      "Bernardo Cuenca Grau"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/13/70310272.pdf"
+  },
+  {
+    "title": "A Clustering-based Approach to Ontology Alignment",
+    "authors": [
+      "Songyun Duan",
+      "Achille Fokoue",
+      "Kavitha Srinivas",
+      "Brian Byrne"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/13/70310145.pdf"
+  },
+  {
+    "title": "A Machine Learning Approach to Multilingual and Cross-lingual Ontology Matching",
+    "authors": [
+      "Dennis Spohr",
+      "Laura Hollink",
+      "Philipp Cimiano"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/13/70310656.pdf"
+  },
+  {
+    "title": "An Empirical Study of Vocabulary Relatedness and Its Application to Recommender Systems",
+    "authors": [
+      "Gong Cheng",
+      "Saisai Gong",
+      "Yuzhong Qu"
+    ],
+    "url": "http://iswc2011.semanticweb.org/fileadmin/iswc/Papers/Research_Paper/13/70310097.pdf"
+  },
+  {
+    "title": "Research Paper by Fabien Gandon",
+    "authors": [
+      "Fabien Gandon"
+    ],
+    "url": "http://www.sebastian-rudolph.de/"
+  },
+  {
+    "title": "Research Paper by Teresa Kim",
+    "authors": [
+      "Teresa Kim"
+    ],
+    "url": "http://dannyayers.com/"
+  },
+  {
+    "title": "Research Paper by Sebastian Rudolph",
+    "authors": [
+      "Sebastian Rudolph"
+    ],
+    "url": "http://www.sebastian-rudolph.de/"
+  },
+  {
+    "title": "Research Paper by Victoria Uren",
+    "authors": [
+      "Victoria Uren"
+    ],
+    "url": "http://dannyayers.com/"
+  },
+  {
+    "title": "Research Paper by Danny Ayers",
+    "authors": [
+      "Danny Ayers"
+    ],
+    "url": "http://dannyayers.com/"
+  },
+  {
+    "title": "Research Paper by Zhiqiang Gao",
+    "authors": [
+      "Zhiqiang Gao"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Research Paper by Yasuhiko Kitamura",
+    "authors": [
+      "Yasuhiko Kitamura"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Research Paper by Tuukka Ruotsalo",
+    "authors": [
+      "Tuukka Ruotsalo"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Research Paper by Willem Vanhage",
+    "authors": [
+      "Willem Vanhage"
+    ],
+    "url": "http://ca.linkedin.com/in/christopherjobaker"
+  },
+  {
+    "title": "Research Paper by Christopher Baker",
+    "authors": [
+      "Christopher Baker"
+    ],
+    "url": "http://ca.linkedin.com/in/christopherjobaker"
+  },
+  {
+    "title": "Research Paper by Fausto Giunchiglia",
+    "authors": [
+      "Fausto Giunchiglia"
+    ],
+    "url": "http://disi.unitn.it/%7Efausto/"
+  },
+  {
+    "title": "Research Paper by Vladimir Kolovski",
+    "authors": [
+      "Vladimir Kolovski"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Research Paper by Alan Ruttenberg",
+    "authors": [
+      "Alan Ruttenberg"
+    ],
+    "url": "http://sciencecommons.org/about/whoweare/ruttenberg/"
+  },
+  {
+    "title": "Research Paper by Jacco Vanossenbruggen",
+    "authors": [
+      "Jacco Vanossenbruggen"
+    ],
+    "url": "http://homepages.cwi.nl/%7Ejrvosse/"
+  },
+  {
+    "title": "Research Paper by Jie Bao",
+    "authors": [
+      "Jie Bao"
+    ],
+    "url": "http://www.cs.rpi.edu/%7Ebaojie"
+  },
+  {
+    "title": "Research Paper by Birte Glimm",
+    "authors": [
+      "Birte Glimm"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Research Paper by Kouji Kozaki",
+    "authors": [
+      "Kouji Kozaki"
+    ],
+    "url": "http://www.ei.sanken.osaka-u.ac.jp/%7Ekozaki/"
+  },
+  {
+    "title": "Research Paper by Marta Sabou",
+    "authors": [
+      "Marta Sabou"
+    ],
+    "url": "http://www.modul.ac.at/Sabou"
+  },
+  {
+    "title": "Research Paper by Stavros Vassos",
+    "authors": [
+      "Stavros Vassos"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Research Paper by Michael Benedikt",
+    "authors": [
+      "Michael Benedikt"
+    ],
+    "url": ""
+  }
+]

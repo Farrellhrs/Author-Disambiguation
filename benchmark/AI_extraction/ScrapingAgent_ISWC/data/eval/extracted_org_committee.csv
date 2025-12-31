@@ -1,0 +1,659 @@
+name,role,affiliation,conference
+James Hendler,General Chair,"University of Maryland, USA",ISWC 2002
+Ian Horrocks,Program Chair,"University of Manchester, UK",ISWC 2002
+Michele Missikoff,Organization Chair,"Istituto di Analisi dei Sistemi ed Informatica — CNR, Italy",ISWC 2002
+Asunción Gómez-Pérez,Tutorial Chair,"Universidad Politecnica de Madrid, Spain",ISWC 2002
+Nicoletta Dessí,Local Coordination,"Università di Cagliari, Italy",ISWC 2002
+Deborah McGuinness,Sponsor Chair,"Stanford University, USA",ISWC 2002
+Ying Ding,Sponsor Chair,"Vrije Universiteit Amsterdam, The Netherlands",ISWC 2002
+Jérôme Euzenat,Finances and Web,"INRIA Rhône-Alpes, France",ISWC 2002
+Raphael Malyankar,Poster Chair,"Arizona State University, USA",ISWC 2002
+Steffen Staab,Metadata Chair,"University of Karlsruhe, Germany",ISWC 2002
+Dieter Fensel,General Chair,"University of Innsbruck, Austria",ISWC 2003
+Katia Sycara,Program Chair,"Carnegie Mellon University, USA",ISWC 2003
+John Mylopoulos,Program Co-chair,"University of Toronto, Canada",ISWC 2003
+Asun Gomez-Perez,Tutorial Chair,"Polytechnic University of Madrid, Spain",ISWC 2003
+Sheila McIlraith,Workshops Chair,"Stanford University, USA",ISWC 2003
+Dimitris Plexousakis,Workshops Chair,"University of Crete, Greece",ISWC 2003
+Christoph Bussler,Industrial Track Chair,"Oracle, USA",ISWC 2003
+Raphael Malyankar,Poster Chair,"Arizona State University, USA",ISWC 2003
+Jerome Euzenat,Finance Chair,"INRIA, Rhone-Alpes, France",ISWC 2003
+Mike Dean,Publicity Chair,"BBN, USA",ISWC 2003
+Jeff Bradshaw,Local Arrangements Chair,"University of West Florida, USA",ISWC 2003
+Ying Ding,Sponsor Chair,"University of Innsbruck, Austria",ISWC 2003
+Massimo Paolucci,Sponsor Chair,"Carnegie Mellon University, USA",ISWC 2003
+Jeff Heflin,Demonstration Chair,"Lehigh University, USA",ISWC 2003
+Atanas Kiryakov,Registration Chair,"Sirma AI, Ltd., Bulgaria",ISWC 2003
+Frank van Harmelen,General Chair,"Vrije Universiteit, The Netherlands",ISWC 2004
+Sheila McIlraith,Program Co-Chair,"University of Toronto, Canada",ISWC 2004
+Dimitris Plexousakis,Program Co-Chair,"ICS FORTH and Univ. of Crete, Greece",ISWC 2004
+Riichiro Mizoguchi,Local Arrangements Chair,"Osaka University, Japan",ISWC 2004
+Dean Allemang,Industrial Track Co-chair,"TopQuadrant Inc., USA",ISWC 2004
+Jun-ichi Akahani,Industrial Track Co-chair,"NTT Corporation, Japan",ISWC 2004
+Jeremy Carroll,Poster Track Chair,"Hewlett-Packard Labs, UK",ISWC 2004
+Stefan Decker,Demos Chair,"DERI, Ireland",ISWC 2004
+Michel Klein,SW Challenge Co-chair,"Vrije Universiteit, The Netherlands",ISWC 2004
+Ubbo Visser,SW Challenge Co-chair,"University of Bremen, Germany",ISWC 2004
+Vipul Kashyap,Tutorials Co-chair,"Partners HealthCare Systems Inc., USA",ISWC 2004
+Takahira Yamaguchi,Tutorials Co-chair,"Keio University, Japan",ISWC 2004
+Natasha Noy,Workshops Chair,"Stanford University, USA",ISWC 2004
+Hiroshi Tsuda,Exhibition Chair,"Fujitsu Ltd., Japan",ISWC 2004
+Steffen Staab,Metadata Chair,"University of Karlsruhe, Germany",ISWC 2004
+Akiko Inaba,Publicity Chair,"Osaka University, Japan",ISWC 2004
+Akira Maeda,Sponsorship Co-chair,"Hitachi Ltd., Japan",ISWC 2004
+Massimo Paolucci,Sponsorship Co-chair,"Carnegie Mellon University, USA",ISWC 2004
+York Sure,Sponsorship Co-chair,"University of Karlsruhe, Germany",ISWC 2004
+Mark A. Musen,General Chair,"Stanford University, USA",ISWC 2005
+Yolanda Gil,Research/Academic Track Co-chair,"ISI, University of Southern California, USA",ISWC 2005
+Enrico Motta,Research/Academic Track Co-chair,"The Open University, UK",ISWC 2005
+Richard V. Benjamins,Industrial Track Chair,"iSOCO S.A., Spain",ISWC 2005
+R.V. Guha,Tutorials Chair,"Google, USA",ISWC 2005
+Natalya F. Noy,Workshops Chair,"Stanford University, USA",ISWC 2005
+Eric Miller,Meta-data Chair,World-Wide Web Consortium,ISWC 2005
+Liam Ó Móráin,Sponsorship Chair,"DERI, Ireland",ISWC 2005
+Christoph Bussler,Local Organization Chair,"DERI, Ireland",ISWC 2005
+Brahmananda Sapkota,Publications Chair,"DERI, Ireland",ISWC 2005
+Edward Curry,Doctoral Symposium Co-chair,"National University of Ireland, Galway, Ireland",ISWC 2005
+Enda Ridge,Doctoral Symposium Co-chair,"University of York, UK",ISWC 2005
+Riichiro Mizoguchi,Posters and Demo Chair,"Osaka University, Japan",ISWC 2005
+Michel Klein,Semantic Web Challenge Co-chair,"Vrije Universiteit Amsterdam, The Netherlands",ISWC 2005
+Ubbo Visser,Semantic Web Challenge Co-chair,"Universität Bremen, Germany",ISWC 2005
+Dean Allemang,Sponsor Chair,"TopQuadrant Inc., USA",ISWC 2005
+York Sure,Sponsor Chair,"University of Karlsruhe, Germany",ISWC 2005
+Brian Cummins,Local Arrangements,"DERI, Ireland",ISWC 2005
+Liam Ó Móráin,Industrial Relations,"DERI, Ireland",ISWC 2005
+Brahmananda Sapkota,Publications,"DERI, Ireland",ISWC 2005
+Juan Gomez,Publicity,"DERI, Ireland",ISWC 2005
+Tingting Zhu,Publicity,"DERI, Ireland",ISWC 2005
+Manos Papagelis,Conference System Support,,ISWC 2005
+Johannes Breitfuss,Local Organising Committee,"DERI, Austria",ISWC 2005
+Alice Carpentier,Local Organising Committee,"DERI, Austria",ISWC 2005
+Edel Cassidy,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Peter Capsey,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Gerard Conneely,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Brian Ensor,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Christen Ensor,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Hilda Fitzpatrick,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Gearóid Hynes,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Mick Kerrigan,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Edward Kilgarriff,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Sylvia McDonagh,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Fergal Monaghan,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Matthew Moran,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Seaghan Moriarty,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Joseph O’Gorman,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Katharina Siorpaes,Local Organising Committee,"DERI, Austria",ISWC 2005
+Brendan Smith,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Maria Smyth,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Brian Wall,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Ilona Zaremba,Local Organising Committee,"DERI, Ireland",ISWC 2005
+Daniel Schwabe,General Chair,"Catholic University of Rio de Janeiro, PUC-Rio, Brazil",ISWC 2006
+Isabel Cruz,Research Track Co-chair,"University of Illinois at Chicago, USA",ISWC 2006
+Stefan Decker,Research Track Co-chair,"DERI Galway, Ireland",ISWC 2006
+Dean Allemang,Semantic Web In-Use Track Co-chair,"TopQuadrant, USA",ISWC 2006
+Chris Preist,Semantic Web In-Use Track Co-chair,"HP Labs, UK",ISWC 2006
+Wolfgang Nejdl,Tutorials Chair,"L3S and University of Hannover, Germany",ISWC 2006
+Vipul Kashyap,Workshops Chair,"Partners HealthCare System, USA",ISWC 2006
+Eric Miller,Meta-data Chair,"W3C, USA",ISWC 2006
+Amit Sheth,Sponsorship Chair (Americas),"University of Georgia and Semagix Inc., USA",ISWC 2006
+Steffen Staab,Sponsorship Chair (Europe),"University of Koblenz, Germany",ISWC 2006
+Budak Arpinar,Local Organization Chair,"University of Georgia, USA",ISWC 2006
+Jennifer Golbeck,Proceedings Chair,"University of Maryland, College Park, USA",ISWC 2006
+Lora Aroyo,Doctoral Symposium Chair,"Eindhoven University of Technology, Netherlands",ISWC 2006
+Max Wilson,Poster and Demo Chair,"University of Southampton, UK",ISWC 2006
+Daniel A. Smith,Poster and Demo Chair,"University of Southampton, UK",ISWC 2006
+M.C. Schraefel,Poster and Demo Chair,"University of Southampton, UK",ISWC 2006
+Libby Miller,Poster and Demo Chair,"Asemantics, UK",ISWC 2006
+Peter Mika,Semantic Web Challenge Chair,"Vrije Universiteit Amsterdam, Netherlands",ISWC 2006
+Mike Uschold,Semantic Web Challenge Chair,"Boeing Corporation, USA",ISWC 2006
+Budak Arpinar,Local Organization Committee Chair,"LSDIS Lab., Department of Computer Science, University of Georgia, USA",ISWC 2006
+Holly Blanchard,Local Organization Committee,"Georgia Center, University of Georgia, USA",ISWC 2006
+Boanerges Aleman-Meza,Local Organization Committee,"LSDIS Lab., Department of Computer Science, University of Georgia, USA",ISWC 2006
+William Weems,Local Organization Committee,"Franking College of Arts and Sciences, University of Georgia, USA",ISWC 2006
+Matt Perry,Local Organization Committee,"LSDIS Lab., Department of Computer Science, University of Georgia, USA",ISWC 2006
+Meenakshi Nagarajan,Local Organization Committee,"LSDIS Lab., Department of Computer Science, University of Georgia, USA",ISWC 2006
+Maciej Janik,Local Organization Committee,"LSDIS Lab., Department of Computer Science, University of Georgia, USA",ISWC 2006
+Samir Tartir,Local Organization Committee,"LSDIS Lab., Department of Computer Science, University of Georgia, USA",ISWC 2006
+Cartic Ramakrishnan,Local Organization Committee,"LSDIS Lab., Department of Computer Science, University of Georgia, USA",ISWC 2006
+Riichiro Mizoguchi,General Co-chair,"Osaka University, Japan",ISWC 2007
+Guus Schreiber,General Co-chair,"Free University Amsterdam, The Netherlands",ISWC 2007
+Sung-Kook Han,Local Organization Chair,"Wonkwang University, Korea",ISWC 2007
+Karl Aberer,Research Track Co-chair,"EPFL, Switzerland",ISWC 2007
+Key-Sun Choi,Research Track Co-chair,"Korea Advanced Institute of Science and Technology, Korea",ISWC 2007
+Natasha Noy,Research Track Co-chair,"Stanford University, USA",ISWC 2007
+Harith Alani,Workshop Co-chair,"University of Southampton, UK",ISWC 2007
+Geert-Jan Houben,Workshop Co-chair,"Vrije Universiteit Brussel, Belgium",ISWC 2007
+John Domingue,Tutorial Co-chair,"Knowledge Media Institute, Open University, UK",ISWC 2007
+David Martin,Tutorial Co-chair,"SRI, USA",ISWC 2007
+Dean Allemang,Semantic Web In-Use Track Co-chair,"TopQuadrant, USA",ISWC 2007
+Kyung-Il Lee,Semantic Web In-Use Track Co-chair,"Saltlux Inc., Korea",ISWC 2007
+Lyndon Nixon,Semantic Web In-Use Track Co-chair,"Free University Berlin, Germany",ISWC 2007
+Jennifer Golbeck,Semantic Web Challenge Co-chair,"University of Maryland, USA",ISWC 2007
+Peter Mika,Semantic Web Challenge Co-chair,"Yahoo! Research Barcelona, Spain",ISWC 2007
+Young-Tack Park,Poster and Demo Co-chair,"Sonngsil University, Korea",ISWC 2007
+Mike Dean,Poster and Demo Co-chair,"BBN, USA",ISWC 2007
+Diana Maynard,Doctoral Consortium Chair,"University of Sheffield, UK",ISWC 2007
+Young-Sik Jeong,Sponsor Co-chair,"Wonkwang University, Korea",ISWC 2007
+York Sure,Sponsor Co-chair,"University of Karlsruhe, Germany",ISWC 2007
+Myung-Hwan Koo,Exhibition Co-chair,"Korea Telecom, Korea",ISWC 2007
+Noboru Shimizu,Exhibition Co-chair,"Keio Research Institute, Japan",ISWC 2007
+Masahiro Hori,Publicity Chair,"Kansai University, Japan",ISWC 2007
+Philippe Cudré-Mauroux,Proceedings Chair,"EPFL, Switzerland",ISWC 2007
+Tom Heath,Metadata Co-chair,"Knowledge Media Institute, Open University, UK",ISWC 2007
+Knud Möller,Metadata Co-chair,"DERI, National University of Ireland, Galway, Ireland",ISWC 2007
+Jeong-Jin Yang,Local Organizing Committee,"Catholic University, Korea",ISWC 2007
+Jung-Min Choi,Local Organizing Committee,"Hanyang University, Korea",ISWC 2007
+Ki-Sun Choi,Local Organizing Committee,"KIAST, Korea",ISWC 2007
+Kyung-Il Lee,Local Organizing Committee,"Saltlux, Korea",ISWC 2007
+Myung-Gil Jang,Local Organizing Committee,"ETRI, Korea",ISWC 2007
+Sung-Kook Han,Local Organizing Committee,"Wonkwang University, Korea",ISWC 2007
+Se-Young Park,Local Organizing Committee,"Kyungpook National University, Korea",ISWC 2007
+Young-Sik Jeong,Local Organizing Committee,"Wonkwang University, Korea",ISWC 2007
+Young-Tak Park,Local Organizing Committee,"Sonngsil University, Korea",ISWC 2007
+Jeon-Yong Byun,Local Organizing Committee,"Dongguk University, Korea",ISWC 2007
+Joong-min Choi,Local Organizing Committee,"Hanyang University, Korea",ISWC 2007
+Se-Yeong Park,Local Organizing Committee,"Kyungpook National University, Korea",ISWC 2007
+Young-Tack Park,Local Organizing Committee,"Sonngsil University, Korea",ISWC 2007
+Suk-Doo Choi,Local Organizing Committee,"Hansung University, Korea",ISWC 2007
+Young-Man Ko,Local Organizing Committee,"Sungkyungwan University, Korea",ISWC 2007
+Min-Koo Kim,Local Organizing Committee,"Ajou University, Korea",ISWC 2007
+SungHyuk Kim,Local Organizing Committee,"Sookmyung Women’s University, Korea",ISWC 2007
+In-Cheol Kim,Local Organizing Committee,"Kyonggi University, Korea",ISWC 2007
+Se-Jin Nam,Local Organizing Committee,"OntoWeb, Korea",ISWC 2007
+Nam-Young Joon,Local Organizing Committee,"Chung-Ang University, Korea",ISWC 2007
+Min-Duck KI,Local Organizing Committee,"Konkuk University, Korea",ISWC 2007
+Sang-Kyu Park,Local Organizing Committee,"ETRI, Korea",ISWC 2007
+Chun-Myoung Park,Local Organizing Committee,"Chungju National University, Korea",ISWC 2007
+JongHyun Baek,Local Organizing Committee,"Daewoo Information System, Korea",ISWC 2007
+Won-Kyung Sung,Local Organizing Committee,"KISTI, Korea",ISWC 2007
+Moo-Jung An,Local Organizing Committee,"LG C&S, Korea",ISWC 2007
+Sam-Gyun Oh,Local Organizing Committee,"Sungkyungwan University, Korea",ISWC 2007
+Kyu-Chol Lee,Local Organizing Committee,"Chungnam National University, Korea",ISWC 2007
+Sang-Ku Lee,Local Organizing Committee,"Seoul National University, Korea",ISWC 2007
+Jae-Ho Lee,Local Organizing Committee,"Seoul University, Korea",ISWC 2007
+Jungwoo Lee,Local Organizing Committee,"Yonsei University, Korea",ISWC 2007
+Hae-Yun Lee,Local Organizing Committee,"Hankuk University of Foreign Studies, Korea",ISWC 2007
+GunSik Jo,Local Organizing Committee,"Inha University, Korea",ISWC 2007
+Hee-Rahk Chae,Local Organizing Committee,"Hankuk University of Foreign Studies, Korea",ISWC 2007
+Byung-il Choi,Local Organizing Committee,"Seoul National University, Korea",ISWC 2007
+Hung-Joung Choi,Local Organizing Committee,"INEK Inc, Korea",ISWC 2007
+Kwang-Rok Han,Local Organizing Committee,"Hoseo University, Korea",ISWC 2007
+Song-Soon Hyun,Local Organizing Committee,"Dawin Inc, Korea",ISWC 2007
+Tim Finin,General Chair,University of Maryland Baltimore County,ISWC 2008
+Amit Sheth,Programme Chair,Wright State University,ISWC 2008
+Steffen Staab,Programme Chair,Universität Koblenz Landau,ISWC 2008
+Mike Dean,Semantic Web In Use Chair,BBN,ISWC 2008
+Massimo Paolucci,Semantic Web In Use Chair,DOCOMO Euro-Labs,ISWC 2008
+Jim Hendler,Semantic Web Challenge Chair,Rensselaer Polytechnic Institute,ISWC 2008
+Peter Mika,Semantic Web Challenge Chair,Yahoo! Research,ISWC 2008
+Diana Maynard,Doctoral Consortium Chair,University of Sheffield,ISWC 2008
+Krishnaprasad Thirunarayan,Proceedings Chair,Wright State University,ISWC 2008
+Rudi Studer,Local Chair,Universität Karlsruhe,ISWC 2008
+Anne Eberhardt,Local Organizing Committee,Universität Karlsruhe,ISWC 2008
+Holger Lewen,Local Organizing Committee,Universität Karlsruhe,ISWC 2008
+York Sure,Local Organizing Committee,SAP Research Karlsruhe,ISWC 2008
+Melliyal Annamalai,Workshop Chair,Oracle,ISWC 2008
+Daniel Olmedilla,Workshop Chair,Hannover University,ISWC 2008
+Lalana Kagal,Tutorial Chair,MIT,ISWC 2008
+David Martin,Tutorial Chair,SRI,ISWC 2008
+Chris Bizer,Poster and Demos Chair,Freie Universität Berlin,ISWC 2008
+Anupam Joshi,Poster and Demos Chair,University of Maryland Baltimore County,ISWC 2008
+John Domingue,Sponsor Chair,The Open University,ISWC 2008
+Benjamin Grosof,Sponsor Chair,Vulcan Inc.,ISWC 2008
+Richard Cyganiak,Metadata Chair,DERI/Freie Universität Berlin,ISWC 2008
+Knud Möller,Metadata Chair,DERI,ISWC 2008
+Li Ping,Publicity Chair,Rensselaer Polytechnic Institute,ISWC 2008
+Joel Sachs,Fellowship Chair,University of Maryland Baltimore County,ISWC 2008
+Enrico Motta,General Chair,Open University,ISWC 2009
+Abraham Bernstein,Program Chair,Universität Zürich,ISWC 2009
+David R. Karger,Program Chair,M.I.T.,ISWC 2009
+Tom Heath,Semantic Web In Use Chair,Talis,ISWC 2009
+Lee Feigenbaum,Semantic Web In Use Chair,Cambridge Semantics Inc.,ISWC 2009
+Peter Mika,Semantic Web Challenge Chair,Yahoo! Research,ISWC 2009
+Chris Bizer,Semantic Web Challenge Chair,Free University of Berlin,ISWC 2009
+Diana Maynard,Doctoral Consortium Chair,University of Sheffield,ISWC 2009
+Krishnaprasad Thirunarayan,Proceedings Chair,Wright State University,ISWC 2009
+Mike Dean,Local Chair,BBN Technologies,ISWC 2009
+Leo Obrst,Local Chair,MITRE,ISWC 2009
+Jeff Heflin,Workshop Chair,Lehigh University,ISWC 2009
+Philippe Cudré-Mauroux,Workshop Chair,M.I.T.,ISWC 2009
+Marta Sabou,Tutorial Chair,Open University,ISWC 2009
+Jennifer Golbeck,Tutorial Chair,University of Maryland,ISWC 2009
+Matt Fisher,Industry Track Chair,Progeny Systems,ISWC 2009
+John Callahan,Industry Track Chair,Johns Hopkins University,ISWC 2009
+Harith Alani,Poster and Demos Chair,Open University,ISWC 2009
+Tania Tudorache,Poster and Demos Chair,Stanford University,ISWC 2009
+Oscar Corcho,Poster and Demos Chair,Universidade Politecnica de Madrid,ISWC 2009
+Pete Pflugrath,Sponsor Chair,BBN Technologies,ISWC 2009
+Fabio Ciravegna,Sponsor Chair,University of Sheffield,ISWC 2009
+Knud Möller,Metadata Chair,"DERI, National University of Ireland, Galway",ISWC 2009
+Richard Cyganiak,Metadata Chair,"DERI, National University of Ireland, Galway",ISWC 2009
+Todd Schneider,Publicity Chair,Raytheon,ISWC 2009
+Joel Sachs,Fellowship Chair,University of Maryland Baltimore County,ISWC 2009
+Ian Horrocks,Conference Chair,"University of Oxford, UK",ISWC 2010
+Yue Pan,"Program Chair, Research Track Chair","IBM Research Labs, China",ISWC 2010
+Peter F. Patel-Schneider,"Program Chair, Research Track Chair","Bell Labs, USA",ISWC 2010
+Pascal Hitzler,Semantic-Web-In-Use and Industry Chair,"Wright State University, USA",ISWC 2010
+Peter Mika,Semantic-Web-In-Use and Industry Chair,"Yahoo! Research, Spain",ISWC 2010
+Lei Zhang,Semantic-Web-In-Use and Industry Chair,"IBM Research Labs, China",ISWC 2010
+Axel Polleres,Posters and Demos Chair,"National University of Ireland, Ireland",ISWC 2010
+Huajun Chen,Posters and Demos Chair,"Shanghai Jiao Tong University, China",ISWC 2010
+Jeff Z. Pan,Doctoral Consortium Chair,"The University of Aberdeen, UK",ISWC 2010
+Philippe Cudré-Mauroux,Workshops and Tutorials Chair,"Massachusetts Institute of Technology, USA",ISWC 2010
+Bijan Parsia,Workshops and Tutorials Chair,"University of Manchester, UK",ISWC 2010
+Chris Bizer,Semantic Web Challenge Chair,"Freie Universität Berlin, Germany",ISWC 2010
+Diana Maynard,Semantic Web Challenge Chair,"University of Sheffield, UK",ISWC 2010
+Jie Bao,Metadata Chair,"Rensselaer Polytechnic Institute, USA",ISWC 2010
+Yong Yu,Local Organization Chair,"Shanghai Jiao Tong University, China",ISWC 2010
+Dingyi Han,Local Organization Committee,"Shanghai Jiao Tong University, China",ISWC 2010
+Gui-Rong Xue,Local Organization Committee,"Shanghai Jiao Tong University, China",ISWC 2010
+Haofen Wang,Local Organization Committee,"Shanghai Jiao Tong University, China",ISWC 2010
+Lei Zhang,Local Organization Committee,"IBM Research Labs, China",ISWC 2010
+Sebastian Rudolph,Publicity Chair,"Karlsruher Institut für Technologie, Germany",ISWC 2010
+Lin Clark,Webmaster,"National University of Ireland, Ireland",ISWC 2010
+Yuan Tian,Webmaster,"Shanghai Jiao Tong University, China",ISWC 2010
+Birte Glimm,Proceedings Chair,"University of Oxford, UK",ISWC 2010
+Anand Ranganathan,Sponsor Chair,"IBM T.J. Watson Research Center, USA",ISWC 2010
+Kendall Clark,Sponsor Chair,"Clark & Parsia, LLC, USA",ISWC 2010
+Jeff Heflin,Fellowship Chair,"Lehigh University, USA",ISWC 2010
+Natasha Noy,Conference Chair,"Stanford University, USA",ISWC 2011
+Lora Aroyo,Program Chair – Research Track,"VU University Amsterdam, The Netherlands",ISWC 2011
+Chris Welty,Program Chair – Research Track,"IBM Watson Research Center, USA",ISWC 2011
+Harith Alani,Semantic Web In-Use Chair,"KMI, Open University, UK",ISWC 2011
+Jamie Taylor,Semantic Web In-Use Chair,"Google, USA",ISWC 2011
+Abraham Bernstein,Doctoral Consortium Chair,"University of Zurich, Switzerland",ISWC 2011
+Lalana Kagal,Doctoral Consortium Chair,"Massachusetts Institute of Technology, USA",ISWC 2011
+Marco Neumann,Industry Track Chair,"KONA, USA",ISWC 2011
+Guilin Qi,Posters and Demos Chair,"Southeast University, China",ISWC 2011
+Marta Sabou,Posters and Demos Chair,"MODUL University, Austria",ISWC 2011
+Heiner Stuckenschmidt,Workshops and Tutorials Chair,"University of Mannheim, Germany",ISWC 2011
+Tania Tudorache,Workshops and Tutorials Chair,"Stanford University, USA",ISWC 2011
+Christian Bizer,Semantic Web Challenge Chair,"Free University Berlin, Germany",ISWC 2011
+Diana Maynard,Semantic Web Challenge Chair,"University of Sheffield, UK",ISWC 2011
+Lin Clark,Metadata Chair,"DERI Galway, Ireland",ISWC 2011
+Steffen Staab,Local Organization Chair,"University of Koblenz-Landau, Germany",ISWC 2011
+York Sure-Vetter,Local Organization Chair,"GESIS and University of Koblenz-Landau, Germany",ISWC 2011
+Ruth Ehrenstein,Local Organization,"University of Koblenz-Landau, Germany",ISWC 2011
+Mark Greaves,Sponsorship Chair,"Vulcan, USA",ISWC 2011
+Elena Simperl,Sponsorship Chair,"Karlsruhe Institute of Technology, Germany",ISWC 2011
+Juan Sequeda,Publicity Chair,"University of Texas at Austin, USA",ISWC 2011
+Jen Golbeck,Fellowship Chair,"University of Maryland, USA",ISWC 2011
+Eva Blomqvist,Proceedings Chair,"Linköping University and ISTC-CNR, Sweden/Italy",ISWC 2011
+Holger Heuser,Webmaster,"GESIS, Germany",ISWC 2011
+Abraham Bernstein,General Chair,"University of Zurich, Switzerland",ISWC 2012
+Lalana Kagal,Local Chair,"Massachusetts Institute of Technology, USA",ISWC 2012
+Philippe Cudré-Mauroux,Program Chair – Research Track,"University of Fribourg, Switzerland",ISWC 2012
+Jeff Heflin,Program Chair – Research Track,"Lehigh University, USA",ISWC 2012
+Tania Tudorache,In-Use Track Chair,"Stanford University, USA",ISWC 2012
+Evren Sirin,In-Use Track Chair,"Clark&Parsia, USA",ISWC 2012
+Jérôme Euzenat,Evaluations and Experiments Track Chair,"INRIA & LIG, France",ISWC 2012
+Manfred Hauswirth,Evaluations and Experiments Track Chair,"DERI, NUI Galway, Ireland",ISWC 2012
+Josiane Xavier Parreira,Evaluations and Experiments Track Chair,"DERI, NUI Galway, Ireland",ISWC 2012
+Tim Berners-Lee,Industry Track Chair,"W3C, USA",ISWC 2012
+Tom Heath,Industry Track Chair,"Talis, UK",ISWC 2012
+Ivan Herman,Industry Track Chair,"W3C & CWI, The Netherlands",ISWC 2012
+Guus Schreiber,Doctoral Consortium Chair,"VU University Amsterdam, The Netherlands",ISWC 2012
+Jim Hendler,Doctoral Consortium Chair,"RPI, USA",ISWC 2012
+Jen Golbeck,Fellowship Chair,"University of Maryland, USA",ISWC 2012
+David Huynh,Posters and Demos Chair,"Google, USA",ISWC 2012
+Birte Glimm,Posters and Demos Chair,"University of Ulm, Germany",ISWC 2012
+Claudia d’Amato,Workshops and Tutorials Chair,"University of Bari, Italy",ISWC 2012
+Thomas Scharrenbach,Workshops and Tutorials Chair,"University of Zurich, Switzerland",ISWC 2012
+Diana Maynard,Semantic Web Challenge Chair,"University of Sheffield, UK",ISWC 2012
+Andreas Harth,Semantic Web Challenge Chair,"KIT, Germany",ISWC 2012
+Peter Mika,Sponsorship Chair,"Yahoo! Research, Spain",ISWC 2012
+David Wood,Sponsorship Chair,"3 Round Stones Inc., USA",ISWC 2012
+Li Ding,Metadata Chair,"Qualcomm, USA",ISWC 2012
+Stéphane Corlosquet,Webmaster,"MGH, USA",ISWC 2012
+Eva Blomqvist,Proceedings Chair,"Linköping University, Sweden",ISWC 2012
+Oshani Seneviratne,Publicity Chair,"MIT, USA",ISWC 2012
+Chris Welty,General Chair,"IBM Research, USA",ISWC 2013
+Dimitrios Georgakopoulos,Vice Chair,"CSIRO, Australia",ISWC 2013
+Kerry Taylor,Local Chair,"CSIRO, Australia",ISWC 2013
+Armin Haller,Local Organiser,"CSIRO, Australia",ISWC 2013
+Maxine Sherrin,Local Organiser,"Web Directions, Australia",ISWC 2013
+Harith Alani,Research Track Chair,"Knowledge Media Institute, UK",ISWC 2013
+Lalana Kagal,Research Track Chair,"Massachusetts Institute of Technology, USA",ISWC 2013
+Achille Fokoue,In-Use Track Chair,"IBM Research, USA",ISWC 2013
+Paul Groth,In-Use Track Chair,"VU University Amsterdam, The Netherlands",ISWC 2013
+Chris Biemann,Evaluation Track Chair,"Technische Universität Darmstadt, Germany",ISWC 2013
+Josiane Xavier Parreira,Evaluation Track Chair,"DERI/NUIG, Ireland",ISWC 2013
+Lora Aroyo,Doctoral Consortium Chair,"VU University Amsterdam, The Netherlands",ISWC 2013
+Natasha Noy,Doctoral Consortium Chair,"Stanford University, USA",ISWC 2013
+Eva Blomqvist,Posters and Demos Chair,"Linköping University, Sweden",ISWC 2013
+Tudor Groza,Posters and Demos Chair,"University of Queensland, Australia",ISWC 2013
+Eric Franzon,Industry Track Chair,"WebMediaBrands, USA",ISWC 2013
+Glenn Wightwick,Industry Track Chair,"IBM Research, Australia",ISWC 2013
+Mary-Anne Williams,Industry Track Chair,"UTS, Australia",ISWC 2013
+Ben Johnston,Workshops and Tutorials Chair,"UTS, Australia",ISWC 2013
+Marta Sabou,Workshops and Tutorials Chair,"MODUL University Vienna, Austria",ISWC 2013
+Sean Bechhofer,Semantic Web Challenge Chair,"University of Manchester, UK",ISWC 2013
+Andreas Harth,Semantic Web Challenge Chair,"Karlsruhe Institute of Technology, Germany",ISWC 2013
+Pascal Hitzler,Sponsorship Chair,"Wright State University, USA",ISWC 2013
+Anni Rowland-Campbell,Sponsorship Chair,"Intersticia, Australia",ISWC 2013
+Armin Haller,Publicity Chair,"CSIRO, Australia",ISWC 2013
+Yuan-Fang Li,Publicity Chair,"Monash University, Australia",ISWC 2013
+Kingsley Idehen,Publicity Chair,"OpenLink Software, USA",ISWC 2013
+Krzysztof Janowicz,Proceedings Chair,"University of California, Santa Barbara, USA",ISWC 2013
+Li Ding,Metadata Chair,"Memect, USA",ISWC 2013
+Jie Bao,Metadata Chair,"Samsung Information System America, USA",ISWC 2013
+Raphaël Troncy,Student Coordinator,"EURECOM, France",ISWC 2013
+David Ratcliffe,Student Coordinator,"CSIRO, Australia",ISWC 2013
+Aldo Gangemi,Semantic Web Jam Session Chair,"CNR Institute of Cognitive Sciences and Technology, Italy",ISWC 2013
+Carole Goble,General Chair,"University of Manchester, UK",ISWC 2014
+Chiara Ghidini,Local Chair,"Fondazione Bruno Kessler, Italy",ISWC 2014
+Luciano Serafini,Local Chair,"Fondazione Bruno Kessler, Italy",ISWC 2014
+Peter Mika,Program Committee Chair,"Yahoo Labs, Spain",ISWC 2014
+Tania Tudorache,Program Committee Chair,"Stanford University, USA",ISWC 2014
+Abraham Bernstein,Program Committee Chair,"University of Zurich, Switzerland",ISWC 2014
+Chris Welty,Program Committee Chair,"IBM Research, USA",ISWC 2014
+Craig Knoblock,Program Committee Chair,"University of Southern California, USA",ISWC 2014
+Denny Vrandečić,Program Committee Chair,"Google, USA",ISWC 2014
+Peter Mika,Research Track Chair,"Yahoo Labs, Spain",ISWC 2014
+Tania Tudorache,Research Track Chair,"Stanford University, USA",ISWC 2014
+Craig Knoblock,In-Use Track Chair,"University of Southern California, USA",ISWC 2014
+Denny Vrandečić,In-Use Track Chair,"Google, USA",ISWC 2014
+Richard Benjamins,Industry Track Chair,"Telefonica, Spain",ISWC 2014
+Alexander G. Castro,Industry Track Chair,"LinkingData I/O LLC, USA",ISWC 2014
+Axel Polleres,Industry Track Chair,"Vienna University of Economics and Business, Austria",ISWC 2014
+Abraham Bernstein,"Replication, Benchmark, Data and Software Track Chair","University of Zurich, Switzerland",ISWC 2014
+Chris Welty,"Replication, Benchmark, Data and Software Track Chair","IBM Research, USA",ISWC 2014
+Lora Aroyo,Workshops and Tutorials Chair,"VU University Amsterdam, The Netherlands",ISWC 2014
+Johanna Völker,Workshops and Tutorials Chair,"University of Mannheim, Germany",ISWC 2014
+Matthew Horridge,Posters and Demos Chair,"Stanford University, USA",ISWC 2014
+Marco Rospocher,Posters and Demos Chair,"Fondazione Bruno Kessler, Italy",ISWC 2014
+Jacco van Ossenbruggen,Posters and Demos Chair,"Centrum voor Wiskunde en Informatica, The Netherlands",ISWC 2014
+Paul Groth,Doctoral Consortium Chair,"VU University Amsterdam, The Netherlands",ISWC 2014
+Natasha Noy,Doctoral Consortium Chair,"Google, USA",ISWC 2014
+Krzysztof Janowicz,Proceedings Chair,"University of California, Santa Barbara, USA",ISWC 2014
+Sean Bechhofer,Semantic Web Challenge Chair,"The University of Manchester, UK",ISWC 2014
+Andreas Harth,Semantic Web Challenge Chair,"Karlsruhe Institute of Technology, Germany",ISWC 2014
+Roberta Cuel,Sponsorship Chair,"University of Trento, Italy",ISWC 2014
+Jens Lehmann,Sponsorship Chair,"University of Leipzig, Germany",ISWC 2014
+Vincenzo Maltese,Sponsorship Chair,"DISI - University of Trento, Italy",ISWC 2014
+Mauro Dragoni,Publicity Chair,"Fondazione Bruno Kessler, Italy",ISWC 2014
+Jie Bao,Metadata Chair,"Memect, USA",ISWC 2014
+Li Ding,Metadata Chair,"Memect, USA",ISWC 2014
+Oscar Corcho,Student Coordinator,"Universidad Politécnica de Madrid, Spain",ISWC 2014
+Miriam Fernandez,Student Coordinator,"KMI, Open University, UK",ISWC 2014
+Steffen Staab,General Chair,"Universität Koblenz-Landau, Germany",ISWC 2015
+Jeff Heflin,Local Chair,"Lehigh University, USA",ISWC 2015
+Marcelo Arenas,Research Track Chair,"Pontificia Universidad Católica de Chile, Chile",ISWC 2015
+Oscar Corcho,Research Track Chair,"Universidad Politécnica de Madrid, Spain",ISWC 2015
+Elena Simperl,Empirical Studies and Experiments Track Chair,"University of Southampton, UK",ISWC 2015
+Markus Strohmaier,Empirical Studies and Experiments Track Chair,"Universität Koblenz-Landau, Germany",ISWC 2015
+Mathieu d’Aquin,In-Use and Software Track Chair,"The Open University, UK",ISWC 2015
+Kavitha Srinivas,In-Use and Software Track Chair,"IBM T.J. Watson Research Center, USA",ISWC 2015
+Michel Dumontier,Data Sets and Ontologies Chair,"Stanford University, USA",ISWC 2015
+Paul Groth,Data Sets and Ontologies Chair,"Elsevier Labs, The Netherlands",ISWC 2015
+Vinay Chaudhri,Industry Track Chair,"SRI International, USA",ISWC 2015
+Tony Shaw,Industry Track Chair,"Dataversity, USA",ISWC 2015
+Miriam Fernandez,Workshop and Tutorial Chair,"The Open University, UK",ISWC 2015
+Krzysztof Janowicz,Workshop and Tutorial Chair,"University of California, Santa Barbara, USA",ISWC 2015
+Jeff Z. Pan,Demos and Posters Chair,"University of Aberdeen, UK",ISWC 2015
+Serena Villata,Demos and Posters Chair,"Inria, France",ISWC 2015
+Fabio Ciravegna,Doctoral Consortium Chair,"University of Sheffield, UK",ISWC 2015
+María-Esther Vidal,Doctoral Consortium Chair,"Universidad Simón Bolívar, Venezuela",ISWC 2015
+Krishnaprasad Thirunarayan,Proceedings Chair,"Wright State University, USA",ISWC 2015
+Sean Bechhofer,Semantic Web Challenge Chair,"University of Manchester, UK",ISWC 2015
+Kostis Kyzirakos,Semantic Web Challenge Chair,"Centrum Wiskunde and Informatica, The Netherlands",ISWC 2015
+Michelle Cheatham,Sponsorship Chair,"Wright State University, USA",ISWC 2015
+Carlos Pedrinaci,Sponsorship Chair,"The Open University, UK",ISWC 2015
+Heiko Paulheim,Metadata Chair,"University of Mannheim, Germany",ISWC 2015
+Juan Sequeda,Publicity Chair,"Capsenta Labs, USA",ISWC 2015
+Ulrich Wechselberger,Assistant to General Chair,"Universität Koblenz-Landau, Germany",ISWC 2015
+Matthew Horridge,Student Coordinator,"Stanford University, USA",ISWC 2015
+Nadeschda Nikitina,Student Coordinator,"University of Oxford, UK",ISWC 2015
+Yolanda Gil,General Chair,"University of Southern California, USA",ISWC 2016
+Hideaki Takeda,Local Chair,"National Institute of Informatics, Japan",ISWC 2016
+Paul Groth,Research Track Chair,"Elsevier Labs, The Netherlands",ISWC 2016
+Elena Simperl,Research Track Chair,"University of Southampton, UK",ISWC 2016
+Alasdair Gray,Resources Track Chair,"Heriot-Watt University, UK",ISWC 2016
+Marta Sabou,Resources Track Chair,"Vienna University of Technology, Austria",ISWC 2016
+Markus Krötzsch,Applications Track Chair,"TU Dresden, Germany",ISWC 2016
+Freddy Lecue,Applications Track Chair,"Accenture Technology Labs, Ireland/Inria, France",ISWC 2016
+Chiara Ghidini,Workshop and Tutorial Chair,"Fondazione Bruno Kessler, Italy",ISWC 2016
+Heiner Stuckenschmidt,Workshop and Tutorial Chair,"University of Mannheim, Germany",ISWC 2016
+Takahiro Kawamura,Posters and Demos Track Chair,"Japan Science and Technology Agency, Japan",ISWC 2016
+Heiko Paulheim,Posters and Demos Track Chair,"University of Mannheim, Germany",ISWC 2016
+Abraham Bernstein,Journal Track Chair,"University of Zurich, Switzerland",ISWC 2016
+Pascal Hitzler,Journal Track Chair,"Wright State University, USA",ISWC 2016
+Guus Schreiber,Journal Track Chair,"VU University Amsterdam, The Netherlands",ISWC 2016
+Philippe Cudré-Mauroux,Doctoral Consortium Chair,"University of Fribourg, Switzerland",ISWC 2016
+Riichiro Mizoguchi,Doctoral Consortium Chair,"Japan Advanced Institute of Science and Technology, Japan",ISWC 2016
+Natasha Noy,Doctoral Consortium Chair,"Google, Inc., USA",ISWC 2016
+Fabian Flöck,Proceedings Chair,"GESIS - Leibniz Institute for the Social Sciences, Germany",ISWC 2016
+Makoto Iwayama,Sponsorship Chair,"Hitachi, Ltd., Japan",ISWC 2016
+Carlos Pedrinaci,Sponsorship Chair,"The Open University, UK",ISWC 2016
+Silvio Peroni,Metadata Chair,"University of Bologna, Italy",ISWC 2016
+Christoph Lange,Metadata Chair,"University of Bonn/Fraunhofer IAIS, Germany",ISWC 2016
+Miel Vander Sande,Publicity Chair,"Ghent University – iMinds, Belgium",ISWC 2016
+Abraham Bernstein,Student Coordinator,"University of Zurich, Switzerland",ISWC 2016
+Daniel Garijo,Student Coordinator,"Universidad Politécnica de Madrid, Spain",ISWC 2016
+Matthew Horridge,Student Coordinator,"Stanford University, USA",ISWC 2016
+Jeff Heflin,General Chair,"Lehigh University, USA",ISWC 2017
+Axel Polleres,Local Chair,"WU Wien, Austria",ISWC 2017
+Elmar Kiesling,Local Chair,"TU Wien, Austria",ISWC 2017
+Claudia d’Amato,Research Track Chair,"University of Bari, Italy",ISWC 2017
+Miriam Fernandez,Research Track Chair,"KMi, The Open University, UK",ISWC 2017
+Valentina Tamma,Resources Track Chair,"University of Liverpool, UK",ISWC 2017
+Freddy Lecue,Resources Track Chair,"Accenture, Dublin, Ireland/Inria, Sophia Antipolis, France",ISWC 2017
+Philippe Cudré-Mauroux,In-Use Track Chair,"University of Fribourg, Switzerland",ISWC 2017
+Juan Sequeda,In-Use Track Chair,"Capsenta, Austin, USA",ISWC 2017
+Aidan Hogan,Workshop and Tutorial Chair,"Universidad de Chile, Chile",ISWC 2017
+Valentina Presutti,Workshop and Tutorial Chair,"Institute of Cognitive Sciences and Technologies, CNR, Italy",ISWC 2017
+Nadeschda Nikitina,Poster and Demo Track Chair,"University of Oxford, UK",ISWC 2017
+Dezhao Song,Poster and Demo Track Chair,"Thomson Reuters, Eagan, USA",ISWC 2017
+Abraham Bernstein,Journal Track Chair,"University of Zurich, Switzerland",ISWC 2017
+Pascal Hitzler,Journal Track Chair,"Wright State University, USA",ISWC 2017
+Steffen Staab,Journal Track Chair,"University of Koblenz, Germany",ISWC 2017
+Achille Fokoue,Industry Track Chair,"IBM Yorktown, USA",ISWC 2017
+Peter Haase,Industry Track Chair,"metaphacts, Germany",ISWC 2017
+Lora Aroyo,Doctoral Consortium Chair,"Vrije Universiteit Amsterdam, The Netherlands",ISWC 2017
+Fabien Gandon,Doctoral Consortium Chair,"Inria Sophia Antipolis, France",ISWC 2017
+Dan Bennett,Semantic Web Challenge Chair,"Thomson Reuters, Eagan, USA",ISWC 2017
+Axel Ngonga,Semantic Web Challenge Chair,"University of Paderborn, Germany",ISWC 2017
+Heiko Paulheim,Semantic Web Challenge Chair,"University of Mannheim, Germany",ISWC 2017
+Christoph Lange,Proceedings Chair,"University of Bonn and Fraunhofer IAIS, Germany",ISWC 2017
+Stefan Dietze,Metadata Chair,"L3S, Leibniz University, Germany",ISWC 2017
+Davide Taibi,Metadata Chair,"Institute for Educational Technology, CNR, Italy",ISWC 2017
+Michel Dumontier,Sponsorship Chair,"Maastricht University, The Netherlands",ISWC 2017
+Sabrina Kirrane,Sponsorship Chair,"WU Wien, Austria",ISWC 2017
+Harald Sack,Sponsorship Chair,"FIZ Karlsruhe, KIT Karlsruhe, Germany",ISWC 2017
+Lalana Kagal,Student Coordinator,"Massachusetts Institute of Technology, USA",ISWC 2017
+Gianluca Demartini,Student Coordinator,"University of Queensland, Australia",ISWC 2017
+Anna Lisa Gentile,Publicity Chair,"IBM Research Almaden, USA",ISWC 2017
+Elena Simperl,General Chair,"University of Southampton, UK",ISWC 2018
+Rafael Gonçalves,Local Chair,"Stanford University, USA",ISWC 2018
+Denny Vrandečić,Research Track Chair,"Google, Mountain View, USA",ISWC 2018
+Kalina Bontcheva,Research Track Chair,"University of Sheffield, UK",ISWC 2018
+Mari Carmen Suárez-Figueroa,Resources Track Chair,"Universidad Politécnica de Madrid, Spain",ISWC 2018
+Valentina Presutti,Resources Track Chair,"Italian National Research Council, Italy",ISWC 2018
+Irene Celino,In-Use Track Chair,"Cefriel, Italy",ISWC 2018
+Marta Sabou,In-Use Track Chair,"Vienna University of Technology, Austria",ISWC 2018
+Amrapali Zaveri,Workshop and Tutorial Chair,"Maastricht University, Netherlands",ISWC 2018
+Elena Demidova,Workshop and Tutorial Chair,"L3S Research Center in Hannover, Germany",ISWC 2018
+Medha Atre,Poster and Demo Track Chair,"Indian Institute of Technology, India",ISWC 2018
+Marieke van Erp,Poster and Demo Track Chair,"KNAW Humanities Cluster, Netherlands",ISWC 2018
+Abraham Bernstein,Journal Track Chair,"University of Zurich, Switzerland",ISWC 2018
+Pascal Hitzler,Journal Track Chair,"Wright State University, Dayton, USA",ISWC 2018
+Steffen Staab,Journal Track Chair,"University of Koblenz-Landau, Germany",ISWC 2018
+Vanessa Lopez,Industry Track Chair,"IBM Research, Dublin, Ireland",ISWC 2018
+Kavitha Srinivas,Industry Track Chair,"Rivet Labs, USA",ISWC 2018
+Sabrina Kirrane,Doctoral Consortium Chair,"Vienna University of Economics and Business, Austria",ISWC 2018
+Lalana Kagal,Doctoral Consortium Chair,"MIT CSAIL, USA",ISWC 2018
+Heiko Paulheim,Semantic Web Challenge Chair,"University of Mannheim, Germany",ISWC 2018
+Axel Ngonga,Semantic Web Challenge Chair,"University of Paderborn, Germany",ISWC 2018
+Dan Bennett,Semantic Web Challenge Chair,"Enterprise Data Services at Thomson Reuters, USA",ISWC 2018
+Lucie-Aimée Kaffee,Proceedings Chair,"University of Southampton, UK",ISWC 2018
+Oana Inel,Metadata Chair,"Vrije Universiteit Amsterdam, Netherlands",ISWC 2018
+Laura Koesten,Sponsorship Chair,"Open Data Institute, UK",ISWC 2018
+Maria Maleshkova,Sponsorship Chair,"Karlsruhe Institute of Technology, Germany",ISWC 2018
+Annalisa Gentile,Sponsorship Chair,"IBM Research, San Jose, USA",ISWC 2018
+Bo Fu,Student Coordinator,"California State University, Long Beach, USA",ISWC 2018
+Anisa Rula,Student Coordinator,"University of Milano-Bicocca, Italy",ISWC 2018
+Maribel Acosta,Publicity Chair,"Karlsruhe Institute of Technology, Germany",ISWC 2018
+Fabien Gandon,General Chair,"Inria, Université Côte d’Azur, CNRS, I3S Sophia Antipolis, France",ISWC 2019
+孙敬 (Jing Sun),Local Chair,"The University of Auckland, New Zealand",ISWC 2019
+Gill Dobbie,Local Chair,"The University of Auckland, New Zealand",ISWC 2019
+Chiara Ghidini,Research Track Chair,"Fondazione Bruno Kessler (FBK), Italy",ISWC 2019
+Olaf Hartig,Research Track Chair,"Linköping University, Sweden",ISWC 2019
+Maria Maleshkova,Resources Track Chair,"SDA, University of Bonn, Germany",ISWC 2019
+Vojtěch Svátek,Resources Track Chair,"University of Economics in Prague, Czech Republic",ISWC 2019
+Isabel Cruz,In-Use Track Chair,"University of Illinois at Chicago, USA",ISWC 2019
+Aidan Hogan,In-Use Track Chair,"DCC, Universidad de Chile, Chile",ISWC 2019
+Alejandra Gonzalez-Beltran,Reproducibility Track Chair,"Science and Technology Facilities Council, UK",ISWC 2019
+Michael Cochez,Reproducibility Track Chair,"Fraunhofer Institute for Applied Information Technology, RWTH Aachen University, Germany, and University of Jyvaskyla, Finland",ISWC 2019
+Anna Lisa Gentile,Industry Track Chair,"IBM Research, USA",ISWC 2019
+Christophe Guéret,Industry Track Chair,"Accenture Labs Dublin, Ireland",ISWC 2019
+Claudia d’Amato,Journal Track Chair,"University of Bari, Italy",ISWC 2019
+Lalana Kagal,Journal Track Chair,"MIT, USA",ISWC 2019
+H. Sofia Pinto,Workshop and Tutorial Chair,"INESC-ID, Instituto Superior Técnico, Universidade de Lisboa, Portugal",ISWC 2019
+武田 英明 (Hideaki Takeda),Workshop and Tutorial Chair,"National Institute of Informatics, Japan",ISWC 2019
+Gianluca Demartini,Semantic Web Challenges Track Chair,"The University of Queensland, Australia",ISWC 2019
+Valentina Presutti,Semantic Web Challenges Track Chair,"STLab-ISTC, National Research Council, Italy",ISWC 2019
+Axel Ngonga,Semantic Web Challenges Track Chair,"Paderborn University, Germany",ISWC 2019
+Mari Carmen Suárez-Figueroa,Poster and Demo Track Chair,"Universidad Politécnica de Madrid (UPM), Ontology Engineering Group (OEG), Spain",ISWC 2019
+程龚 (Gong Cheng),Poster and Demo Track Chair,"Nanjing University, China",ISWC 2019
+乔淼 (Miao Qiao),Doctoral Consortium Chair,"The University of Auckland, New Zealand",ISWC 2019
+Mauro Dragoni,Doctoral Consortium Chair,"Fondazione Bruno Kessler, Italy",ISWC 2019
+Oshani Seneviratne,Student Coordination Chair,"Rensselaer Polytechnic Institute, USA",ISWC 2019
+"岑超榮 (Bruce, Chiu-Wing Sham)",Student Coordination Chair,"The University of Auckland, New Zealand",ISWC 2019
+Irene Celino,Minute Madness Chair,"Cefriel, Italy",ISWC 2019
+Armin Haller,Minute Madness Chair,"Australian National University, Australia",ISWC 2019
+Maria Keet,Outrageous Ideas Track Chair,"University of Cape Town, South Africa",ISWC 2019
+Abraham Bernstein,Outrageous Ideas Track Chair,"University of Zurich, Switzerland",ISWC 2019
+宋劼 (Jie Song),Proceedings Chair,"Memect Technology, China",ISWC 2019
+Maxime Lefrançois,Proceedings Chair,"MINES Saint-Étienne, France",ISWC 2019
+Maribel Acosta,Metadata Chair,"Karlsruhe Institute of Technology, Germany",ISWC 2019
+Andrea Giovanni Nuzzolese,Metadata Chair,"STLab, ISTC-CNR, Italy",ISWC 2019
+Valentina Ivanova,Publicity Chair,"RISE Research Institutes of Sweden, Sweden",ISWC 2019
+Fouad Zablith,Publicity Chair,"American University of Beirut, Lebanon",ISWC 2019
+Lai Kei Pang,Sponsorship Chair,"University of Auckland Libraries and Learning Services, New Zealand",ISWC 2019
+Cédric Pruski,Sponsorship Chair,"Luxembourg Institute of Science and Technology, Luxembourg",ISWC 2019
+Oktie Hassanzadeh,Sponsorship Chair,"IBM Research, USA",ISWC 2019
+Nacha Chondamrongkul,Web Site Chair,"The University of Auckland, New Zealand",ISWC 2019
+Lalana Kagal,General Chair,"Massachusetts Institute of Technology, USA",ISWC 2020
+Manolis Koubarakis,Local Chair,"University of Athens, Greece",ISWC 2020
+Dimitris Plexousakis,Local Chair,"ICS-FORTH, University of Crete, Greece",ISWC 2020
+George Vouros,Local Chair,"University of Piraeus, Greece",ISWC 2020
+Jeff Z. Pan,Research Track Chair,"The University of Edinburgh, UK",ISWC 2020
+Valentina Tamma,Research Track Chair,"The University of Liverpool, UK",ISWC 2020
+Claudia d ’Amato,Resources Track Chair,"University of Bari, Italy",ISWC 2020
+Krzysztof Janowicz,Resources Track Chair,"University of California, Santa Barbara, USA",ISWC 2020
+Bo Fu,In-Use Track Chair,"California State University, Long Beach, USA",ISWC 2020
+Axel Polleres,In-Use Track Chair,"Vienna University of Economics and Business, Austria",ISWC 2020
+Valentina Ivanova,Reproducibility Track Chair,"RISE Research Institutes of Sweden, Sweden",ISWC 2020
+Pasquale Minervini,Reproducibility Track Chair,"University College London, UK",ISWC 2020
+Freddy Lecue,Industry Track Chair,"Inria, France, and CortAIx Thales, Canada",ISWC 2020
+Jun Yan,Industry Track Chair,"Yidu Cloud Technology Company Ltd., China",ISWC 2020
+Jérôme Euzenat,Sister Conference Paper Track Chair,"Inria, Université Grenoble Alpes, France",ISWC 2020
+Juanzi Li,Sister Conference Paper Track Chair,"Tsinghua University, China",ISWC 2020
+Sabrina Kirrane,Workshop and Tutorial Chair,"Vienna University of Economics and Business, Austria",ISWC 2020
+Satya S. Sahoo,Workshop and Tutorial Chair,"Case Western Reserve University, USA",ISWC 2020
+Anna Lisa Gentile,Semantic Web Challenges Track Chair,"IBM Research, USA",ISWC 2020
+Ruben Verborgh,Semantic Web Challenges Track Chair,"Ghent University – imec, Belgium",ISWC 2020
+Rafael Gonçalves,Poster and Demo Track Chair,"Stanford University, USA",ISWC 2020
+Kerry Taylor,Poster and Demo Track Chair,"The Australian National University, Australia, and University of Surrey, UK",ISWC 2020
+Harith Alani,Doctoral Consortium Chair,"KMI, The Open University, UK",ISWC 2020
+Elena Simperl,Doctoral Consortium Chair,"University of Southampton, UK",ISWC 2020
+Maribel Acosta,Student Coordination Chair,"Karlsruhe Institute of Technology, Germany",ISWC 2020
+Hemant Purohit,Student Coordination Chair,"George Mason University, USA",ISWC 2020
+Mauro Dragoni,Virtual Conference Chair,"Fondazione Bruno Kessler, Italy",ISWC 2020
+Juan Sequada,Virtual Conference Chair,"data.world, Austin, USA",ISWC 2020
+Oshani Seneviratne,Proceedings Chair,"Rensselaer Polytechnic Institute, USA",ISWC 2020
+Gianluca Demartini,Metadata Chair,"The University of Queensland, Australia",ISWC 2020
+Evan Patton,Metadata Chair,"CSAIL MIT, USA",ISWC 2020
+Elmar Kiesling,Publicity Chair,"Vienna University of Economics and Business, Austria",ISWC 2020
+Haridimos Kondylakis,Publicity Chair,"ICS-FORTH, Greece",ISWC 2020
+Ioannis Chrysakis,Web Site Chair,"ICS-FORTH, Greece, and Ghent University, IDLab, imec, Belgium",ISWC 2020
+Ioannis Karatzanis,Web Site Chair,"ICS-FORTH, Greece",ISWC 2020
+Natasha Noy,Vision Track Chair,"Google Research, USA",ISWC 2020
+Carole Goble,Vision Track Chair,"The University of Manchester, UK",ISWC 2020
+Evgeny Kharlamov,Sponsorship Chair,"Bosch Center for Artificial Intelligence, Germany, and University of Oslo, Norway",ISWC 2020
+Giorgios Stamou,Sponsorship Chair,"AILS Lab, ECE NTUA, Greece",ISWC 2020
+Veronika Thost,Sponsorship Chair,"MIT, IBM Watson AI Lab, USA",ISWC 2020
+Harith Alani,General Chair,"Knowledge Media Institute, The Open University, UK",ISWC 2021
+Kathy Fontaine,Local Chair,"Rensselaer Polytechnic Institute, USA",ISWC 2021
+Andreas Hotho,Research Track Chair,"University of Würzburg, Germany",ISWC 2021
+Eva Blomqvist,Research Track Chair,"Linköping University, Sweden",ISWC 2021
+Ying Ding,In-Use Applications Track Chair,"University of Texas at Austin, USA",ISWC 2021
+Payam Barnaghi,In-Use Applications Track Chair,"Imperial College London, UK",ISWC 2021
+Juan Sequeda,Industry Track Chair,"data.world, USA",ISWC 2021
+Lorena Etcheverry,Industry Track Chair,"Universidad de la República, Uruguay",ISWC 2021
+Stefan Dietze,Resources Track Chair,"GESIS Leibniz Institute for the Social Sciences and Heinrich-Heine-University Düsseldorf, Germany",ISWC 2021
+Achille Fokoue,Resources Track Chair,"IBM Research AI, Yorktown Heights, USA",ISWC 2021
+Catia Pesquita,"Poster, Demos and Lightning Talk Track Chair","Universidade de Lisboa, Portugal",ISWC 2021
+Oshani Seneviratne,"Poster, Demos and Lightning Talk Track Chair","Rensselaer Polytechnic Institute, USA",ISWC 2021
+Valentina Tamma,Doctoral Consortium Chair,"University of Liverpool, UK",ISWC 2021
+Miriam Fernandez,Doctoral Consortium Chair,"The Open University, UK",ISWC 2021
+María Poveda Villalón,Doctoral Consortium Chair,"Universidad Politécnica de Madrid, Spain",ISWC 2021
+Laura Hollink,Workshop and Tutorial Chair,"Centrum Wiskunde & Informatica, The Netherlands",ISWC 2021
+Mayank Kejriwal,Workshop and Tutorial Chair,"University of Southern California, USA",ISWC 2021
+Rafaël Troncy,Mission Track Chair,"EURECOM, France",ISWC 2021
+Rafael Gonçalves,Sponsorship and Publicity Chair,"Stanford University, USA",ISWC 2021
+Anastasia Dimou,Sponsorship and Publicity Chair,"Ghent University and imec, Belgium",ISWC 2021
+Armin Haller,Proceedings and Metadata Chair,"Australian National University, Australia",ISWC 2021
+Mauro Dragoni,Proceedings and Metadata Chair,"Fondazione Bruno Kessler, Italy",ISWC 2021
+Ernesto Jiménez-Ruiz,Semantic Web Challenges Track Chair,"City University of London, UK, and University of Oslo, Norway",ISWC 2021
+Jianyan Chen,Semantic Web Challenges Track Chair,"University of Oxford, UK",ISWC 2021
+Despoina Magka,Semantic Web Challenges Track Chair,"Facebook AI Research, UK",ISWC 2021
+Claudia d’Amato,General Chair,"University of Bari, Italy",ISWC 2022
+Huajun Chen,Local Chair,"Zhejiang University, China",ISWC 2022
+Aidan Hogan,Research Track Chair,"Universidad de Chile, Chile",ISWC 2022
+Uli Sattler,Research Track Chair,"University of Manchester, UK",ISWC 2022
+Maria Keet,Resources Track Chair,"University of Cape Town, South Africa",ISWC 2022
+Valentina Presutti,Resources Track Chair,"University of Bologna, Italy",ISWC 2022
+Hideaki Takeda,In-Use Track Chair,"National Institute of Informatics, Japan",ISWC 2022
+João Paulo A. Almeida,In-Use Track Chair,"Federal University of Espírito Santo, Brazil",ISWC 2022
+Marta Sabou,Workshops and Tutorials Chair,"TU Wien, Austria",ISWC 2022
+Raghava Mutharaju,Workshops and Tutorials Chair,"Indraprastha Institute of Information Technology Delhi, India",ISWC 2022
+Annalisa Gentile,Industry Track Chair,"IBM Research, San Jose, USA",ISWC 2022
+Petar Ristoski,Industry Track Chair,"eBay, San Jose, USA",ISWC 2022
+Oshani Seneviratne,Doctoral Consortium Chair,"Rensselaer Polytechnic Institute, USA",ISWC 2022
+Olaf Hartig,Doctoral Consortium Chair,"Linköping University, Sweden",ISWC 2022
+Anastasia Dimou,"Posters, Demos, and Lightning Talks Chair","Katholieke Universiteit Leuven, Belgium",ISWC 2022
+Armin Haller,"Posters, Demos, and Lightning Talks Chair","Australian National University, Australia",ISWC 2022
+Daniele Dell’Aglio,Semantic Web Challenge Chair,"Aalborg University, Denmark",ISWC 2022
+Catia Pesquita,Semantic Web Challenge Chair,"University of Lisbon, Portugal",ISWC 2022
+Pascal Hitzler,Panel Chair,"Kansas State University, USA",ISWC 2022
+Steffen Staab,Panel Chair,"University of Stuttgart, Germany",ISWC 2022
+Guilin Qi,Sponsor Chair,"Southeast University, China",ISWC 2022
+Francois Scharffe,Sponsor Chair,"University of Montpellier, France",ISWC 2022
+Matteo Palmonari,Sponsor Chair,"University of Milano-Bicocca, Italy",ISWC 2022
+Giuseppe Pirrò,Proceedings and Metadata Chair,"Sapienza University of Rome, Italy",ISWC 2022
+Pierre Monnin,Proceedings and Metadata Chair,"Orange, France",ISWC 2022
+Wen Zhang,Web Presence and Publicity Chair,"Zhejiang University, China",ISWC 2022
+Neha Keshan,Web Presence and Publicity Chair,"Rensselaer Polytechnic Institute, USA",ISWC 2022
+Juanzi Li,General Chair,"Tsinghua University, China",ISWC 2023
+Manolis Koubarakis,Local Chair,"National and Kapodistrian University of Athens, Greece",ISWC 2023
+Dimitris Plexousakis,Local Chair,"Foundation for Research and Technology Hellas and University of Crete, Greece",ISWC 2023
+George Vouros,Local Chair,"University of Piraeus, Greece",ISWC 2023
+Terry R. Payne,Research Track Chair,"University of Liverpool, UK",ISWC 2023
+Valentina Presutti,Research Track Chair,"University of Bologna, Italy",ISWC 2023
+Guilin Qi,Resources Track Chair,"Southeast University, China",ISWC 2023
+María Poveda-Villalón,Resources Track Chair,"Universidad Politécnica de Madrid, Spain",ISWC 2023
+Giorgos Stoilos,In-Use Track Chair,"Huawei Technologies R&D, UK",ISWC 2023
+Laura Hollink,In-Use Track Chair,"Centrum Wiskunde & Informatica, The Netherlands",ISWC 2023
+Heiko Paulheim,Workshops and Tutorials Chair,"University of Mannheim, Germany",ISWC 2023
+Bo Fu,Workshops and Tutorials Chair,"California State University Long Beach, USA",ISWC 2023
+Jose Manuel Gomez-Perez,Industry Track Chair,"Expert AI, Spain",ISWC 2023
+Daniel Garijo,Industry Track Chair,"Universidad Politécnica de Madrid, Spain",ISWC 2023
+Claudia d’Amato,Doctoral Consortium Chair,"University of Bari, Italy",ISWC 2023
+Jeff Z. Pan,Doctoral Consortium Chair,"University of Edinburgh, UK",ISWC 2023
+Irini Fundulaki,"Posters, Demos, and Lightning Talks Chair","Foundation for Research and Technology Hellas, Greece",ISWC 2023
+Kozaki Kouji,"Posters, Demos, and Lightning Talks Chair","Osaka Electro-Communication University, Japan",ISWC 2023
+Valentina Ivanova,Semantic Web Challenge Chair,"RISE Research Institutes of Sweden, Sweden",ISWC 2023
+Wen Zhang,Semantic Web Challenge Chair,"Zhejiang University, China",ISWC 2023
+Vassilis Christophides,Panel Chair,"ENSEA, ETIS, France",ISWC 2023
+Heng Ji,Panel Chair,"University of Illinois at Urbana-Champaign, USA",ISWC 2023
+Haofen Wang,Sponsor Chair,"Tongji University, China",ISWC 2023
+Andrea Nuzzolese,Sponsor Chair,"National Research Council, Italy",ISWC 2023
+Evgeny Kharlamov,Sponsor Chair,"Bosch Center for AI, Germany and University of Oslo, Norway",ISWC 2023
+Zoi Kaoudi,Proceedings and Metadata Chair,"IT University of Copenhagen, Denmark",ISWC 2023
+Gong Cheng,Proceedings and Metadata Chair,"Nanjing University, China",ISWC 2023
+Cogan Shimizu,Student Grants Chair,"Wright State University, USA",ISWC 2023
+Eleni Tsalapati,Student Grants Chair,"National and Kapodistrian University of Athens, Greece",ISWC 2023
+Ioannis Chrysakis,Web Presence and Publicity Chair,"Foundation for Research and Technology Hellas, Greece and Ghent University and KU Leuven, Belgium",ISWC 2023
+Ioannis Karatzanis,Web Presence and Publicity Chair,"Foundation for Research and Technology Hellas, Greece",ISWC 2023
+Lei Hou,Web Presence and Publicity Chair,"Tsinghua University, China",ISWC 2023

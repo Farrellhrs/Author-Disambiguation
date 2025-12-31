@@ -1,0 +1,162 @@
+[
+  {
+    "title": "Introducing Semantic Information for Numerical Attribute Prediction over Knowledge Graphs.",
+    "authors": [
+      "Bingcong Xue",
+      "Yanzeng Li",
+      "Lei Zou"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_1.pdf"
+  },
+  {
+    "title": "Faithful Embeddings for EL++ Knowledge Bases.",
+    "authors": [
+      "Bo Xiong",
+      "Nico Potyka",
+      "Trung-Kien Tran",
+      "Mojtaba Nayyeri",
+      "Steffen Staab"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_2.pdf"
+  },
+  {
+    "title": "Enhancing Document-level Relation Extraction by Entity Knowledge Injection.",
+    "authors": [
+      "Xinyi Wang",
+      "Zitao Wang",
+      "Weijian Sun",
+      "Wei Hu"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_3.pdf"
+  },
+  {
+    "title": "Hashing the Hypertrie: Space- and Time-Efficient Indexing for SPARQL in Tensors.",
+    "authors": [
+      "Alexander Bigerl",
+      "Lixi Conrads",
+      "Charlotte Behning",
+      "Muhammad Saleem",
+      "Axel-Cyrille Ngonga Ngomo"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_4.pdf"
+  },
+  {
+    "title": "Towards Neural Network Interpretability using Commonsense Knowledge Graphs.",
+    "authors": [
+      "Youmna Ismaeil",
+      "Daria Stepanova",
+      "Trung-Kien Tran",
+      "Piyapat Saranrittichai",
+      "Csaba Domokos",
+      "Hendrik Blockeel"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_5.pdf"
+  },
+  {
+    "title": "Reproducibility Crisis in the LOD Cloud: Studying the Impact of Ontology Accessibility and Archiving as a Counter Measure.",
+    "authors": [
+      "Johannes Frey",
+      "Denis Streitmatter",
+      "Natanael Arndt",
+      "Sebastian Hellmann"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_6.pdf"
+  },
+  {
+    "title": "HCL: Improving Graph Representation with Hierarchical Contrastive Learning.",
+    "authors": [
+      "Jun Wang",
+      "Weixun Li",
+      "Pengyong Li",
+      "Yixuan Qiao",
+      "Changyu Hou",
+      "Fei Ma",
+      "Peng Gao",
+      "Guotong Xie"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_7.pdf"
+  },
+  {
+    "title": "CS-KG: A Large-Scale Knowledge Graph of Research Entities and Claims in Computer Science",
+    "authors": [
+      "Anne Toulet",
+      "Franck Michel",
+      "Anna Bobasheva",
+      "Aline Menin",
+      "S\u00e9bastien Dupr\u00e9",
+      "Marie-Claude Deboin",
+      "Marco Winckler",
+      "Andon Tchechmedjiev"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_39.pdf"
+  },
+  {
+    "title": "RMLStreamer \u2013 an RDF stream generator from streaming heterogeneous data",
+    "authors": [
+      "Danilo Dess\u00ec",
+      "Francesco Osborne",
+      "Diego Reforgiato Recupero",
+      "Davide Buscaldi",
+      "Enrico Motta"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_40.pdf"
+  },
+  {
+    "title": "WDBench: A Wikidata Graph Query Benchmark",
+    "authors": [
+      "Sitt Min Oo",
+      "Gerald Haesendonck",
+      "Ben De Meester",
+      "Anastasia Dimou"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_41.pdf"
+  },
+  {
+    "title": "Leveraging Knowledge Graph Technologies to Assess Journals and Conferences at Springer Nature",
+    "authors": [
+      "Simone Angioni",
+      "Angelo Antonio Salatino",
+      "Francesco Osborne",
+      "Aliaksandr Birukou",
+      "Diego Reforgiato",
+      "Enrico Motta"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_42.pdf"
+  },
+  {
+    "title": "Semantic Knowledge Graphs for Distributed Data Spaces: the Public Procurement Pilot Experience",
+    "authors": [
+      "Cecile Guasch",
+      "Giorgia Lodi",
+      "Sander Van Dooren"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_43.pdf"
+  },
+  {
+    "title": "Ontology Reshaping System for Knowledge Graph Construction: Applied on Bosch Welding Case",
+    "authors": [
+      "Dongzhuoran Zhou",
+      "Baifan Zhou",
+      "Zhuoxun Zheng",
+      "Ahmet Soylu",
+      "Gong Cheng",
+      "Ernesto Jimenez-Ruiz",
+      "Egor V. Kostylev",
+      "Evgeny Kharlamov"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_44.pdf"
+  },
+  {
+    "title": "Executable Knowledge Graph for Machine Learning: A Bosch Case for Welding Monitoring",
+    "authors": [
+      "Zhuoxun Zheng",
+      "Baifan Zhou",
+      "Dongzhuoran Zhou",
+      "Xianda Zheng",
+      "Gong Cheng",
+      "Ahmet Soylu",
+      "Evgeny Kharlamov"
+    ],
+    "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_45.pdf"
+  }
+]

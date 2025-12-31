@@ -1,0 +1,22 @@
+[project]
+name = "scrapingagent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "crawl4ai~=0.7.2",
+    "google-search-results>=2.4.2",
+    "openai~=1.101.0",
+    "openai-agents~=0.2.9",
+    "openpyxl>=3.1.5",
+    "pandas>=2.3.2",
+    "pip>=25.3",
+    "pydantic[email]>=2.11.9",
+    "pymupdf>=1.26.4",
+    "pypdf>=6.1.3",
+    "python-dotenv>=1.1.1",
+    "requests~=2.32.4",
+    "scrapegraphai==1.61.0",
+    "spacy>=3.8.7",
+]

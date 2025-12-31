@@ -1,0 +1,215 @@
+[
+  {
+    "title": "Representing the UMLS? Semantic Network using OWL (Or \"What's in a Semantic Web Link?\")",
+    "authors": [
+      "Vipul Kashyap",
+      "Alex Borgida"
+    ],
+    "url": "http://iswc2003.semanticweb.org/AuthorList.htm.html"
+  },
+  {
+    "title": "Reducing OWL Entailment to Description Logic Satisfiability",
+    "authors": [
+      "Ian Horrocks",
+      "Peter F. Patel-Schneider"
+    ],
+    "url": "http://iswc2003.semanticweb.org/AuthorList.htm.html"
+  },
+  {
+    "title": "RDFS(FA) and RDF MT: Two Semantics for RDFS",
+    "authors": [
+      "Jeff Z. Pan",
+      "Ian Horrocks"
+    ],
+    "url": "http://iswc2003.semanticweb.org/AuthorList.htm.html"
+  },
+  {
+    "title": "Web Ontology Reasoning with Datatype Groups",
+    "authors": [
+      "Jeff Z. Pan",
+      "Ian Horrocks"
+    ],
+    "url": "http://iswc2003.semanticweb.org/AuthorList.htm.html"
+  },
+  {
+    "title": "Merging Topics in Well-formed XML Topic Maps",
+    "authors": [
+      "Richard Widhalm",
+      "Thomas A. Mueck"
+    ],
+    "url": "http://iswc2003.semanticweb.org/AuthorList.htm.html"
+  },
+  {
+    "title": "Semantic Processing of the Semantic Web",
+    "authors": [
+      "Kunal Patel",
+      "Gopal Gupta"
+    ],
+    "url": "http://iswc2003.semanticweb.org/AuthorList.htm.html"
+  },
+  {
+    "title": "Viewing the Semantic Web Through RVL Lenses",
+    "authors": [
+      "Aimilia Magkanaraki",
+      "Val Tannen",
+      "Vassilis Christophides",
+      "Dimitris Plexousakis"
+    ],
+    "url": "http://iswc2003.semanticweb.org/AuthorList.htm.html"
+  },
+  {
+    "title": "Infrastructure for Web Explanations",
+    "authors": [
+      "Deborah L. McGuinness",
+      "Paulo Pinheiro da Silva"
+    ],
+    "url": "http://iswc2003.semanticweb.org/AuthorList.htm.html"
+  },
+  {
+    "title": "Semantic coordination: a new approach and an application",
+    "authors": [
+      "Paolo Bouquet",
+      "Luciano Serafini",
+      "Stefano Zanobini"
+    ],
+    "url": "http://iswc2003.semanticweb.org/AuthorList.htm.html"
+  },
+  {
+    "title": "Interoperability Among XML Data",
+    "authors": [
+      "Laks V.S. Lakshmanan",
+      "Fereidoon Sadri"
+    ],
+    "url": "http://iswc2003.semanticweb.org/AuthorList.htm.html"
+  },
+  {
+    "title": "C-OWL: Contextualizing Ontologies",
+    "authors": [
+      "Paolo Bouquet",
+      "Fausto Giunchiglia",
+      "Frank van Harmelen",
+      "Luciano Serafini",
+      "Heiner Stuckenschmidt"
+    ],
+    "url": "http://iswc2003.semanticweb.org/AuthorList.htm.html"
+  },
+  {
+    "title": "Querying Semantic Web Resources Using TRIPLE Views",
+    "authors": [
+      "Nenad Stojanovic et al"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Automatic Annotation of Content-Rich HTML Documents: Structural and Semantic Analysis",
+    "authors": [
+      "Zoltan Miklos et al"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Semi-automatic Semantic Annotation of Images Using Machine Learning Techniques",
+    "authors": [
+      "Oge Marques and Nitish Barman"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Integrating Structure and Semantics into Audio-visual Documents",
+    "authors": [
+      "Raphae\"l Troncy"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Towards Ontology-driven Discourse",
+    "authors": [
+      "Matthew Addis, Mike Boniface, Simon Goodall, Paul Grimwood, Sanghee Kim, Paul Lewis, Kirk Martinez and Alison Stevenson"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Benchmarking DAML+OIL Repositories",
+    "authors": [
+      "Joost Geurts, Stefano Bocconi, Jacco van Ossenbruggen and Lynda Hardman"
+    ],
+    "url": ""
+  },
+  {
+    "title": "DAMLJessKB: A Tool for Reasoning with the Semantic Web",
+    "authors": [
+      "Yuanbo Guo, Jeff Heflin and Zhengxiang Pan"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Prolog-based Infrastructure for RDF: Scalability and Performance",
+    "authors": [
+      "Joseph B. Kopena and William C. Regli"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Cooking the Semantic Web with the OWL API",
+    "authors": [
+      "Jan Wielemaker, Guus Schreiber and Bob Wielinga"
+    ],
+    "url": ""
+  },
+  {
+    "title": "WebScripter: Grass-roots Ontology Alignment via End-User Report Authoring",
+    "authors": [
+      "Sean Bechhofer, Raphael Volz and Phillip Lord"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Magpie - towards a semantic web browser",
+    "authors": [
+      "Baoshi Yan, Martin Frank, Pedro Szekely, Robert Neches and Juan Lopez"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Ontology-based Resource Matching",
+    "authors": [
+      "Martin Dzbor, John Domingue and Enrico Motta"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A Q-Based Architecture For Semantic Information Interoperability On Semantic Web",
+    "authors": [
+      "Hongsuda Tangmunarunkit, Stefan Decker and Carl Kesselman"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Haystack: A Platform for Authoring End User Semantic Web Applications",
+    "authors": [
+      "Zhen-Jie Wang, Huan-ye Sheng and Peng Ding"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Mangrove: Enticing Ordinary People onto the Semantic Web via InstantGratification",
+    "authors": [
+      "Dennis Quan, David Huynh and David R. Karger"
+    ],
+    "url": ""
+  },
+  {
+    "title": "FrameNet meets the Semantic Web",
+    "authors": [
+      "Luke McDowell, Oren Etzioni, Steven Gribble, Alon Halevy, Henry Levy, William Pentney, Deepak Verma, Stani Vlasseva"
+    ],
+    "url": ""
+  },
+  {
+    "title": "ScadaOnWeb - Web based supervisory control and data acquisition",
+    "authors": [
+      "Thomas Dreyer, David Leal, Andrea Schro\"der and Michael Schwan"
+    ],
+    "url": ""
+  }
+]

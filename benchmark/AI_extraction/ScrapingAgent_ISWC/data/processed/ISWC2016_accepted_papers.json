@@ -1,0 +1,1115 @@
+[
+  {
+    "title": "Structuring Linked Data Search Results Using Probabilistic Soft Logic",
+    "authors": [
+      "Duhai Alshukaili",
+      "Alvaro A. A. Fernandes",
+      "Norman Paton"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_38",
+    "error": false
+  },
+  {
+    "title": "The multiset semantics of SPARQL patterns",
+    "authors": [
+      "Renzo Angles",
+      "Claudio Gutierrez"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_232",
+    "error": false
+  },
+  {
+    "title": "Ontop of Geospatial Databases",
+    "authors": [
+      "Konstantina Bereta",
+      "Manolis Koubarakis"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_98",
+    "error": false
+  },
+  {
+    "title": "Expressive Multi-Level Modeling for the Semantic Web",
+    "authors": [
+      "Freddy Brasileiro",
+      "Joao Paulo Almeida",
+      "Victorio Albani Carvalho",
+      "Giancarlo Guizzardi"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_177",
+    "error": false
+  },
+  {
+    "title": "A Practical Acyclicity Notion for Query Answering over Horn-SRIQ Ontologies",
+    "authors": [
+      "David Carral",
+      "Cristina Feier",
+      "Pascal Hitzler"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_202",
+    "error": false
+  },
+  {
+    "title": "Containment of Expressive SPARQL Navigational Queries",
+    "authors": [
+      "Melisachew Wudage Chekol",
+      "Giuseppe Pirr\u00f2"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_115",
+    "error": false
+  },
+  {
+    "title": "Efficient Algorithms for Association Finding and Frequent Association Pattern Mining",
+    "authors": [
+      "Gong Cheng",
+      "Daxin Liu",
+      "Yuzhong Qu"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_25",
+    "error": false
+  },
+  {
+    "title": "A Reuse-based Annotation Approach for Medical Documents",
+    "authors": [
+      "Victor Christen",
+      "Anika Gro\u00df",
+      "Erhard Rahm"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_163",
+    "error": false
+  },
+  {
+    "title": "Knowledge Representation on the Web revisited: the Case for Prototypes",
+    "authors": [
+      "Michael Cochez",
+      "Stefan Decker",
+      "Eric Prud'Hommeaux"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_224",
+    "error": false
+  },
+  {
+    "title": "User validation in ontology alignment",
+    "authors": [
+      "Zlatan Dragisic",
+      "Valentina Ivanova",
+      "Patrick Lambrix",
+      "Daniel Faria",
+      "Ernesto Jim\u00e9nez-Ruiz",
+      "Catia Pesquita"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_146",
+    "error": false
+  },
+  {
+    "title": "Seed, an End-user Text Composition Tool for the Semantic Web",
+    "authors": [
+      "Bahaa Eldesouky",
+      "Menna Bakry",
+      "Heiko Maus",
+      "Andreas Dengel"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_242",
+    "error": false
+  },
+  {
+    "title": "Exception-enriched Rule Learning from Knowledge Graphs",
+    "authors": [
+      "Mohamed H. Gad-Elrab",
+      "Daria Stepanova",
+      "Jacopo Urbani",
+      "Gerhard Weikum"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_139",
+    "error": false
+  },
+  {
+    "title": "Planning Ahead: Stream-Driven Linked-Data Access under Update-Budget Constraints",
+    "authors": [
+      "Shen Gao",
+      "Daniele Dell'Aglio",
+      "Soheila Dehghanzadeh",
+      "Abraham Bernstein",
+      "Emanuele Della Valle",
+      "Alessandra Mileo"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_119",
+    "error": false
+  },
+  {
+    "title": "Explicit Query Interpretation and Diversification for Context-driven Concept Search across Ontologies",
+    "authors": [
+      "Chetana Gavankar",
+      "Yuan-Fang Li",
+      "Ganesh Ramakrishnan"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_110",
+    "error": false
+  },
+  {
+    "title": "Updating DL-Lite Ontologies through First-Order Queries",
+    "authors": [
+      "Giuseppe De Giacomo",
+      "Xavier Oriol",
+      "Riccardo Rosati",
+      "Domenico Fabio Savo"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_68",
+    "error": false
+  },
+  {
+    "title": "Predicting Energy Consumption of Ontology Reasoning over Mobile Devices",
+    "authors": [
+      "Isa Guclu",
+      "Yuan-Fang Li",
+      "Jeff Z. Pan",
+      "Martin J. Kollingbaum"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_304",
+    "error": false
+  },
+  {
+    "title": "Walking without a Map: Ranking-Based Traversal for Querying Linked Data",
+    "authors": [
+      "Olaf Hartig",
+      "M. Tamer Ozsu"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_164",
+    "error": false
+  },
+  {
+    "title": "CubeQA\u2014Question Answering on RDF Data Cubes",
+    "authors": [
+      "Konrad H\u00f6ffner",
+      "Jens Lehmann",
+      "Ricardo Usbeck"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_10",
+    "error": false
+  },
+  {
+    "title": "Optimizing Aggregate SPARQL Queries using Materialized RDF Views",
+    "authors": [
+      "Dilshod Ibragimov",
+      "Katja Hose",
+      "Torben Bach Pedersen",
+      "Esteban Zimanyi"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_127",
+    "error": false
+  },
+  {
+    "title": "Algebraic calculi for weighted ontology alignments",
+    "authors": [
+      "Armen Inants",
+      "Manuel Atencia",
+      "J\u00e9r\u00f4me Euzenat"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_149",
+    "error": false
+  },
+  {
+    "title": "Ontologies for Knowledge Graphs: Breaking the Rules",
+    "authors": [
+      "Markus Kr\u00f6tzsch",
+      "Veronika Thost"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_303",
+    "error": false
+  },
+  {
+    "title": "An Extensible Linear Approach For Holistic Ontology Matching",
+    "authors": [
+      "Imen Megdiche",
+      "Olivier Teste",
+      "Cassia Trojahn"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_78",
+    "error": false
+  },
+  {
+    "title": "WebBrain: Joint Neural Learning of Large-Scale Commonsense Knowledge",
+    "authors": [
+      "Gerard de Melo"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_108",
+    "error": false
+  },
+  {
+    "title": "Semantic Sensitive Simultaneous Tensor Factorization",
+    "authors": [
+      "Makoto Nakatsuji"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_21",
+    "error": false
+  },
+  {
+    "title": "Multi-level semantic labelling of numerical values",
+    "authors": [
+      "Sebastian Neumaier",
+      "J\u00fcrgen Umbrich",
+      "Josiane Xavier Parreira",
+      "Axel Polleres"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_200",
+    "error": false
+  },
+  {
+    "title": "Semantic labeling: A domain-independent approach",
+    "authors": [
+      "Minh Pham",
+      "Suresh Alse",
+      "Craig Knoblock",
+      "Pedro Szekely"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_222",
+    "error": false
+  },
+  {
+    "title": "Exploiting Emergent Schemas to make RDF systems more efficient",
+    "authors": [
+      "Minh-Duc Pham",
+      "Peter Boncz"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_94",
+    "error": false
+  },
+  {
+    "title": "Distributed RDF Query Answering with Dynamic Data Exchange",
+    "authors": [
+      "Anthony Potter",
+      "Boris Motik",
+      "Yavor Nenov",
+      "Ian Horrocks"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_85",
+    "error": false
+  },
+  {
+    "title": "RDF2Vec: RDF Graph Embeddings for Data Mining",
+    "authors": [
+      "Petar Ristoski",
+      "Heiko Paulheim"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_156",
+    "error": false
+  },
+  {
+    "title": "Are Names Meaningful? Quantifying Social Meaning on the Semantic Web",
+    "authors": [
+      "Steven de Rooij",
+      "Wouter Beek",
+      "Stefan Schlobach",
+      "Frank Van Harmelen"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_210",
+    "error": false
+  },
+  {
+    "title": "SPARQL-to-SQL on Internet of Things Databases and Streams",
+    "authors": [
+      "Eugene Siow",
+      "Thanassis Tiropanis",
+      "Wendy Hall"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_29",
+    "error": false
+  },
+  {
+    "title": "Can you imagine... a language for combinatorial creativity?",
+    "authors": [
+      "Fabian M. Suchanek",
+      "Colette Menard",
+      "Meghyn Bienvenu",
+      "Cyril Chapellier"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_49",
+    "error": false
+  },
+  {
+    "title": "Leveraging Linked Data to Discover Semantic Relations within Data Sources",
+    "authors": [
+      "Mohsen Taheriyan",
+      "Craig Knoblock",
+      "Pedro Szekely",
+      "Jos\u00e9 Luis Ambite"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_107",
+    "error": false
+  },
+  {
+    "title": "Risk Prediction Framework with the semantically Quantified Self",
+    "authors": [
+      "Allan Third",
+      "George Gkotsis",
+      "Eleni Kaldoudi",
+      "George Drosatos",
+      "Nick Portokallidis",
+      "Stefanos Roumeliotis",
+      "Kalliopi Pafilis",
+      "John Domingue"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_305",
+    "error": false
+  },
+  {
+    "title": "Learning to Assess Linked Data Relationships Using Genetic Programming",
+    "authors": [
+      "Ilaria Tiddi",
+      "Mathieu d'Aquin",
+      "Enrico Motta"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_167",
+    "error": false
+  },
+  {
+    "title": "A Probabilistic Model for Time-Aware Entity Recommendation",
+    "authors": [
+      "Lei Zhang",
+      "Achim Rettinger",
+      "Ji Zhang"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_88",
+    "error": false
+  },
+  {
+    "title": "A Knowledge Base Approach to Cross-lingual Keyword Query Interpretation",
+    "authors": [
+      "Lei Zhang",
+      "Achim Rettinger",
+      "Ji Zhang"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_90",
+    "error": false
+  },
+  {
+    "title": "Context-Free Path Queries on RDF Graphs",
+    "authors": [
+      "Xiaowang Zhang",
+      "Zhiyong Feng",
+      "Xin Wang",
+      "Guozheng Rao",
+      "Wenrui Wu"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_120",
+    "error": false
+  },
+  {
+    "title": "Unsupervised Entity Resolution on Multi-type Graphs",
+    "authors": [
+      "Linhong Zhu",
+      "Majid Ghasemi-Gol",
+      "Pedro Szekely",
+      "Aram Galstyan",
+      "Craig Knoblock"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#research_270",
+    "error": false
+  },
+  {
+    "title": "Ontological representation of audio features",
+    "authors": [
+      "Alo Allik",
+      "Gy\u00f6rgy Fazekas",
+      "Mark Sandler"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_59",
+    "error": false
+  },
+  {
+    "title": "Abstract Meaning Representations as Linked Data",
+    "authors": [
+      "Gully Burns",
+      "Ulf Hermjakob",
+      "Jos\u00e9 Luis Ambite"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_58",
+    "error": false
+  },
+  {
+    "title": "Interoperability for Smart Appliances in the IoT World",
+    "authors": [
+      "Laura M. Daniele",
+      "Monika Solanki",
+      "Frank Den Hartog",
+      "Jasper Roes"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_13",
+    "error": false
+  },
+  {
+    "title": "An Ontology of Soil Properties and Processes",
+    "authors": [
+      "Heshan Du",
+      "Vania Dimitrova",
+      "Derek Magee",
+      "Anthony Cohn",
+      "Ross Stirling",
+      "Giulio Curioni",
+      "Barry Clarke",
+      "Helen Reeves"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_50",
+    "error": false
+  },
+  {
+    "title": "LODStats: The Data Web Census Dataset",
+    "authors": [
+      "Ivan Ermilov",
+      "Jens Lehmann",
+      "Michael Martin",
+      "S\u00f6ren Auer"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_18",
+    "error": false
+  },
+  {
+    "title": "Linked Disambiguated Distributional Semantic Networks",
+    "authors": [
+      "Stefano Faralli",
+      "Alexander Panchenko",
+      "Chris Biemann",
+      "Simone Paolo Ponzetto"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_37",
+    "error": false
+  },
+  {
+    "title": "Benchmarking End-User Structured Data Search and Exploration",
+    "authors": [
+      "Roberto Garcia",
+      "Rosa Gil",
+      "Juan Manuel Gimeno",
+      "Eirik Bakke",
+      "David Karger"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_27",
+    "error": false
+  },
+  {
+    "title": "SPARQLGX: Efficient Distributed Evaluation of SPARQL with Apache Spark",
+    "authors": [
+      "Damien Graux",
+      "Louis Jachiet",
+      "Pierre Geneves",
+      "Nabil Layaida"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_46",
+    "error": false
+  },
+  {
+    "title": "Querying Wikidata: Comparing SPARQL, Relational and Graph Databases",
+    "authors": [
+      "Daniel Hernandez",
+      "Aidan Hogan",
+      "Cristian Riveros",
+      "Carlos Rojas",
+      "Enzo Zerega"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_69",
+    "error": false
+  },
+  {
+    "title": "Clinga: Bringing Chinese Physical and Human Geography in Linked Open Data",
+    "authors": [
+      "Wei Hu",
+      "Haoxuan Li",
+      "Zequn Sun",
+      "Xinqi Qian",
+      "Lingkun Xue",
+      "Ermei Cao",
+      "Yuzhong Qu"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_23",
+    "error": false
+  },
+  {
+    "title": "LinkGen: Multipurpose Linked Data Generator",
+    "authors": [
+      "Amit Joshi",
+      "Pascal Hitzler",
+      "Guozhu Dong"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_73",
+    "error": false
+  },
+  {
+    "title": "OntoBench: Generating Custom OWL 2 Benchmark Ontologies",
+    "authors": [
+      "Vincent Link",
+      "Steffen Lohmann",
+      "Florian Haag"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_88",
+    "error": false
+  },
+  {
+    "title": "Linked Data (in resourceless) Platforms: a mapping for Constrained Application Protocol",
+    "authors": [
+      "Giuseppe Loseto",
+      "Saverio Ieva",
+      "Filippo Gramegna",
+      "Michele Ruta",
+      "Floriano Scioscia",
+      "Eugenio Di Sciascio"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_48",
+    "error": false
+  },
+  {
+    "title": "TripleWave: Spreading RDF Streams on the Web",
+    "authors": [
+      "Andrea Mauri",
+      "Jean-Paul Calbimonte",
+      "Daniele Dell'Aglio",
+      "Marco Balduini",
+      "Marco Brambilla",
+      "Emanuele Della Valle",
+      "Karl Aberer"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_62",
+    "error": false
+  },
+  {
+    "title": "Conference Linked Data: the ScholarlyData project",
+    "authors": [
+      "Andrea Giovanni Nuzzolese",
+      "Anna Lisa Gentile",
+      "Valentina Presutti",
+      "Aldo Gangemi"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_25",
+    "error": false
+  },
+  {
+    "title": "The OWL Reasoner Evaluation (ORE) 2015 Resources",
+    "authors": [
+      "Bijan Parsia",
+      "Nicolas Matentzoglu",
+      "Rafael S. Gon\u00e7alves",
+      "Birte Glimm",
+      "Andreas Steigmiller"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_65",
+    "error": false
+  },
+  {
+    "title": "FOOD: FOod in Open Data",
+    "authors": [
+      "Silvio Peroni",
+      "Giorgia Lodi",
+      "Luigi Asprino",
+      "Aldo Gangemi",
+      "Valentina Presutti"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_28",
+    "error": false
+  },
+  {
+    "title": "FOOD: FOod in Open Data",
+    "authors": [
+      "Thomas Rebele",
+      "Fabian M. Suchanek",
+      "Johannes Hoffart",
+      "Joanna Biega",
+      "Erdal Kuzey",
+      "Gerhard Weikum"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_28-abstract",
+    "error": false
+  },
+  {
+    "title": "YAGO: a multilingual knowledge base from Wikipedia, Wordnet, and Geonames",
+    "authors": [
+      "Thomas Rebele",
+      "Fabian M. Suchanek",
+      "Johannes Hoffart",
+      "Joanna Biega",
+      "Erdal Kuzey",
+      "Gerhard Weikum"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_4",
+    "error": false
+  },
+  {
+    "title": "A Collection of Benchmark Datasets for Systematic Evaluations of Machine Learning on the Semantic Web",
+    "authors": [
+      "Petar Ristoski",
+      "Gerben Klaas Dirk de Vries",
+      "Heiko Paulheim"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_1",
+    "error": false
+  },
+  {
+    "title": "Enabling combined software and data engineering at Web-scale: The ALIGNED suite of ontologies",
+    "authors": [
+      "Monika Solanki",
+      "Bojan Bo\u017ei\u0107",
+      "Markus Freudenberg",
+      "Rob Brennan",
+      "Dimitris Kontokostas"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_45",
+    "error": false
+  },
+  {
+    "title": "A Replication Study of the Top Performing Systems in SemEval Twitter Sentiment Analysis",
+    "authors": [
+      "Efstratios Sygkounas",
+      "Giuseppe Rizzo",
+      "Rapha\u00ebl Troncy"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_81",
+    "error": false
+  },
+  {
+    "title": "VoldemortKG: Mapping Schema.org Entities to Linked Open Data",
+    "authors": [
+      "Alberto Tonon",
+      "Djellel Eddine Difallah",
+      "Victor Felder",
+      "Philippe Cudr\u00e9-Mauroux"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_87",
+    "error": false
+  },
+  {
+    "title": "Zhishi.lemon\uff1aOn Publishing Zhishi.me as Linguistic Linked Open Data",
+    "authors": [
+      "Haofen Wang",
+      "Zhijia Fang",
+      "Jorge Gracia",
+      "Julia Bosque-Gil",
+      "Tong Ruan"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_36",
+    "error": false
+  },
+  {
+    "title": "Zhishi.lemon: A Linked Data Lexicon for Chinese",
+    "authors": [
+      "Authors not specified in the content"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_36",
+    "error": false
+  },
+  {
+    "title": "AUFX-O: Novel Methods for the Representation of Audio Processing Workflows",
+    "authors": [
+      "Thomas Wilmering",
+      "Gy\u00f6rgy Fazekas",
+      "Mark B. Sandler"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#resource_60",
+    "error": false
+  },
+  {
+    "title": "Translating Ontologies in a Real-World Setting with ESSOT",
+    "authors": [
+      "Mihael Arcan",
+      "Mauro Dragoni",
+      "Paul Buitelaar"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#application_33",
+    "error": false
+  },
+  {
+    "title": "EnergyUse - A Collaborative Semantic Platform for Monitoring and Discussing Energy Consumption",
+    "authors": [
+      "Gregoire Burel",
+      "Lara S. G. Piccolo",
+      "Harith Alani"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#application_47",
+    "error": false
+  },
+  {
+    "title": "Extracting Semantic Information for e-Commerce",
+    "authors": [
+      "Bruno Charron",
+      "Yu Hirate",
+      "David Purcell",
+      "Martin Rezk"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#application_21",
+    "error": false
+  },
+  {
+    "title": "Building Urban LOD for Solving Illegally Parked Bicycles in Tokyo",
+    "authors": [
+      "Shusaku Egami",
+      "Takahiro Kawamura",
+      "Akihiko Ohsuga"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#application_54",
+    "error": false
+  },
+  {
+    "title": "Ontology-Based Design of Space Systems",
+    "authors": [
+      "Christian Hennig",
+      "Alexander Viehl",
+      "Benedikt K\u00e4mpgen",
+      "Harald Eisenmann"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#application_6",
+    "error": false
+  },
+  {
+    "title": "Capturing Industrial Information Models with Ontologies and Constraints",
+    "authors": [
+      "Evgeny Kharlamov",
+      "Bernardo Cuenca Grau",
+      "Ernesto Jimenez-Ruiz",
+      "Steffen Lamparter",
+      "Gulnar Mehdi",
+      "Martin Ringsquandl",
+      "Yavor Nenov",
+      "Sebastian Brandt",
+      "Ian Horrocks"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#application_13",
+    "error": false
+  },
+  {
+    "title": "Towards Analytics Aware Ontology Based Access to Static and Streaming Data",
+    "authors": [
+      "Evgeny Kharlamov",
+      "Yannis Kotidis",
+      "Theofilos Mailis",
+      "Christian Neuenstadt",
+      "Charalampos Nikolaou",
+      "\u00d6zg\u00fcr L\u00fctf\u00fc \u00d6zcep",
+      "Christoforos Svingos",
+      "Dmitriy Zheleznyakov",
+      "Steffen Lamparter",
+      "Ian Horrocks",
+      "Yannis Ioannidis",
+      "Ralf M\u00f6ller"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#application_18",
+    "error": false
+  },
+  {
+    "title": "QuerioDALI: Question Answering over Dynamic and Linked Knowledge Graphs",
+    "authors": [
+      "Vanessa Lopez",
+      "Pierpaolo Tommasi",
+      "Spyros Kotoulas",
+      "Jiewen Wu"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#application_15",
+    "error": false
+  },
+  {
+    "title": "Automatic Classification of Springer Nature Proceedings with Smart Topic Miner",
+    "authors": [
+      "Francesco Osborne",
+      "Angelo Salatino",
+      "Aliaksandr Birukou",
+      "Enrico Motta"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#application_36",
+    "error": false
+  },
+  {
+    "title": "Semantic Technologies for Data Analysis in Health Care",
+    "authors": [
+      "Robert Piro",
+      "Ian Horrocks",
+      "Peter Hendler",
+      "Yavor Nenov",
+      "Boris Motik",
+      "Michael Rossman",
+      "Scott Kimberly"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#application_10",
+    "error": false
+  },
+  {
+    "title": "Building and Exploring National-wide Enterprise Knowledge Graphs for Investment Analysis in an Incremental Way",
+    "authors": [
+      "Tong Ruan",
+      "Lijuan Xue",
+      "Haofen Wang",
+      "Fanghuai Hu",
+      "Liang Zhao",
+      "Jun Ding"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#application_29",
+    "error": false
+  },
+  {
+    "title": "Extending SPARQL for data analytic tasks",
+    "authors": [
+      "Kavitha Srinivas",
+      "Julian Dolby",
+      "Achille Fokoue",
+      "Mariano Rodr\u00edguez Muro",
+      "Wen Sun"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#application_38",
+    "error": false
+  },
+  {
+    "title": "Faceted search over RDF-based knowledge graphs",
+    "authors": [
+      "Marcelo Arenas",
+      "Bernardo Cuenca Grau",
+      "Evgeny Kharlamov",
+      "\u0160ar\u016bnas Marciu\u0161ka",
+      "Dmitriy Zheleznyakov"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#journal_12",
+    "error": false
+  },
+  {
+    "title": "Ontop: Answering SPARQL queries over relational databases",
+    "authors": [
+      "Diego Calvanese",
+      "Benjamin Cogrel",
+      "Sarah Komla-Ebri",
+      "Roman Kontchakov",
+      "Davide Lanti",
+      "Martin Rezk",
+      "Mariano Rodriguez-Muro",
+      "Guohui Xiao"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#journal_4",
+    "error": false
+  },
+  {
+    "title": "DeFacto - Temporal and multilingual Deep Fact Validation",
+    "authors": [
+      "Daniel Gerber",
+      "Diego Esteves",
+      "Jens Lehmann",
+      "Lorenz B\u00fchmann",
+      "Ricardo Usbeck",
+      "Axel-Cyrille Ngonga Ngomo",
+      "Ren\u00e9 Speck"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#journal_11",
+    "error": false
+  },
+  {
+    "title": "Operator-aware approach for boosting performance in RDF stream processing",
+    "authors": [
+      "Danh Le-Phuoc"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#journal_9",
+    "error": false
+  },
+  {
+    "title": "Affective Graphs: The Visual Appeal of Linked Data",
+    "authors": [
+      "Suvodeep Mazumdar",
+      "Daniela Petrelli",
+      "Khadija Elbedweihy",
+      "Vitaveska Lanfranchi",
+      "Fabio Ciravegna"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#journal_2",
+    "error": false
+  },
+  {
+    "title": "Domain Adaptation for Ontology Localization",
+    "authors": [
+      "John P. McCrae",
+      "Mihael Arcan",
+      "Kartik Asooja",
+      "Jorge Gracia",
+      "Paul Buitelaar",
+      "Philipp Cimiano"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#journal_7",
+    "error": false
+  },
+  {
+    "title": "Aemoo: Linked Data exploration based on Knowledge Patterns",
+    "authors": [
+      "Andrea Giovanni Nuzzolese",
+      "Valentina Presutti",
+      "Aldo Gangemi",
+      "Silvio Peroni",
+      "Paolo Ciancarini"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#journal_1",
+    "error": false
+  },
+  {
+    "title": "Building event-centric knowledge graphs from news",
+    "authors": [
+      "Marco Rospocher",
+      "Marieke van Erp",
+      "Piek Vossen",
+      "Atske Fokkens",
+      "Itziar Aldabe",
+      "German Rigau",
+      "Aitor Soroa",
+      "Thomas Ploeger",
+      "Tessel Bogaard"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#journal_8",
+    "error": false
+  },
+  {
+    "title": "A Fine-Grained Evaluation of SPARQL Endpoint Federation Systems",
+    "authors": [
+      "Muhammad Saleem",
+      "Yasar Khan",
+      "Ali Hasnain",
+      "Ivan Ermilov",
+      "Axel-Cyrille Ngonga Ngomo"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#journal_6",
+    "error": false
+  },
+  {
+    "title": "Linked Open Vocabularies (LOV): a gateway to reusable semantic vocabularies on the Web",
+    "authors": [
+      "Pierre-Yves Vandenbussche",
+      "Ghislain A. Atemezing",
+      "Maria Poveda",
+      "Bernard Vatant"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#journal_3",
+    "error": false
+  },
+  {
+    "title": "Visual query interfaces for semantic datasets: an evaluation study",
+    "authors": [
+      "Guillermo Vega-Gorgojo",
+      "Laura Slaughter",
+      "Martin Giese",
+      "Simen Heggest\u00f8yl",
+      "Ahmet Soylu",
+      "Arild Waaler"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#journal_10",
+    "error": false
+  },
+  {
+    "title": "Quality Assessment for Linked Data: A Survey",
+    "authors": [
+      "Amrapali Zaveri",
+      "Anisa Rula",
+      "Andrea Maurino",
+      "Ricardo Pietrobon",
+      "Jens Lehmann",
+      "S\u00f6ren Auer"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#journal_5",
+    "error": false
+  },
+  {
+    "title": "Optimization Techniques for 2-hop Labeling of Dynamic Directed Acyclic Graphs",
+    "authors": [
+      "Jinhyun Ahn"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#doctoralconsortium_17",
+    "error": false
+  },
+  {
+    "title": "Ontology-based dialogue systems for improved patient HPV vaccine knowledge and perception",
+    "authors": [
+      "Muhammad Amith"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#doctoralconsortium_9",
+    "error": false
+  },
+  {
+    "title": "Linked Data processing for Embedded Devices",
+    "authors": [
+      "Le Tuan Anh"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#doctoralconsortium_2",
+    "error": false
+  },
+  {
+    "title": "Scalable Link Discovery for Modern Data-Driven Applications",
+    "authors": [
+      "Kleanthi Georgala"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#doctoralconsortium_4",
+    "error": false
+  },
+  {
+    "title": "A - Posteriori Data Integration for Life Sciences",
+    "authors": [
+      "Syed Muhammad Ali Hasnain"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#doctoralconsortium_24",
+    "error": false
+  },
+  {
+    "title": "Querying Distributed Heterogeneous Linked Data Interfaces through Reasoning",
+    "authors": [
+      "Joachim Van Herwegen"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#doctoralconsortium_12",
+    "error": false
+  },
+  {
+    "title": "Applications of Large Displays: Advancing User Support in Large Scale Ontology Alignment",
+    "authors": [
+      "Valentina Ivanova"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#doctoralconsortium_8",
+    "error": false
+  },
+  {
+    "title": "Ontology Refinement and Evaluation System based on Similarity of Is-a Hierarchies",
+    "authors": [
+      "Takeshi Masuda"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#doctoralconsortium_21",
+    "error": false
+  },
+  {
+    "title": "Improving Open Data Usability through Semantics",
+    "authors": [
+      "Sebastian Neumaier"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#doctoralconsortium_23",
+    "error": false
+  },
+  {
+    "title": "Entity-Relationship Extraction from Wikipedia Unstructured Text",
+    "authors": [
+      "Radityo Eko Prasojo"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#doctoralconsortium_18",
+    "error": false
+  },
+  {
+    "title": "Towards a distributed, scalable and real-time RDF Stream Processing engine",
+    "authors": [
+      "Xiangnan Ren"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#doctoralconsortium_20",
+    "error": false
+  },
+  {
+    "title": "Studying Metadata for better client-server trade-offs in Linked Data publishing",
+    "authors": [
+      "Miel Vander Sande"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#doctoralconsortium_10",
+    "error": false
+  },
+  {
+    "title": "Feature Generation using Ontologies during Induction of Decision Trees on Linked Data",
+    "authors": [
+      "Yordan Terziev"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html#doctoralconsortium_11",
+    "error": false
+  },
+  {
+    "title": "ISWC 2016 Accepted Papers",
+    "authors": [],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/ab/2016/iswc2016.semanticweb.org/pages/program/accepted-papers.html",
+    "error": false
+  }
+]

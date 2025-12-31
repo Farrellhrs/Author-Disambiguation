@@ -1,0 +1,364 @@
+conference_year,event_name,date
+ESWC2023,Conference Dates,2023-05-28 to 2023-06-01
+ESWC2023,Abstract Submission Deadline,2022-12-08
+ESWC2023,Paper Submission Deadline,2022-12-18
+ESWC2023,Opening of Rebuttal Period,2023-01-30
+ESWC2023,Closing of Rebuttal Period,2023-02-06
+ESWC2023,Notification to Authors,2023-02-23
+ESWC2023,Camera-ready Papers Due,2023-03-23
+ESWC2022,Conference Dates,2022-05-29 to 2022-06-02
+ESWC2022,Abstract Submission Deadline,2021-12-02
+ESWC2022,Full Paper Submission Deadline,2021-12-09
+ESWC2022,Closing of Rebuttal Period,2022-01-28
+ESWC2022,Notification of Acceptance,2022-02-21
+ESWC2022,Final Submission Deadline,2022-03-28
+ESWC2021,Conference Dates,2021-06-06 to 2021-06-10
+ESWC2021,Workshops & Tutorials,2021-06-06 to 2021-06-07
+ESWC2021,PhD Symposium,2021-06-07
+ESWC2021,Detailed Program,2021-06-08 to 2021-06-10
+ESWC2021,Posters & Demos,2021-06-09
+ESWC2021,EU Project Networking Session,2021-06-09
+ESWC2021,Abstract Submission Deadline,2020-12-11
+ESWC2021,Full Paper Submission Deadline,2020-12-18
+ESWC2021,Rebuttal Period,2021-01-25 to 2021-01-29
+ESWC2021,Notification of Acceptance,2021-02-22
+ESWC2021,Final Submission (Camera Ready),2021-03-17
+ESWC2020,Conference Dates,2020-05-31 to 2020-06-04
+ESWC2020,Abstract Submission Deadline,2019-12-04
+ESWC2020,Paper Submission Deadline,2019-12-11
+ESWC2020,Opening of Rebuttal Period,2020-01-20
+ESWC2020,Closing of Rebuttal Period,2020-01-24
+ESWC2020,Notification to Authors,2020-02-19
+ESWC2020,Camera Ready Papers Due,2020-03-18
+ESWC2019,"Abstract Submission Deadline (Research, Resources and In-Use Tracks)",2018-12-03
+ESWC2019,"Paper Submission Deadline (Research, Resources and In-Use Tracks)",2018-12-10
+ESWC2019,"Opening of Rebuttal Period (Research, Resources and In-Use Tracks)",2019-01-21
+ESWC2019,"Closing of Rebuttal Period (Research, Resources and In-Use Tracks)",2019-01-25
+ESWC2019,"Notification to Authors (Research, Resources and In-Use Tracks)",2019-02-18
+ESWC2019,"Camera Ready Papers Due (Research, Resources and In-Use Tracks)",2019-03-18
+ESWC2019,Paper Submission Deadline (Industry Track),2019-03-18
+ESWC2019,Notification to Authors (Industry Track),2019-04-10
+ESWC2019,Camera Ready Papers Due (Industry Track),2019-05-02
+ESWC2019,Tutorial Proposals Due,2018-11-23
+ESWC2019,Notification of Acceptance (Tutorials),2018-12-03
+ESWC2019,Tutorial Website Due,2018-12-20
+ESWC2019,Tutorial Material Due,2019-05-03
+ESWC2019,Tutorial Days,2019-06-02 to 2019-06-03
+ESWC2019,Workshop Proposals Due,2018-11-23
+ESWC2019,Notification of Acceptance (Workshops),2018-12-03
+ESWC2019,Workshop Website Due,2018-12-20
+ESWC2019,Workshop Camera-Ready Proceedings Due,2019-05-03
+ESWC2019,Workshop Days,2019-06-02 to 2019-06-03
+ESWC2019,Posters and Demos Submission Deadline,2019-03-20
+ESWC2019,Posters and Demos Notification of Acceptance,2019-04-10
+ESWC2019,Posters and Demos Camera-Ready Paper,2019-05-02
+ESWC2019,Ph.D. Symposium Submission Deadline,2019-02-15
+ESWC2019,Ph.D. Symposium Notification of Acceptance,2019-03-15
+ESWC2019,Ph.D. Symposium Revised Version to Mentor,2019-03-29
+ESWC2019,Ph.D. Symposium Mentor’s Feedback on Paper,2019-04-12
+ESWC2019,Ph.D. Symposium Final Version,2019-05-03
+ESWC2019,Ph.D. Symposium Draft Presentation to Mentor,2019-05-10
+ESWC2019,Ph.D. Symposium Mentor’s Feedback on Presentation,2019-05-17
+ESWC2019,Ph.D. Symposium,2019-06-02
+ESWC2019,Project Networking Session Abstract Submission Deadline,2019-04-22
+ESWC2019,Project Networking Session Notification of Acceptance/Rejection,2019-05-06
+ESWC2019,Challenges Proposals Due,2018-12-15
+ESWC2019,Notification of Acceptance (Challenges),2018-01-07
+ESWC2019,Training Data Ready Available and Challenges Calls for Papers Sent,2019-02-07
+ESWC2019,Challenge Papers Submission Deadline,2019-03-20
+ESWC2019,Notifications Sent to Participants and Invitations to Submit Task Results (Challenges),2019-04-10
+ESWC2019,Camera-Ready Papers for the Conference (Challenges),2019-04-30
+ESWC2018,Abstract submission,2018-01-05
+ESWC2018,Paper submission,2018-01-12
+ESWC2018,Opening of rebuttal period,2018-02-16
+ESWC2018,Closing of rebuttal period,2018-02-21
+ESWC2018,Notification to authors,2018-03-02
+ESWC2018,Camera ready papers due,2018-03-23
+ESWC2018,Workshop proposals due,2017-12-06
+ESWC2018,Notification of acceptance (Workshops),2017-12-31
+ESWC2018,Workshop website due,2018-01-19
+ESWC2018,Workshop camera-ready proceedings due,2018-05-01
+ESWC2018,Workshop days,2018-06-03 to 2018-06-04
+ESWC2018,Tutorial proposals due,2017-12-06
+ESWC2018,Notification of acceptance (Tutorials),2017-12-31
+ESWC2018,Tutorial website due,2018-01-19
+ESWC2018,Tutorial material due,2018-05-01
+ESWC2018,Tutorial days,2018-06-03 to 2018-06-04
+ESWC2018,Challenges proposals due,2017-12-22
+ESWC2018,Challenges chosen/merged – notification to organizers sent,2017-12-29
+ESWC2018,Training data ready and challenges Calls for Papers,2018-02-12
+ESWC2018,Challenge papers submission deadline (5 pages document),2018-03-30
+ESWC2018,Challenge paper reviews,2018-04-26
+ESWC2018,Notifications sent to participants and invitations to submit task results,2018-04-30
+ESWC2018,Test data (and other participation tools) published,2018-05-07
+ESWC2018,Camera ready papers for the conference (5 pages document),2018-05-14
+ESWC2018,Camera ready paper for the challenge post proceedings (15 pages document),2018-07-06
+ESWC2018,PhD Symposium Submission Deadline,2018-03-13
+ESWC2018,PhD Symposium Notification of Acceptance,2018-04-10
+ESWC2018,PhD Symposium Revised version to mentor,2018-04-17
+ESWC2018,PhD Symposium Mentor’s feedback on paper,2018-04-24
+ESWC2018,PhD Symposium Camera-Ready Paper,2018-05-02
+ESWC2018,PhD Symposium Draft presentation to mentor,2018-05-15
+ESWC2018,PhD Symposium Mentor’s feedback on presentation,2018-05-22
+ESWC2018,PhD Symposium Conference,2018-06-03 to 2018-06-07
+ESWC2018,Posters and Demos Submission Deadline,2018-03-20
+ESWC2018,Posters and Demos Notification of Acceptance,2018-04-10
+ESWC2018,Posters and Demos Camera-Ready Paper,2018-05-02
+ESWC2018,Workshops Proposals due,2017-12-06
+ESWC2018,Tutorials Proposals due,2017-12-06
+ESWC2018,Project Networking Abstract submission deadline,2018-04-27
+ESWC2018,Project Networking Notification of acceptance/rejection,2018-05-04
+ESWC2018,Industry Track Deadline for submissions,2018-04-06
+ESWC2018,Industry Track Deadline for notifications,2018-04-13
+ESWC2018,Conference Dates,2018-06-03 to 2018-06-07
+ESWC2017,Abstract Submission Deadline (Research and In-Use Tracks),2016-12-07
+ESWC2017,Full Paper Submission Deadline (Research and In-Use Tracks),2016-12-14
+ESWC2017,Authors Rebuttal (Research and In-Use Tracks),2017-01-27 to 2017-02-05
+ESWC2017,Notification of Acceptance (Research and In-Use Tracks),2017-02-20
+ESWC2017,Camera Ready (Research and In-Use Tracks),2017-03-07
+ESWC2017,Workshop Proposals Submission Deadline,2016-11-18
+ESWC2017,Workshop Proposals Notification of Acceptance,2016-12-02
+ESWC2017,Workshop Website Due,2016-12-20
+ESWC2017,Workshop Days,2017-05-28 to 2017-05-29
+ESWC2017,Tutorial Proposals Due,2016-11-18
+ESWC2017,Tutorial Notification of Acceptance,2016-12-02
+ESWC2017,Tutorial Website Due,2016-12-16
+ESWC2017,Camera-Ready Tutorial Material Due,2017-04-21
+ESWC2017,Tutorial Days,2017-05-28 to 2017-05-29
+ESWC2017,Challenge Proposals Due,2016-11-18
+ESWC2017,Challenge Notification of Acceptance,2016-12-02
+ESWC2017,Training Data Ready and Challenges Calls for Papers Out,2017-01-13
+ESWC2017,Challenge Paper Submission Deadline,2017-03-10
+ESWC2017,PhD Symposium Submission Deadline,2016-12-14
+ESWC2017,PhD Symposium Notification of Acceptance,2017-01-20
+ESWC2017,PhD Symposium Revised Version to Mentor,2017-02-03
+ESWC2017,PhD Symposium Mentor’s Feedback on Paper,2017-02-15
+ESWC2017,PhD Symposium Final Version,2017-03-03
+ESWC2017,PhD Symposium Draft Presentation to Mentor,2017-05-05
+ESWC2017,PhD Symposium Mentor’s Feedback on Presentation,2017-05-17
+ESWC2017,PhD Symposium,2017-05-28 to 2017-05-29
+ESWC2017,Posters Submission Deadline,2017-03-13
+ESWC2017,Posters Notification of Acceptance,2017-04-07
+ESWC2017,Posters Camera-Ready Paper,2017-04-30
+ESWC2017,Demos Submission Deadline,2017-03-13
+ESWC2017,Demos Notification of Acceptance,2017-04-07
+ESWC2017,Demos Camera-Ready Paper,2017-04-30
+ESWC2016,Abstract Submission Deadline (Research and In-Use Tracks),2015-12-11
+ESWC2016,Full Paper Submission Deadline (Research and In-Use Tracks),2015-12-18
+ESWC2016,Authors Rebuttal (Research and In-Use Tracks),2016-01-29 to 2016-02-05
+ESWC2016,Notification of Acceptance (Research and In-Use Tracks),2016-02-22
+ESWC2016,Camera Ready (Research and In-Use Tracks),2016-03-07
+ESWC2016,Workshop Proposal Submission Deadline,2015-11-20
+ESWC2016,Workshop Proposal Notification of Acceptance,2015-12-04
+ESWC2016,Workshop Website Due,2015-12-22
+ESWC2016,Workshop Days,2016-05-29 to 2016-05-30
+ESWC2016,Tutorial Proposals Due,2015-11-20
+ESWC2016,Tutorial Notification of Acceptance,2015-12-04
+ESWC2016,Tutorial Website Due,2015-12-18
+ESWC2016,Tutorial Camera-Ready Material Due,2016-04-22
+ESWC2016,Tutorial Days,2016-05-29 to 2016-05-30
+ESWC2016,ESWC Challenges Training Data Ready and Calls for Papers Sent,2016-01-15
+ESWC2016,ESWC Challenges Paper Submission Deadline,2016-03-21
+ESWC2016,ESWC Challenges Paper Reviews Due,2016-04-05
+ESWC2016,ESWC Challenges Notification Sent to Participants,2016-04-08
+ESWC2016,ESWC Challenges Camera Ready Papers Due,2016-04-24
+ESWC2016,PhD Symposium Submission Deadline,2015-12-18
+ESWC2016,PhD Symposium Notification of Acceptance,2016-01-24
+ESWC2016,PhD Symposium Revised Version to Mentor,2016-02-07
+ESWC2016,PhD Symposium Mentor’s Feedback on Paper,2016-02-19
+ESWC2016,PhD Symposium Final Version,2016-03-07
+ESWC2016,PhD Symposium Draft Presentation to Mentor,2016-05-10
+ESWC2016,PhD Symposium Mentor’s Feedback on Presentation,2016-05-20
+ESWC2016,PhD Symposium,2016-05-30
+ESWC2016,ESWC Posters Submission Deadline,2016-03-10
+ESWC2016,ESWC Posters Notification of Acceptance,2016-04-04
+ESWC2016,ESWC Posters Camera-Ready Paper,2016-04-18
+ESWC2016,ESWC Demos Submission Deadline,2016-03-10
+ESWC2016,ESWC Demos Notification of Acceptance,2016-04-04
+ESWC2016,ESWC Demos Camera-Ready Paper,2016-04-18
+ESWC2016,EU Project Networking Abstract Submission Deadline,2016-04-22
+ESWC2016,EU Project Networking Notification of Acceptance/Rejection,2016-04-25
+ESWC2016,EU Project Networking Session,2016-06-01
+ESWC2015,Abstract Submission Deadline (Research and In-Use Tracks),2015-01-17
+ESWC2015,Full Paper Submission Deadline (Research and In-Use Tracks),2015-01-19
+ESWC2015,Authors Rebuttal (Research and In-Use Tracks),2015-02-18 to 2015-02-24
+ESWC2015,Notification of Acceptance (Research and In-Use Tracks),2015-03-09
+ESWC2015,Camera Ready (Research and In-Use Tracks),2015-03-18
+ESWC2015,Submission Deadline (Demos),2015-03-13
+ESWC2015,Notification of Acceptance (Demos),2015-04-06
+ESWC2015,Camera-Ready Paper (Demos),2015-04-20
+ESWC2015,Submission Deadline (Workshops),2015-03-16
+ESWC2015,Notification of Acceptance (Workshops),2015-04-03
+ESWC2015,Camera-Ready Version (Workshops),2015-04-17
+ESWC2015,Workshop Days,2015-05-31 to 2015-06-01
+ESWC2015,Proposals Due (Tutorials),2014-12-05
+ESWC2015,Notification of Acceptance (Tutorials),2014-12-15
+ESWC2015,Tutorial Website Online,2014-12-22
+ESWC2015,Tutorial Materials Uploaded,2015-04-22
+ESWC2015,Tutorial Days,2015-05-31 to 2015-06-01
+ESWC2015,Submission Deadline (Posters),2015-03-13
+ESWC2015,Notification of Acceptance (Posters),2015-04-06
+ESWC2015,Camera-Ready Paper (Posters),2015-04-20
+ESWC2015,Submission Deadline (PhD Symposium),2015-01-12
+ESWC2015,Notification of Acceptance (PhD Symposium),2015-02-09
+ESWC2015,Revised Version of Submission to Mentor (PhD Symposium),2015-02-26
+ESWC2015,Final Version (PhD Symposium),2015-03-13
+ESWC2015,Draft Presentation to Mentor (PhD Symposium),2015-05-12
+ESWC2015,One ODF Slide Submission (Minute of Madness),2015-05-31
+ESWC2015,Minute of Madness Session,2015-06-02
+ESWC2014,Abstract Submission Deadline (Research and In-Use Tracks),2014-01-08
+ESWC2014,Full Paper Submission Deadline (Research and In-Use Tracks),2014-01-13
+ESWC2014,Authors Rebuttal Period (Research and In-Use Tracks),2014-02-19 to 2014-02-21
+ESWC2014,Notification of Acceptance (Research and In-Use Tracks),2014-02-26
+ESWC2014,Camera Ready Due (Research and In-Use Tracks),2014-03-10
+ESWC2014,Workshop/Tutorial Proposals Due,2013-11-22
+ESWC2014,Notification of Acceptance (Workshops and Tutorials),2013-12-06
+ESWC2014,Workshop Website Due,2013-12-16
+ESWC2014,Workshop Camera-Ready Proceedings Due,2014-04-25
+ESWC2012,Conference Dates,2012-05-27 to 2012-05-31
+ESWC2012,Workshop and Tutorial Day,2012-05-27
+ESWC2012,Workshop and Tutorial Day,2012-05-28
+ESWC2011,Abstract Submission Deadline (Call for Papers),2010-12-13
+ESWC2011,Full Paper Submission Deadline (Call for Papers),2010-12-13
+ESWC2011,Notification of Acceptance/Rejection (Call for Papers),2011-02-21
+ESWC2011,Camera Ready Papers Due (Call for Papers),2011-03-07
+ESWC2011,Poster Submission Deadline,2011-02-28
+ESWC2011,Notification of Acceptance/Rejection (Posters),2011-04-04
+ESWC2011,Camera Ready (Posters),2011-04-15
+ESWC2011,System Demonstrations Submission Deadline,2011-02-01
+ESWC2011,Notification of Acceptance/Rejection (System Demonstrations),2011-02-14
+ESWC2011,Camera Ready Version (System Demonstrations),2011-03-07
+ESWC2011,Tutorial Proposal Submission Deadline,2011-01-09
+ESWC2011,Notification of Acceptance/Rejection (Tutorials),2011-01-23
+ESWC2011,Deadline for Receipt of URL for Tutorial Web Page,2011-02-06
+ESWC2011,Camera Ready Tutorial Material Submission,2011-04-24
+ESWC2011,Tutorial Days at the Conference,2011-05-29 to 2011-05-30
+ESWC2011,Panel Submission Deadline,2011-01-17
+ESWC2011,Workshop Proposals Due,2010-12-10
+ESWC2011,Notification of Acceptance/Rejection (Workshops),2010-12-23
+ESWC2011,Workshop Website Due,2011-01-07
+ESWC2011,Workshop Camera-ready Proceedings Due,2011-05-02
+ESWC2011,Workshop Day,2011-05-29 to 2011-05-30
+ESWC2011,AI Mashup Challenge Submission Deadline,2011-04-01
+ESWC2011,PhD Symposium Submission Deadline,2011-01-13
+ESWC2011,Notification of Acceptance/Rejection (PhD Symposium),2011-02-24
+ESWC2011,Camera Ready (PhD Symposium),2011-03-10
+ESWC2010,Research Track Abstract Submission Deadline,2009-12-15
+ESWC2010,Research Track Full Paper Submission Deadline,2009-12-22
+ESWC2010,Research Track Notification of Acceptance,2010-02-24
+ESWC2010,Research Track Camera Ready Due,2010-03-10
+ESWC2010,Conference Dates,2010-05-30 to 2010-06-03
+ESWC2010,Workshop Proposals Due,2009-12-08
+ESWC2010,Workshop Notification of Acceptance,2009-12-20
+ESWC2010,Workshop Website Due,2010-01-08
+ESWC2010,Workshop Proceedings Camera Ready Due,2010-05-02
+ESWC2010,Workshop Day,2010-05-30
+ESWC2010,Workshop Day,2010-05-31
+ESWC2010,Tutorial Proposal Submissions,2009-01-04
+ESWC2010,Tutorial Notification of Acceptance/Rejection,2010-01-18
+ESWC2010,Tutorial Camera Ready Notes Submissions,2010-04-26
+ESWC2010,Tutorial Days at the Conference,2010-05-30 to 2010-05-31
+ESWC2010,News from the Front Project Submissions,2010-02-12
+ESWC2010,News from the Front Notification of Acceptance/Rejection,2010-02-26
+ESWC2010,News from the Front Submission of Presentation,2010-05-15
+ESWC2010,News from the Front Matchmaking Profiles Online,2010-05-15
+ESWC2010,News from the Front Day at the Conference,2010-05-31
+ESWC2010,PhD Symposium Submission Deadline,2010-01-15
+ESWC2010,PhD Symposium Notification of Acceptance,2010-02-24
+ESWC2010,PhD Symposium Camera Ready Due,2010-03-10
+ESWC2010,PhD Symposium Day,2010-05-31
+ESWC2010,Poster Submission Deadline,2010-03-22
+ESWC2010,Poster Notification of Acceptance,2010-04-19
+ESWC2010,Poster Camera Ready Due,2010-05-10
+ESWC2010,Demonstration Submission Deadline,2010-01-25
+ESWC2010,Demonstration Notification of Acceptance,2010-02-26
+ESWC2010,Demonstration Camera Ready Due,2010-03-10
+ESWC2009,Abstract Submission Deadline,2008-12-08
+ESWC2009,Full Paper Submission Deadline,2008-12-15
+ESWC2009,Paper Notification of Acceptance,2009-02-23
+ESWC2009,Paper Camera Ready Due,2009-03-09
+ESWC2009,Demo Submission Deadline,2009-01-23
+ESWC2009,Demo Notification of Acceptance,2009-02-23
+ESWC2009,Demo Camera Ready Due,2009-03-09
+ESWC2009,Poster Submission Deadline,2009-03-23
+ESWC2009,Poster Notification of Acceptance,2009-04-20
+ESWC2009,Poster Camera Ready Due,2009-05-11
+ESWC2009,In-Use Track Submission Deadline,2008-12-17
+ESWC2009,In-Use Track Notification of Acceptance,2009-02-23
+ESWC2009,In-Use Track Camera Ready Due,2009-03-09
+ESWC2009,Workshop Proposal Submission Deadline,2008-11-22
+ESWC2009,Workshop Notification of Acceptance,2008-12-08
+ESWC2009,Tutorial Proposal Submission Deadline,2009-01-07
+ESWC2009,Tutorial Notification of Acceptance,2009-01-21
+ESWC2009,Panel Proposal Submission Deadline,2009-02-02
+ESWC2009,Panel Notification of Acceptance,2009-02-23
+ESWC2009,Final Panel Description Due,2009-03-09
+ESWC2009,PhD Symposium Submission Deadline,2009-01-16
+ESWC2009,PhD Symposium Notification of Acceptance,2009-02-23
+ESWC2009,PhD Symposium Camera Ready Due,2009-03-09
+ESWC2009,PhD Student Grant Application Deadline,2009-03-16
+ESWC2009,PhD Symposium Date,2009-06-01
+ESWC2008,Abstract Submission Deadline,2007-12-07
+ESWC2008,Full Paper Submission Deadline,2007-12-14
+ESWC2008,Notification of Acceptance (Papers),2008-02-29
+ESWC2008,Camera Ready Due (Papers),2008-03-14
+ESWC2008,Demo Submission Deadline,2008-01-17
+ESWC2008,Notification of Acceptance (Demos),2008-02-29
+ESWC2008,Camera Ready Due (Demos),2008-03-14
+ESWC2008,Poster Submission Deadline,2008-03-14
+ESWC2008,Notification of Acceptance (Posters),2008-04-11
+ESWC2008,Camera Ready Due (Posters),2008-05-09
+ESWC2008,Early Registration Deadline,2008-04-15
+ESWC2008,Late Registration Period,2008-04-16 to 2008-05-25
+ESWC2008,On-site Registration Begins,2008-05-26
+ESWC2008,Workshop Proposal Submission Deadline,2007-12-01
+ESWC2008,Notification of Acceptance (Workshops),2007-12-15
+ESWC2008,Tutorial Proposal Submission Deadline,2008-01-07
+ESWC2008,Notification of Acceptance (Tutorials),2008-01-21
+ESWC2008,Panel Proposal Submission Deadline,2008-02-08
+ESWC2008,Notification of Acceptance (Panels),2008-02-29
+ESWC2008,Final Panel Description Due,2008-03-14
+ESWC2008,PhD Symposium Submission Deadline,2008-03-07
+ESWC2008,Notification of Acceptance (PhD Symposium),2008-04-04
+ESWC2008,Camera Ready Due (PhD Symposium),2008-04-25
+ESWC2007,Abstract Submission,2006-12-08
+ESWC2007,Full Paper Submission [extended],2006-12-18
+ESWC2007,Notification,2007-02-26
+ESWC2007,Camera Ready,2007-03-16
+ESWC2007,Conference,2007-06-03 to 2007-06-07
+ESWC2007,Workshop Proposals Due,2006-11-30
+ESWC2007,Workshop Notification,2006-12-11
+ESWC2007,URL for Workshop Website Due,2007-01-21
+ESWC2007,Workshop Camera-Ready Proceedings,2007-05-14
+ESWC2007,Workshop,2007-06-06 to 2007-06-07
+ESWC2007,Tutorial Submissions Due,2007-01-10
+ESWC2007,Tutorial Acceptance,2007-01-18
+ESWC2007,Tutorial Handouts Due,2007-03-31
+ESWC2007,Tutorial Camera-Ready Proceedings,2007-05-14
+ESWC2007,Tutorial Presentation Date,2007-06-03
+ESWC2007,"Demos, Late Breaking Posters Deadline",2007-04-02
+ESWC2007,"Demos, Late Breaking Posters Notification",2007-05-02
+ESWC2007,"Demos, Late Breaking Posters Camera Ready",2007-05-04
+ESWC2007,PhD Symposium Paper Submission Deadline,2007-03-02
+ESWC2007,PhD Symposium Notification of Acceptance,2007-04-02
+ESWC2007,PhD Symposium Camera Ready Versions,2007-04-13
+ESWC2007,PhD Symposium,2007-06-06
+ESWC2006,Paper Submission Deadline,2005-11-28
+ESWC2006,Paper Notification of Acceptance,2006-02-15
+ESWC2006,Paper Camera-Ready Deadline,2006-03-24
+ESWC2006,Tutorial/Workshop Submission Deadline,2005-11-28
+ESWC2006,Tutorial/Workshop Notification of Acceptance,2005-12-19
+ESWC2006,Poster/Demo Proposal Submission Deadline,2006-03-01
+ESWC2006,Poster/Demo Notification of Acceptance,2006-04-07
+ESWC2006,Poster/Demo Camera-Ready Deadline,2006-05-02
+ESWC2006,Conference Dates,2006-06-11 to 2006-06-14
+ESWC2005,Tutorial handouts due,2005-04-30
+ESWC2005,Workshop proceedings due,2005-05-07
+ESWC2005,Poster/Demo Acceptance Notification,2005-04-08
+ESWC2005,Poster/Demo Camera ready abstracts due,2005-04-20
+ESWC2005,Early Registration closes,2005-04-15
+ESWC2005,Regular Registration closes,2005-05-14
+ESWC2005,On-site Registration,2005-05-28 to 2005-05-31
+ESWC2005,Tutorials,2005-05-29
+ESWC2005,Proposal Submission,2004-12-15
+ESWC2005,Acceptance Notification,2005-01-12

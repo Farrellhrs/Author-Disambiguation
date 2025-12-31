@@ -1,0 +1,7 @@
+{
+    "id": "Q59845193",
+    "name": "Jeff Z. Pan",
+    "confidence": 0.92,
+    "reasoning": "The target researcher, Jeff Z. Pan, is known for work in the Semantic Web field and is currently affiliated with the University of Edinburgh. The top candidate (Q59845193) matches exactly on name and field (Semantic Web), and has a closely related UK university affiliation (University of Aberdeen). Career moves between UK universities in this domain are common, and there is no evidence suggesting this is a different person. The alternative candidate (Q130835253) lacks descriptive data, making it less likely to be a match. Based on topic, name, and UK academic context, Q59845193 strongly aligns with the target, but there is a slight mismatch in university, lowering confidence slightly below 1.0.",
+    "flag_human_reviewed": false
+}

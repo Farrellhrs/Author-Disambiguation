@@ -1,0 +1,764 @@
+{
+  "disambiguated_at": "2025-12-12T23:52:24.801915",
+  "authors": [
+    {
+      "matched_orcid": null,
+      "confidence": "error",
+      "reason": "'NoneType' object does not support item assignment",
+      "paper": "OSKGC: A benchmark for Ontology Schema-based Knowledge Graph Construction from Text",
+      "metadata": {
+        "name": "Dali Wang",
+        "affiliations": "Waseda University"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "error",
+      "reason": "'NoneType' object does not support item assignment",
+      "paper": "OSKGC: A benchmark for Ontology Schema-based Knowledge Graph Construction from Text",
+      "metadata": {
+        "name": "Mizuho Iwaihara",
+        "affiliations": "Waseda University"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "error",
+      "reason": "Expecting value: line 1 column 1 (char 0)",
+      "paper": "Towards Evaluating Knowledge Graph Construction and Ontology Learning with LLMs without Test Data Leakage",
+      "metadata": {
+        "name": "Heiko Paulheim",
+        "affiliations": "University of Mannheim, Germany"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "low",
+      "reason": "No candidates have matching affiliations or co-author networks with the author. The name 'Julien Plu' is common, and the affiliations do not align with 'LettrIA, Paris, France'.",
+      "paper": "Text2KGBench-LettrIA: A Refined Benchmark for Text2Graph Systems",
+      "metadata": {
+        "name": "Julien Plu",
+        "affiliations": "Research Scientist, Lettria",
+        "email": "Verified email at eurecom.fr",
+        "website": "https://jplu.github.io/",
+        "interests": [
+          {
+            "title": "Semantic Web",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:semantic_web",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Asemantic_web"
+          },
+          {
+            "title": "Machine Learning",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:machine_learning",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Amachine_learning"
+          },
+          {
+            "title": "Natural Language Processing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anatural_language_processing"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=7QWkt_QAAAAJ&citpid=1",
+        "id": "7QWkt_QAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "low",
+      "reason": "No name match with candidates, and affiliations do not align with the author's affiliation in the paper.",
+      "paper": "Text2KGBench-LettrIA: A Refined Benchmark for Text2Graph Systems",
+      "metadata": {
+        "name": "Julien Plu",
+        "affiliations": "Research Scientist, Lettria",
+        "email": "Verified email at eurecom.fr",
+        "website": "https://jplu.github.io/",
+        "interests": [
+          {
+            "title": "Semantic Web",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:semantic_web",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Asemantic_web"
+          },
+          {
+            "title": "Machine Learning",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:machine_learning",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Amachine_learning"
+          },
+          {
+            "title": "Natural Language Processing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anatural_language_processing"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=7QWkt_QAAAAJ&citpid=1",
+        "id": "7QWkt_QAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "low",
+      "reason": "The name matches but the affiliations do not align with 'LettrIA, Paris, France', and there is no co-author overlap with the candidates' known publications.",
+      "paper": "Text2KGBench-LettrIA: A Refined Benchmark for Text2Graph Systems",
+      "metadata": {
+        "name": "Julien Plu",
+        "affiliations": "Research Scientist, Lettria",
+        "email": "Verified email at eurecom.fr",
+        "website": "https://jplu.github.io/",
+        "interests": [
+          {
+            "title": "Semantic Web",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:semantic_web",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Asemantic_web"
+          },
+          {
+            "title": "Machine Learning",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:machine_learning",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Amachine_learning"
+          },
+          {
+            "title": "Natural Language Processing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anatural_language_processing"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=7QWkt_QAAAAJ&citpid=1",
+        "id": "7QWkt_QAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "low",
+      "reason": "There is no strong match in name, affiliation, or co-author network. The affiliations of the candidates do not align with 'LettrIA, Paris, France', and there is no overlap in co-authors.",
+      "paper": "Text2KGBench-LettrIA: A Refined Benchmark for Text2Graph Systems",
+      "metadata": {
+        "name": "Julien Plu",
+        "affiliations": "Research Scientist, Lettria",
+        "email": "Verified email at eurecom.fr",
+        "website": "https://jplu.github.io/",
+        "interests": [
+          {
+            "title": "Semantic Web",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:semantic_web",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Asemantic_web"
+          },
+          {
+            "title": "Machine Learning",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:machine_learning",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Amachine_learning"
+          },
+          {
+            "title": "Natural Language Processing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anatural_language_processing"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=7QWkt_QAAAAJ&citpid=1",
+        "id": "7QWkt_QAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": "0000-0003-3094-5585",
+      "confidence": "high",
+      "reason": "The name 'Pasquale Lisena' matches with 'Pasquale', and the affiliation 'EURECOM' is consistent with the candidate's affiliations. There is a strong alignment in both name and affiliation.",
+      "paper": "Text2KGBench-LettrIA: A Refined Benchmark for Text2Graph Systems",
+      "metadata": {
+        "name": "Pasquale Lisena",
+        "affiliations": "EURECOM",
+        "email": "Verified email at eurecom.fr",
+        "website": "http://pasqlisena.github.io/",
+        "interests": [
+          {
+            "title": "Knowledge Graphs",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:knowledge_graphs",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aknowledge_graphs"
+          },
+          {
+            "title": "Semantic Web",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:semantic_web",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Asemantic_web"
+          },
+          {
+            "title": "Digital Humanities",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:digital_humanities",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Adigital_humanities"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=4PaN88cAAAAJ&citpid=3",
+        "id": "4PaN88cAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": "0000-0003-1377-8279",
+      "confidence": "high",
+      "reason": "The name 'Thibault' matches with 'Thibault Ehrhart', and the affiliation 'EURECOM' is consistent with the author's affiliation. This strong alignment supports a high confidence match.",
+      "paper": "Text2KGBench-LettrIA: A Refined Benchmark for Text2Graph Systems",
+      "metadata": {
+        "name": "Thibault Ehrhart",
+        "affiliations": "EURECOM",
+        "email": "Verified email at eurecom.fr",
+        "interests": [
+          {
+            "title": "Artificial Intelligence",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:artificial_intelligence",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aartificial_intelligence"
+          },
+          {
+            "title": "Semantic Web",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:semantic_web",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Asemantic_web"
+          },
+          {
+            "title": "Natural Language Processing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anatural_language_processing"
+          },
+          {
+            "title": "Knowledge Graph",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:knowledge_graph",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aknowledge_graph"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=WoKwu88AAAAJ&citpid=1",
+        "id": "WoKwu88AAAAJ"
+      }
+    },
+    {
+      "matched_orcid": "0000-0003-0457-1436",
+      "confidence": "high",
+      "reason": "The name 'Rapha\u00ebl' matches exactly, and the affiliation 'EURECOM' is consistent with the author's affiliation. This indicates a strong match.",
+      "paper": "Text2KGBench-LettrIA: A Refined Benchmark for Text2Graph Systems",
+      "metadata": {
+        "name": "Giuseppe Rizzo",
+        "affiliations": "LINKS Foundation",
+        "email": "Verified email at linksfoundation.com",
+        "website": "http://giusepperizzo.github.com/",
+        "interests": [
+          {
+            "title": "Artificial Intelligence",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:artificial_intelligence",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aartificial_intelligence"
+          },
+          {
+            "title": "Natural Language Processing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anatural_language_processing"
+          },
+          {
+            "title": "Semantics",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:semantics",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Asemantics"
+          },
+          {
+            "title": "Machine Learning",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:machine_learning",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Amachine_learning"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=1pG7J3cAAAAJ&citpid=6",
+        "id": "1pG7J3cAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": "0000-0002-8880-6601",
+      "confidence": "high",
+      "reason": "The name 'Alex Clay' matches with the affiliation 'City St George's, University of London' which is also listed under the candidate Alistair. The co-authors include 'A Clay', suggesting a strong connection.",
+      "paper": "Noise or Nuance: An Investigation Into Useful Information and Filtering For LLM Driven AKBC",
+      "metadata": {
+        "name": "Alex Clay",
+        "affiliations": "PhD Student, City St George's, University of London",
+        "email": "Verified email at city.ac.uk",
+        "interests": [
+          {
+            "title": "Artificial Intelligence",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:artificial_intelligence",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aartificial_intelligence"
+          },
+          {
+            "title": "Knowledge Graphs",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:knowledge_graphs",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aknowledge_graphs"
+          },
+          {
+            "title": "Natural Language Processing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anatural_language_processing"
+          }
+        ],
+        "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_128.png",
+        "id": "uIoLeicAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": "0000-0002-8880-6601",
+      "confidence": "medium",
+      "reason": "The candidate has an affiliation with City St George's, University of London, which matches the author's affiliation. However, the name does not match, and there is no strong co-author overlap.",
+      "paper": "Noise or Nuance: An Investigation Into Useful Information and Filtering For LLM Driven AKBC",
+      "metadata": {
+        "name": "Alex Clay",
+        "affiliations": "PhD Student, City St George's, University of London",
+        "email": "Verified email at city.ac.uk",
+        "interests": [
+          {
+            "title": "Artificial Intelligence",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:artificial_intelligence",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aartificial_intelligence"
+          },
+          {
+            "title": "Knowledge Graphs",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:knowledge_graphs",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aknowledge_graphs"
+          },
+          {
+            "title": "Natural Language Processing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anatural_language_processing"
+          }
+        ],
+        "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_128.png",
+        "id": "uIoLeicAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "error",
+      "reason": "'NoneType' object does not support item assignment",
+      "paper": "Noise or Nuance: An Investigation Into Useful Information and Filtering For LLM Driven AKBC",
+      "metadata": {
+        "name": "Pranava Madhyastha",
+        "affiliations": "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom"
+      }
+    },
+    {
+      "matched_orcid": "0000-0002-7081-374X",
+      "confidence": "high",
+      "reason": "The name 'Gaurav Negi' matches the co-author 'G Negi', and the affiliation 'Insight Research Ireland Centre for Data Analytics, Data Science Institute, University of Galway' is closely related to the candidate's affiliations with 'Insight Centre for Data Analytics' and 'National University of Ireland Galway'.",
+      "paper": "Towards Temporal Knowledge-Base Creation for Fine-Grained Opinion Analysis with Language Models",
+      "metadata": {
+        "name": "Omnia Zayed",
+        "affiliations": "Postdoctoral Researcher, Data Science Institute, National University of Ireland Galway",
+        "email": "Verified email at insightcentre.org",
+        "website": "https://ie.linkedin.com/in/omnia-zayed-296b3726",
+        "interests": [
+          {
+            "title": "Natural Language Processing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anatural_language_processing"
+          },
+          {
+            "title": "Text Mining",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:text_mining",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Atext_mining"
+          },
+          {
+            "title": "Computational Linguistics",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:computational_linguistics",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Acomputational_linguistics"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=5Eu_ZSwAAAAJ&citpid=2",
+        "id": "5Eu_ZSwAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": "0000-0002-9800-9833",
+      "confidence": "high",
+      "reason": "The name 'Atul Kr.' closely matches 'Atul Kr. Ojha', and the affiliation includes 'University of Galway', which is part of the author's current affiliation. This suggests a strong match.",
+      "paper": "Towards Temporal Knowledge-Base Creation for Fine-Grained Opinion Analysis with Language Models",
+      "metadata": {
+        "name": "Atul Kr. Ojha",
+        "affiliations": "Insight Research Ireland Centre for Data Analytics, DSI, University of Galway",
+        "email": "Verified email at insightcentre.org",
+        "website": "https://www.universityofgalway.ie/science-engineering/staff-profiles/atulkumarojha/",
+        "interests": [
+          {
+            "title": "Natural Language Processing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anatural_language_processing"
+          },
+          {
+            "title": "Machine Translation",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:machine_translation",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Amachine_translation"
+          },
+          {
+            "title": "UD",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:ud",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aud"
+          },
+          {
+            "title": "Corpus Mining",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:corpus_mining",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Acorpus_mining"
+          },
+          {
+            "title": "Indian Languages Corpora",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:indian_languages_corpora",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aindian_languages_corpora"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=nY_o0hMAAAAJ&citpid=7",
+        "id": "nY_o0hMAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "error",
+      "reason": "Expecting value: line 1 column 1 (char 0)",
+      "paper": "Towards Temporal Knowledge-Base Creation for Fine-Grained Opinion Analysis with Language Models",
+      "metadata": {
+        "name": "Omnia Zayed",
+        "affiliations": "Insight Research Ireland Centre for Data Analytics, Data Science Institute, University of Galway"
+      }
+    },
+    {
+      "matched_orcid": "0000-0002-7081-374X",
+      "confidence": "high",
+      "reason": "The name 'Paul Buitelaar' does not match any candidate, but the affiliation 'Insight Research Ireland Centre for Data Analytics' is closely related to 'Insight Centre for Data Analytics, National University of Ireland Galway' of candidate Vladimir, who also has a strong affiliation with the same institution. The co-authors listed have potential overlaps with the research network of the candidate.",
+      "paper": "Towards Temporal Knowledge-Base Creation for Fine-Grained Opinion Analysis with Language Models",
+      "metadata": {
+        "name": "Jorge Gracia",
+        "affiliations": "University of Zaragoza",
+        "email": "Verified email at unizar.es",
+        "website": "http://jogracia.url.ph/web/",
+        "interests": [
+          {
+            "title": "Semantic Web",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:semantic_web",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Asemantic_web"
+          },
+          {
+            "title": "Ontologies",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:ontologies",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aontologies"
+          },
+          {
+            "title": "Linguistic Linked Data",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:linguistic_linked_data",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Alinguistic_linked_data"
+          },
+          {
+            "title": "Ontology Matching",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:ontology_matching",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aontology_matching"
+          },
+          {
+            "title": "Query interpretation",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:query_interpretation",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aquery_interpretation"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=6oqGHuIAAAAJ&citpid=3",
+        "id": "6oqGHuIAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "error",
+      "reason": "'NoneType' object does not support item assignment",
+      "paper": "Qualitative Coding in the Age of AI: An Ontology-Driven Approach",
+      "metadata": {
+        "name": "Daniil Dobriy",
+        "affiliations": "Vienna University of Economics and Business, Austria"
+      }
+    },
+    {
+      "matched_orcid": "0000-0001-5670-1146",
+      "confidence": "high",
+      "reason": "The name 'Axel' matches with 'Axel Polleres', and the affiliation includes 'Vienna University of Economics and Business', which is the same as the author's affiliation.",
+      "paper": "Qualitative Coding in the Age of AI: An Ontology-Driven Approach",
+      "metadata": {
+        "name": "Axel Polleres",
+        "affiliations": "Vienna University of Economics and Business (WU - Wirtschaftsuniversit\u00e4t Wien)",
+        "email": "Verified email at wu.ac.at",
+        "website": "http://www.polleres.net/",
+        "interests": [
+          {
+            "title": "Data & Knowledge Management",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:data_%26_knowledge_management",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Adata_%2526_knowledge_management"
+          },
+          {
+            "title": "Artificial Intelligence",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:artificial_intelligence",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aartificial_intelligence"
+          },
+          {
+            "title": "Logic Programming",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:logic_programming",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Alogic_programming"
+          },
+          {
+            "title": "Semantic Web",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:semantic_web",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Asemantic_web"
+          },
+          {
+            "title": "Knowledge Graphs",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:knowledge_graphs",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aknowledge_graphs"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=R-SmVOYAAAAJ&citpid=4",
+        "id": "R-SmVOYAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "error",
+      "reason": "Expecting value: line 1 column 1 (char 0)",
+      "paper": "LM-KBC 2025: 4th Challenge on Knowledge Base Construction from Pre-trained Language Models",
+      "metadata": {
+        "name": "Jan-Christoph Kalo",
+        "affiliations": "University of Amsterdam"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "error",
+      "reason": "Expecting value: line 1 column 1 (char 0)",
+      "paper": "LM-KBC 2025: 4th Challenge on Knowledge Base Construction from Pre-trained Language Models",
+      "metadata": {
+        "name": "Simon Razniewski",
+        "affiliations": "ScaDS.AI & TU Dresden"
+      }
+    },
+    {
+      "matched_orcid": "0000-0001-5430-1624",
+      "confidence": "high",
+      "reason": "The name 'Bohui' matches 'Bohui Zhang', and the affiliation 'King's College London' is identical. This strong alignment in name and affiliation, along with the absence of conflicting information, supports a high confidence match.",
+      "paper": "LM-KBC 2025: 4th Challenge on Knowledge Base Construction from Pre-trained Language Models",
+      "metadata": {
+        "name": "Hung Wan Kot",
+        "affiliations": "Chinese University of Hong Kong",
+        "email": "Verified email at cuhk.edu.hk",
+        "website": "https://sites.google.com/site/hungwankot/",
+        "interests": [
+          {
+            "title": "Empirical asset pricing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:empirical_asset_pricing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aempirical_asset_pricing"
+          },
+          {
+            "title": "Tourism Finance",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:tourism_finance",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Atourism_finance"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=rKzOiMQAAAAJ&citpid=3",
+        "id": "rKzOiMQAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": "0000-0001-9613-6276",
+      "confidence": "high",
+      "reason": "The name 'thuan' is a variation of 'Tuan-Phong', and the affiliation 'VNU University of Engineering and Technology' matches exactly. This candidate is likely the same person.",
+      "paper": "LM-KBC 2025: 4th Challenge on Knowledge Base Construction from Pre-trained Language Models",
+      "metadata": {
+        "name": "Guido De Roeck",
+        "affiliations": "Full professor, KU Leuven, Belgium",
+        "email": "Verified email at bwk.kuleuven.be",
+        "website": "http://www.kuleuven.be/wieiswie/en/person/00010690",
+        "interests": [
+          {
+            "title": "Modal analysis",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:modal_analysis",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Amodal_analysis"
+          },
+          {
+            "title": "damage assessment",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:damage_assessment",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Adamage_assessment"
+          },
+          {
+            "title": "structural dynamics",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:structural_dynamics",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Astructural_dynamics"
+          },
+          {
+            "title": "train-bridge interaction",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:train_bridge_interaction",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Atrain_bridge_interaction"
+          },
+          {
+            "title": "numerical modelling",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:numerical_modelling",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anumerical_modelling"
+          }
+        ],
+        "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_128.png",
+        "id": "PcCjgsgAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "low",
+      "reason": "No name match and affiliations do not align with the candidate profiles. Co-authors do not overlap with known publications.",
+      "paper": "ReWiSe: Relation-Wise Self-consistency for LLM Probing",
+      "metadata": {
+        "name": "Edouard Albert-Roulhac",
+        "affiliations": "Polytechnique Montr\u00e9al (LAMA-WEST), MILA",
+        "email": "Verified email at mila.quebec",
+        "interests": [
+          {
+            "title": "Natural Language Processing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anatural_language_processing"
+          },
+          {
+            "title": "Knowledge Graph Completion",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:knowledge_graph_completion",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aknowledge_graph_completion"
+          },
+          {
+            "title": "Large Language Models",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:large_language_models",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Alarge_language_models"
+          }
+        ],
+        "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_128.png",
+        "id": "HoHrh7wAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "low",
+      "reason": "No candidates match the name 'Amal Zouaq' or have relevant affiliations. The closest candidate is 'Amal', but lacks affiliation and co-author overlap.",
+      "paper": "ReWiSe: Relation-Wise Self-consistency for LLM Probing",
+      "metadata": {
+        "name": "Alexis Brissard",
+        "affiliations": "Polytechnique Montr\u00e9al - LAMA-WeST - LabCys - Mila",
+        "email": "Verified email at polymtl.ca",
+        "website": "http://abrissard.github.io/",
+        "interests": [
+          {
+            "title": "Information Extraction",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:information_extraction",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Ainformation_extraction"
+          },
+          {
+            "title": "Business Process Management",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:business_process_management",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Abusiness_process_management"
+          },
+          {
+            "title": "Insider Threat",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:insider_threat",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Ainsider_threat"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=q3_XEd4AAAAJ&citpid=1",
+        "id": "q3_XEd4AAAAJ"
+      }
+    },
+    {
+      "matched_orcid": "0000-0002-8880-6601",
+      "confidence": "high",
+      "reason": "The name 'Alex Clay' matches with the affiliation 'City St George's, University of London' which is also listed under the candidate Alistair. The co-authors include 'A Clay', indicating a strong connection.",
+      "paper": "Judge, Generator, Executioner: Utilizing an LLM for KBC",
+      "metadata": {
+        "name": "Alex Clay",
+        "affiliations": "PhD Student, City St George's, University of London",
+        "email": "Verified email at city.ac.uk",
+        "interests": [
+          {
+            "title": "Artificial Intelligence",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:artificial_intelligence",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aartificial_intelligence"
+          },
+          {
+            "title": "Knowledge Graphs",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:knowledge_graphs",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aknowledge_graphs"
+          },
+          {
+            "title": "Natural Language Processing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anatural_language_processing"
+          }
+        ],
+        "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_128.png",
+        "id": "uIoLeicAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": "0000-0002-8880-6601",
+      "confidence": "medium",
+      "reason": "The candidate has an affiliation with City St George's, University of London, which matches the author's affiliation. However, the name does not match, and there is no strong co-author overlap.",
+      "paper": "Judge, Generator, Executioner: Utilizing an LLM for KBC",
+      "metadata": {
+        "name": "Alex Clay",
+        "affiliations": "PhD Student, City St George's, University of London",
+        "email": "Verified email at city.ac.uk",
+        "interests": [
+          {
+            "title": "Artificial Intelligence",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:artificial_intelligence",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aartificial_intelligence"
+          },
+          {
+            "title": "Knowledge Graphs",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:knowledge_graphs",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aknowledge_graphs"
+          },
+          {
+            "title": "Natural Language Processing",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:natural_language_processing",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Anatural_language_processing"
+          }
+        ],
+        "thumbnail": "https://scholar.google.com/citations/images/avatar_scholar_128.png",
+        "id": "uIoLeicAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "error",
+      "reason": "'NoneType' object does not support item assignment",
+      "paper": "Judge, Generator, Executioner: Utilizing an LLM for KBC",
+      "metadata": {
+        "name": "Pranava Madhyastha",
+        "affiliations": "City St George\u2019s, University of London, Northampton Square, London, EC1V 0HB, United Kingdom"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "error",
+      "reason": "'organic_results'",
+      "paper": "Examining 4-bit quantized Qwen3-8B for object prediction",
+      "metadata": {
+        "name": "Irene Mary Sam",
+        "affiliations": "MosAIk, Universit\u00e9 de Lorraine, CNRS, LORIA, F-54000 Nancy, France"
+      }
+    },
+    {
+      "matched_orcid": "0009-0000-3653-2840",
+      "confidence": "high",
+      "reason": "The name 'Jingbo He' matches with 'Jingbo', and the affiliation 'Technische Universit\u00e4t Dresden' is the same as the candidate's affiliation.",
+      "paper": "Combining Self-Retrieval-Augmented Generation with Divide-and-Conquer for Language Model-based Knowledge Base Construction",
+      "metadata": {
+        "name": "ShaoZhuan Huang (\u9ec4\u7ecd\u4e13)",
+        "affiliations": "South-Central Minzu University",
+        "email": "Verified email at scuec.edu.cn",
+        "website": "https://www.researchgate.net/profile/Shaozhuan_Huang",
+        "interests": [
+          {
+            "title": "energy storage and conversion",
+            "link": "https://scholar.google.com/citations?view_op=search_authors&hl=en&mauthors=label:energy_storage_and_conversion",
+            "serpapi_link": "https://serpapi.com/search.json?engine=google_scholar_profiles&hl=en&mauthors=label%3Aenergy_storage_and_conversion"
+          }
+        ],
+        "thumbnail": "https://scholar.googleusercontent.com/citations?view_op=view_photo&user=G-wG3xMAAAAJ&citpid=4",
+        "id": "G-wG3xMAAAAJ"
+      }
+    },
+    {
+      "matched_orcid": null,
+      "confidence": "error",
+      "reason": "'organic_results'",
+      "paper": "Combining Self-Retrieval-Augmented Generation with Divide-and-Conquer for Language Model-based Knowledge Base Construction",
+      "metadata": {
+        "name": "Simon Razniewski",
+        "affiliations": "Technische Universit\u00e4t Dresden, Helmholtzstr. 10, 01069 Dresden, Germany"
+      }
+    }
+  ]
+}

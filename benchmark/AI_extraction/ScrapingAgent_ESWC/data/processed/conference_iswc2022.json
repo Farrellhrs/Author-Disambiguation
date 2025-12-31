@@ -1,0 +1,326 @@
+{
+  "title": "The 21st International Semantic Web Conference (ISWC 2022)",
+  "location": "Hangzhou, China (virtual)",
+  "start_date": "23 October 2022",
+  "end_date": "27 October 2022",
+  "topics": [
+    "Semantic Web",
+    "Knowledge Graphs",
+    "Research Track",
+    "Resources Track",
+    "In-Use Track",
+    "Industry Track",
+    "Workshops and Tutorials",
+    "Posters and Demos",
+    "Lightning Talks",
+    "Doctoral Consortium",
+    "Semantic Web Challenge Proposals",
+    "Keynotes",
+    "Panels",
+    "Accepted Papers",
+    "Challenges",
+    "Tutorials",
+    "Proceedings",
+    "Sponsorships",
+    "Registration / Attending / Grants / Joining Remotely",
+    "Authors / Submission Guides",
+    "Organization / Program Committees",
+    "Code of Conduct",
+    "Job Postings / Fair"
+  ],
+  "url": "https://iswc2022.semanticweb.org/index.html",
+  "year": 2022,
+  "publisher": "ISWC 2022",
+  "committees": [
+    {
+      "name": "Claudia d\u2019Amato",
+      "role": "General Chair"
+    },
+    {
+      "name": "Huajun Chen",
+      "role": "Local Organizing Chair"
+    },
+    {
+      "name": "Aidan Hogan",
+      "role": "Research Track Chairs"
+    },
+    {
+      "name": "Ulrike Sattler",
+      "role": "Research Track Chairs"
+    },
+    {
+      "name": "Maria Keet",
+      "role": "Resource Track Chairs"
+    },
+    {
+      "name": "Valentina Presutti",
+      "role": "Resource Track Chairs"
+    },
+    {
+      "name": "Hideaki Takeda",
+      "role": "In-Use Applications Track Chairs"
+    },
+    {
+      "name": "Jo\u00e3o Paulo A. Almeida",
+      "role": "In-Use Applications Track Chairs"
+    },
+    {
+      "name": "Marta Sabou",
+      "role": "Workshops and Tutorials Chairs"
+    },
+    {
+      "name": "Raghava Mutharaju",
+      "role": "Workshops and Tutorials Chairs"
+    },
+    {
+      "name": "Annalisa Gentile",
+      "role": "Industry Track Chairs"
+    },
+    {
+      "name": "Petar Ristoski",
+      "role": "Industry Track Chairs"
+    },
+    {
+      "name": "Oshani Seneviratne",
+      "role": "Doctoral Consortium Chairs"
+    },
+    {
+      "name": "Olaf Hartig",
+      "role": "Doctoral Consortium Chairs"
+    },
+    {
+      "name": "Anastasia Dimou",
+      "role": "Posters, Demos, & Lightning Talk Chairs"
+    },
+    {
+      "name": "Armin Haller",
+      "role": "Posters, Demos, & Lightning Talk Chairs"
+    },
+    {
+      "name": "Daniele Dell\u2019Aglio",
+      "role": "Semantic Web Challenge Chairs"
+    },
+    {
+      "name": "Catia Pesquita",
+      "role": "Semantic Web Challenge Chairs"
+    },
+    {
+      "name": "Pascal Hitzler",
+      "role": "Panel Chairs"
+    },
+    {
+      "name": "Steffen Staab",
+      "role": "Panel Chairs"
+    },
+    {
+      "name": "Guilin Qi",
+      "role": "Sponsor Chairs"
+    },
+    {
+      "name": "Francois Scharffe",
+      "role": "Sponsor Chairs"
+    },
+    {
+      "name": "Matteo Palmonari",
+      "role": "Sponsor Chairs"
+    },
+    {
+      "name": "Giuseppe Pirr\u00f2",
+      "role": "Proceedings & Metadata"
+    },
+    {
+      "name": "Pierre Monnin",
+      "role": "Proceedings & Metadata"
+    },
+    {
+      "name": "Wen Zhang",
+      "role": "Web Presence and Publicity Chair"
+    },
+    {
+      "name": "Neha Keshan",
+      "role": "Web Presence and Publicity Chair"
+    }
+  ],
+  "important_dates": [
+    {
+      "name": "All deadlines timezone",
+      "date": "23:59 AoE (Anywhere on Earth)"
+    },
+    { "name": "Workshop Proposals due", "date": "Fri 18 March 2022" },
+    {
+      "name": "Notification to proposers (workshops)",
+      "date": "Mon 11 April 2022"
+    },
+    { "name": "Workshop Website and CFP published", "date": "Mon 16 May 2022" },
+    { "name": "Workshop Day(s)", "date": "23-24 October 2022" },
+    { "name": "Tutorial Proposals due", "date": "Fri 18 March 2022" },
+    {
+      "name": "Notification to proposers (tutorials)",
+      "date": "Mon 11 April 2022"
+    },
+    { "name": "Tutorial Websites online", "date": "Mon 16 May 2022" },
+    { "name": "Tutorial Day(s)", "date": "23 - 24 October 2022" }
+  ],
+  "papers_accepted": [
+    {
+      "title": "CS-KG: A Large-Scale Knowledge Graph of Research Entities and Claims in Computer Science.",
+      "authors": [
+        "Anne Toulet",
+        "Franck Michel",
+        "Anna Bobasheva",
+        "Aline Menin",
+        "S\u00e9bastien Dupr\u00e9",
+        "Marie-Claude Deboin",
+        "Marco Winckler",
+        "Andon Tchechmedjiev"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_39.pdf"
+    },
+    {
+      "title": "RMLStreamer \u2013 an RDF stream generator from streaming heterogeneous data.",
+      "authors": [
+        "Danilo Dess\u00ec",
+        "Francesco Osborne",
+        "Diego Reforgiato Recupero",
+        "Davide Buscaldi",
+        "Enrico Motta"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_40.pdf"
+    },
+    {
+      "title": "WDBench: A Wikidata Graph Query Benchmark.",
+      "authors": [
+        "Sitt Min Oo",
+        "Gerald Haesendonck",
+        "Ben De Meester",
+        "Anastasia Dimou"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_41.pdf"
+    },
+    {
+      "title": "Leveraging Knowledge Graph Technologies to Assess Journals and Conferences at Springer Nature.",
+      "authors": [
+        "Simone Angioni",
+        "Angelo Antonio Salatino",
+        "Francesco Osborne",
+        "Aliaksandr Birukou",
+        "Diego Reforgiato",
+        "Enrico Motta"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_42.pdf"
+    },
+    {
+      "title": "Semantic Knowledge Graphs for Distributed Data Spaces: the Public Procurement Pilot Experience.",
+      "authors": [
+        "Cecile Guasch",
+        "Giorgia Lodi",
+        "Sander Van Dooren"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_43.pdf"
+    },
+    {
+      "title": "Ontology Reshaping System for Knowledge Graph Construction: Applied on Bosch Welding Case.",
+      "authors": [
+        "Dongzhuoran Zhou",
+        "Baifan Zhou",
+        "Zhuoxun Zheng",
+        "Ahmet Soylu",
+        "Gong Cheng",
+        "Ernesto Jimenez-Ruiz",
+        "Egor V. Kostylev",
+        "Evgeny Kharlamov"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_44.pdf"
+    },
+    {
+      "title": "Executable Knowledge Graph for Machine Learning: A Bosch Case for Welding Monitoring.",
+      "authors": [
+        "Zhuoxun Zheng",
+        "Baifan Zhou",
+        "Dongzhuoran Zhou",
+        "Xianda Zheng",
+        "Gong Cheng",
+        "Ahmet Soylu",
+        "Evgeny Kharlamov"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_45.pdf"
+    },
+    {
+      "title": "Introducing Semantic Information for Numerical Attribute Prediction over Knowledge Graphs.",
+      "authors": [
+        "Bingcong Xue",
+        "Yanzeng Li",
+        "Lei Zou"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_1.pdf"
+    },
+    {
+      "title": "Faithful Embeddings for EL++ Knowledge Bases.",
+      "authors": [
+        "Bo Xiong",
+        "Nico Potyka",
+        "Trung-Kien Tran",
+        "Mojtaba Nayyeri",
+        "Steffen Staab"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_2.pdf"
+    },
+    {
+      "title": "Enhancing Document-level Relation Extraction by Entity Knowledge Injection.",
+      "authors": [
+        "Xinyi Wang",
+        "Zitao Wang",
+        "Weijian Sun",
+        "Wei Hu"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_3.pdf"
+    },
+    {
+      "title": "Hashing the Hypertrie: Space- and Time-Efficient Indexing for SPARQL in Tensors.",
+      "authors": [
+        "Alexander Bigerl",
+        "Lixi Conrads",
+        "Charlotte Behning",
+        "Muhammad Saleem",
+        "Axel-Cyrille Ngonga Ngomo"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_4.pdf"
+    },
+    {
+      "title": "Towards Neural Network Interpretability using Commonsense Knowledge Graphs.",
+      "authors": [
+        "Youmna Ismaeil",
+        "Daria Stepanova",
+        "Trung-Kien Tran",
+        "Piyapat Saranrittichai",
+        "Csaba Domokos",
+        "Hendrik Blockeel"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_5.pdf"
+    },
+    {
+      "title": "Reproducibility Crisis in the LOD Cloud: Studying the Impact of Ontology Accessibility and Archiving as a Counter Measure.",
+      "authors": [
+        "Johannes Frey",
+        "Denis Streitmatter",
+        "Natanael Arndt",
+        "Sebastian Hellmann"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_6.pdf"
+    },
+    {
+      "title": "HCL: Improving Graph Representation with Hierarchical Contrastive Learning.",
+      "authors": [
+        "Jun Wang",
+        "Weixun Li",
+        "Pengyong Li",
+        "Yixuan Qiao",
+        "Changyu Hou",
+        "Fei Ma",
+        "Peng Gao",
+        "Guotong Xie"
+      ],
+      "url": "https://iswc2022.semanticweb.org/wp-content/uploads/2022/11/978-3-031-19433-7_7.pdf"
+    }
+  ]
+}

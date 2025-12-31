@@ -1,0 +1,690 @@
+[
+  {
+    "name": "Jos\u00e9 Luis Ambite",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Troels Andreasen",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Anupriya Ankolekar",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Wolf-Tilo Balke",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Sean Bechhofer",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Zohra Bellahsene",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Richard Benjamins",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Abraham Bernstein",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Walter Binder",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Kalina Bontcheva",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Paolo Bouquet",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Fran\u00e7ois Bry",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Paul Buitelaar",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Liliana Cabral",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Andrea Cali",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Diego Calvanese",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Mario Cannataro",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Silvana Castano",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Vinay Chaudhri",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Weiqin Chen",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Philipp Cimiano",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Kendall Clark",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Nigel Collier",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Ion Constantinescu",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Oscar Corcho",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Philippe Cudr\u00e9-Mauroux",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Hamish Cunningham",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Jos de Bruijn",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "David De Roure",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Olga De Troyer",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Mike Dean",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Keith Decker",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Thierry Declerck",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Grit Denker",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Ian Dickinson",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "John Domingue",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Jin Song Dong",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Erik Duval",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Martin Dzbor",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Lim Ee-Peng",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Max Egenhofer",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Vadim Ermolayev",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "J\u00e9r\u00f4me Euzenat",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Boi Faltings",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Dieter Fensel",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Tim Finin",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Fred Fonseca",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Gerhard Friedrich",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Aldo Gangemi",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Vladimir Geroimenko",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Nick Gibbins",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Maria Gini",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Fausto Giunchiglia",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Carole Goble",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Christine Golbreich",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Asuncion Gomez-Perez",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Marko Grobelnik",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "William Grosky",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Volker Haarslev",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Mohand-Said Hacid",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Sung-Kuk Han",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Siegfried Handschuh",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Jeff Heflin",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Kaoru Hiramatsu",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Masahiro Hori",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Ian Horrocks",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Jane Hunter",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Nancy Ide",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Toru Ishida",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Anupam Joshi",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Takahiro Kawamura",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Rich Keller",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Hong-Gee Kim",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Roger King",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Yasuhiko Kitamura",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Michel Klein",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Matthias Klusch",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Yiannis Kompatsiaris",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Manolis Koubarakis",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Thibaud Latour",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Georg Lausen",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "David Leake",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Domenico Lembo",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Maurizio Lenzerini",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Fernanda Lima",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Ling Liu",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Joanne Luciano",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Bob MacGregor",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "David Maluf",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "David Martin",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Mihhail Matskin",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Diana Maynard",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Brian McBride",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Luke McDowell",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Deborah McGuinness",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Simon Miles",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Prasenjit Mitra",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Riichiro Mizoguchi",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Marina Mongiello",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Pavlos Moraitis",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Boris Motik",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Enrico Motta",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "John Mylopoulos",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Natasha Noy",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Tim Oates",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Sam Gyun Oh",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Jeff Pan",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Yue Pan",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Massimo Paolucci",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Bijan Parsia",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Peter Patel-Schneider",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Terry Payne",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Paulo Pinheiro da Silva",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Dimitris Plexousakis",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Line Pouchard",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Wolfgang Prinz",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Yuzhong Qu",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Zbigniew Ras",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Chantal Reynaud",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Mark Roantree",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Andrea Rodriguez",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Alan Ruttenberg",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Henryk Rybinski",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Marta Sabou",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Norman Sadeh",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Fereidoon Sadri",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Ulrike Sattler",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Michel Scholl",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "mc schraefel",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Guus Schreiber",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Michael Schumacher",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Amit Sheth",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Wolf Siberski",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Carles Sierra",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Nuno Silva",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Munindar Singh",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Michael Sintek",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Andrzej Skowron",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Derek Sleeman",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Steffen Staab",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Giorgos Stamou",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Lynn Andrea Stein",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Umberto Straccia",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Heiner Stuckenschmidt",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Rudi Studer",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Gerd Stumme",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "York Sure",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Katia Sycara",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Said Tabet",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Hideaki Takeda",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Valentina Tamma",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Val Tannen",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Herman ter Horst",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Sergio Tessaris",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Bhavani Thuraisingham",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Robert Tolksdorf",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Rapha\u00ebl Troncy",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Yannis Tzitzikas",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Andrzej Uszok",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Frank van Harmelen",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Ubbo Visser",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Dan Vodislav",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Christopher Welty",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Graham Wilcock",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Steve Willmott",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Michael Wooldridge",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Takahira Yamaguchi",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Guizhen Yang",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Yiyu Yao",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Yong Yu",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Hai Zhuge",
+    "role": "Program Committee - Research/Academic Track"
+  },
+  {
+    "name": "Djamel A. Zighed",
+    "role": "Program Committee - Research/Academic Track"
+  }
+]

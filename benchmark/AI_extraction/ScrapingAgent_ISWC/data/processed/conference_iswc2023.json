@@ -1,0 +1,423 @@
+{
+  "title": "THE 22ND INTERNATIONAL SEMANTIC WEB CONFERENCE (ISWC2023)",
+  "location": "Athens, Greece",
+  "start_date": "2023-11-06",
+  "end_date": "2023-11-10",
+  "topics": [
+    "Semantic Web",
+    "Linked Data",
+    "Semantic Technologies",
+    "Semantic Knowledge Representation",
+    "Neuro-Symbolic AI",
+    "Research Track",
+    "Resources Track",
+    "In-Use Track",
+    "Industry Track",
+    "Workshops and Tutorials",
+    "Posters and Demos",
+    "Doctoral Consortium",
+    "Challenges",
+    "Semantic Web Challenges"
+  ],
+  "url": "https://iswc2023.semanticweb.org/",
+  "year": 2023,
+  "publisher": "Springer (Lecture Notes in Computer Science, LNCS)",
+  "committees": [
+    { "name": "Gerhard Weikum", "role": "Keynote Speaker" },
+    { "name": "Deborah L. McGuinness", "role": "Keynote Speaker" },
+    { "name": "Jie Tang", "role": "Keynote Speaker" },
+    { "name": "Efi Tsamoura", "role": "Organizer (Neuro-Symbolic AI Panel)" },
+    {
+      "name": "Vassilis Christophides",
+      "role": "Organizer (Neuro-Symbolic AI Panel)"
+    },
+    {
+      "name": "Antoine Bosselut",
+      "role": "Panelist (Neuro-Symbolic AI Panel)"
+    },
+    {
+      "name": "Deborah L. McGuinness",
+      "role": "Panelist (Neuro-Symbolic AI Panel)"
+    },
+    { "name": "James Hendler", "role": "Panelist (Neuro-Symbolic AI Panel)" },
+    {
+      "name": "Evgeny Kharlamov",
+      "role": "Panelist (Neuro-Symbolic AI Panel)"
+    },
+    {
+      "name": "Ioannis Tsamardinos",
+      "role": "Panelist (Neuro-Symbolic AI Panel)"
+    },
+    { "name": "Giorgos Stoilos", "role": "In-Use Track PC" },
+    { "name": "Laura Hollink", "role": "In-Use Track PC" },
+    { "name": "Irini Fundulaki", "role": "Posters & Demos Track PC" },
+    { "name": "Kouji Kozaki", "role": "Posters & Demos Track PC" },
+    { "name": "Prof. Guilin Qi", "role": "Resource Track PC" },
+    { "name": "Mar\u00eda Poveda-Villal\u00f3n", "role": "Resource Track PC" }
+  ],
+  "important_dates": [
+    {
+      "name": "All deadlines (AoE)",
+      "date": "23:59 AoE (Anywhere on Earth)"
+    },
+    {
+      "name": "Challenge Proposals",
+      "date": "15 February 2023"
+    },
+    {
+      "name": "Challenge Proposals Notifications",
+      "date": "2 March 2023"
+    },
+    {
+      "name": "Workshop & Tutorial Proposal",
+      "date": "24 March 2023"
+    },
+    {
+      "name": "Workshop & Tutorial Proposals Notifications",
+      "date": "21 April 2023"
+    },
+    {
+      "name": "Abstracts Due (Research, In-Use, Resource Tracks)",
+      "date": "2 May 2023"
+    },
+    {
+      "name": "Full Papers Due (Research, In-Use, Resource Tracks)",
+      "date": "9 May 2023"
+    },
+    {
+      "name": "Doctoral Consortium Submissions",
+      "date": "23 May 2023"
+    },
+    {
+      "name": "Objection & Response",
+      "date": "13-16 June 2023"
+    },
+    {
+      "name": "Doctoral Consortium Notifications",
+      "date": "19 June 2023"
+    },
+    {
+      "name": "Doctoral Consortium Camera-ready Submissions",
+      "date": "10 July 2023"
+    },
+    {
+      "name": "Notifications (Research, In-Use, and Resource Tracks)",
+      "date": "12 July 2023"
+    },
+    {
+      "name": "Poster & Demo Submission",
+      "date": "19 July 2023"
+    },
+    {
+      "name": "Industry Submission",
+      "date": "26 July 2023"
+    },
+    {
+      "name": "Camera-ready Papers Due (Research, In-Use, and Resource Tracks)",
+      "date": "31 July 2023"
+    },
+    {
+      "name": "Poster & Demo Notification",
+      "date": "30 August 2023"
+    },
+    {
+      "name": "Industry Papers Notification",
+      "date": "25 August 2023"
+    },
+    {
+      "name": "Camera-ready Submission (Industry Papers)",
+      "date": "7 September 2023"
+    },
+    {
+      "name": "Student Travel Grants Submission",
+      "date": "7 September 2023"
+    },
+    {
+      "name": "Camera-ready Submission (Poster & Demo)",
+      "date": "13 September 2023"
+    },
+    {
+      "name": "Student Travel Grants Notification",
+      "date": "30 September 2023"
+    },
+    {
+      "name": "Workshop & Tutorials",
+      "date": "6-7 November 2023"
+    },
+    {
+      "name": "Main Conference",
+      "date": "6-10 November 2023"
+    },
+    {
+      "name": "Doctoral Consortium",
+      "date": "7 November 2023"
+    }
+  ],
+  "papers_accepted": [
+    {
+      "title": "Support the Greek Mental Health Organization Thalpos",
+      "authors": [
+        "Eleonora Stranisci",
+        "Viviana Bernasconi",
+        "Stefano Ferilli",
+        "Miguel Ceriani",
+        "Rossana Damiano"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/02/ISWC2023-poster.jpg"
+    },
+    {
+      "title": "Matrix and Linked Indented List in Their User Support During Class Mapping Evaluation",
+      "authors": [
+        "Bo Fu",
+        "Allison Austin",
+        "Max Garcia"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142650570.pdf"
+    },
+    {
+      "title": "AsdKB: A Chinese Knowledge Base for the Early Screening and Diagnosis of Autism Spectrum Disorder",
+      "authors": [
+        "Tianxing Wu",
+        "Xudong Cao",
+        "Yipeng Zhu",
+        "Feiyue Wu",
+        "Tianling Gong",
+        "Yuxiang Wang",
+        "Shenqi Jing"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142660058.pdf"
+    },
+    {
+      "title": "Benchmarking Geospatial Question Answering Engines using the Dataset GeoQuestions1089",
+      "authors": [
+        "Sergios Anestis Kefalidis",
+        "Dharmen Punjani",
+        "Eleni Tsalapati",
+        "Konstantinos Plas",
+        "Mariangela Pollali",
+        "Michail Mitsios",
+        "Myrto Tsokanaridou",
+        "Manolis Koubarakis",
+        "Pierre Maret"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142660264.pdf"
+    },
+    {
+      "title": "Comprehensive Analysis of Freebase and Dataset Creation for Robust Evaluation of Knowledge Graph Link Prediction Models",
+      "authors": [
+        "Nasim Shirvani Mahdavi",
+        "Farahnaz Akrami",
+        "Mohammed Samiul Saeef",
+        "Xiao Shi",
+        "Chengkai Li"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142660113.pdf"
+    },
+    {
+      "title": "FedShop: A Benchmark for Testing the Scalability of SPARQL Federation Engines",
+      "authors": [
+        "Minh-Hoang Dang",
+        "Julien Aimonier-Davat",
+        "Pascal Molli",
+        "Olaf Hartig",
+        "Hala Skaf-Molli",
+        "Yotlan Le Crom"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142660283.pdf"
+    },
+    {
+      "title": "HOLY: An Ontology covering the Hydrogen Market",
+      "authors": [
+        "Kiara M. Ascencion Arevalo",
+        "Christoph Neunsinger",
+        "Roland Zimmermann",
+        "Ralph Blum",
+        "Kendra Weakly"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142660001.pdf"
+    },
+    {
+      "title": "LDkit: Linked Data Object Graph Mapping toolkit for Web Applications",
+      "authors": [
+        "Karel Kl\u00edma",
+        "Ruben Taelman",
+        "Martin Ne\u010dask\u00fd"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142660192.pdf"
+    },
+    {
+      "title": "Linked Data Objects (LDO): A TypeScript-enabled RDF Devtool",
+      "authors": [
+        "Jackson Morgan"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142660227.pdf"
+    },
+    {
+      "title": "A Comprehensive Study on Knowledge Graph Embedding over Relational Patterns Based on Rule Learning",
+      "authors": [
+        "Long Jin",
+        "Zhen Yao",
+        "Mingyang Chen",
+        "Huajun Chen",
+        "Wen Zhang"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142650281.pdf%E2%80%9D"
+    },
+    {
+      "title": "ASKRL: An Aligned-Spatial Knowledge Representation Learning Framework for Open-world Knowledge Graph",
+      "authors": [
+        "Ziyu Shang",
+        "Peng Wang",
+        "Yuzhang Liu",
+        "Jiajun Liu",
+        "Wenjun Ke"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142650099.pdf%E2%80%9D"
+    },
+    {
+      "title": "Assessing the Generalization Capabilities of Neural Machine Translation Models for SPARQL Query Generation",
+      "authors": [
+        "Samuel Reyd",
+        "Amal Zouaq"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142650474.pdf%E2%80%9D"
+    },
+    {
+      "title": "Biomedical Knowledge Graph Embeddings with Negative Statements",
+      "authors": [
+        "Rita T. Sousa",
+        "Sara Silva",
+        "Heiko Paulheim",
+        "Catia Pesquita"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142650417.pdf%E2%80%9D"
+    },
+    {
+      "title": "Can ChatGPT Replace Traditional KBQA Models? An In-depth Analysis of GPT family LLMs\u2019 Question Answering Performance",
+      "authors": [
+        "Yiming Tan",
+        "Dehai Min",
+        "Yu Li",
+        "Wenbo Li",
+        "Nan Hu",
+        "Yongrui Chen",
+        "Guilin Qi"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142650339.pdf%E2%80%9D"
+    },
+    {
+      "title": "CapsKG: Enabling Continual Knowledge Integration in Language Models for Automatic Knowledge Graph Completion",
+      "authors": [
+        "Janna Omeliyanenko",
+        "Daniel Schl\u00f6r",
+        "Albin Zehe",
+        "Andreas Hotho"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142650609.pdf%E2%80%9D"
+    },
+    {
+      "title": "Causal Inference-based Debiasing Framework for Knowledge Graph Completion",
+      "authors": [
+        "Lin Ren",
+        "Yongbin Liu",
+        "Chunping Ouyang"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142650318.pdf%E2%80%9D"
+    },
+    {
+      "title": "Compact Encoding of Reified Triples using HDTr",
+      "authors": [
+        "Jose M. Gimenez-Garcia",
+        "Thomas Gautrais",
+        "Javier D. Fern\u00e1ndez",
+        "Miguel A. Mart\u00ednez-Prieto"
+      ],
+      "url": "https://iswc2023.semanticweb.org/wp-content/uploads/2023/11/142650300.pdf%E2%80%9D"
+    },
+    {
+      "title": "DBLPLink: An Entity Linker for the DBLP Scholarly Knowledge Graph",
+      "authors": [
+        "Debayan Banerjee",
+        "Arefa Arefa",
+        "Ricardo Usbeck",
+        "Chris Biemann"
+      ],
+      "url": "https://ceur-ws.org/Vol-3632/ISWC2023_paper_428.pdf"
+    },
+    {
+      "title": "Earthquake Ontology and LOD",
+      "authors": [
+        "Hiroki Uematsu",
+        "Hideaki Takeda"
+      ],
+      "url": "https://ceur-ws.org/Vol-3632/ISWC2023_paper_475.pdf"
+    },
+    {
+      "title": "Economics Assistant for Robustness Checks (EconARC): Identifying Confounders from Causal Knowledge Graphs",
+      "authors": [
+        "Fiona Anting Tan",
+        "See-Kiong Ng"
+      ],
+      "url": "https://ceur-ws.org/Vol-3632/ISWC2023_paper_414.pdf"
+    },
+    {
+      "title": "Exploring Large Language Models as a Source of Common-Sense Knowledge for Robots",
+      "authors": [
+        "Felix Ocker",
+        "Joerg Deigmoeller",
+        "Julian Eggert"
+      ],
+      "url": "https://ceur-ws.org/Vol-3632/ISWC2023_paper_452.pdf"
+    },
+    {
+      "title": "Exploring Large Language Models for Ontology Alignment",
+      "authors": [
+        "Yuan He",
+        "Jiaoyan Chen",
+        "Hang Dong",
+        "Ian Horrocks"
+      ],
+      "url": "https://ceur-ws.org/Vol-3632/ISWC2023_paper_427.pdf"
+    },
+    {
+      "title": "Fairness-Aware and Explainable Entity Resolution",
+      "authors": [
+        "Nikolaos Fanourakis",
+        "Christos Kontousias",
+        "Vasilis Efthymiou",
+        "Vassilis Christophides",
+        "Dimitris Plexousakis"
+      ],
+      "url": "https://ceur-ws.org/Vol-3632/ISWC2023_paper_407.pdf"
+    },
+    {
+      "title": "ForBackBench: From Database to Semantic Web mappings and back",
+      "authors": [
+        "Afnan Alhazmi",
+        "Jaime Salas Trejo",
+        "George Konstantinidis"
+      ],
+      "url": "https://ceur-ws.org/Vol-3632/ISWC2023_paper_488.pdf"
+    },
+    {
+      "title": "Forest Explorer: User-Friendly Navigation of Iberian Forestry Linked Open Data",
+      "authors": [
+        "Jose M. Gimenez-Garcia",
+        "Guillermo Vega-Gorgojo",
+        "Crist\u00f3bal Ordo\u00f1ez",
+        "Felipe Bravo"
+      ],
+      "url": "https://ceur-ws.org/Vol-3632/ISWC2023_paper_455.pdf"
+    },
+    {
+      "title": "GeoChangeViz: visualizing Knowledge Graphs about changes in geographical divisions",
+      "authors": [
+        "Camille Bernard",
+        "Matthieu Viry",
+        "Marlene Villanova",
+        "Jerome Gensel"
+      ],
+      "url": "https://ceur-ws.org/Vol-3632/ISWC2023_paper_423.pdf"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "title": "ESWC 2025",
+  "location": "Coex, Seoul, Republic of Korea",
+  "start_date": "August 18, 2025",
+  "end_date": "August 22, 2025",
+  "topics": [
+    "ABOUT",
+    "SPEAKERS",
+    "PROGRAM",
+    "ENROLLMENT",
+    "HOUSING",
+    "LOGISTICS",
+    "ATTRACTIONS",
+    "SPONSORS",
+    "Keynote Speakers",
+    "Lunchtime Sessions",
+    "Program at a Glance",
+    "Academic Program",
+    "Social Events",
+    "Oxford Abstracts Virtual Platform",
+    "Submission",
+    "Registration",
+    "Family Policies and the Gender Gap in Labor Markets",
+    "Geoeconomics",
+    "The Current State of Central Bank Digital Currency",
+    "Getting Published \u2013 Advice from Editors",
+    "Econometrics",
+    "Labor Markets",
+    "Central Bank Digital Currency",
+    "Publishing in Economics"
+  ],
+  "url": "https://www.eswc2025.org/",
+  "year": 2025,
+  "publisher": "MECI International (Secretariat of ESWC 2025)",
+  "committees": [
+    { "name": "Rachel Griffith", "role": "Program Committee Co-chair" },
+    { "name": "Michihiro Kandori", "role": "Program Committee Co-chair" },
+    { "name": "Francesca Molinari", "role": "Program Committee Co-chair" },
+    { "name": "Yuriy Gorodnichenko", "role": "Program Committee Co-chair" },
+    { "name": "Yoon-Jae Whang", "role": "Local Organizing Committee Co-chair" },
+    { "name": "Jinwoo Kim", "role": "Local Organizing Committee Co-chair" },
+    {
+      "name": "Bunhi Kim",
+      "role": "President, Secretariat of ESWC 2025 (MECI International)"
+    }
+  ],
+  "important_dates": [
+    { "name": "Date", "date": "August 18-22, 2025" },
+    { "name": "Submission Closes", "date": "January 31, 2025" },
+    { "name": "Registration Opens", "date": "March 31, 2025" },
+    { "name": "Submissions open", "date": "November 15, 2024" },
+    { "name": "Submission close", "date": "January 31, 2025" },
+    { "name": "Decision Notification", "date": "March 31, 2025" },
+    {
+      "name": "Registration Period (for presenters)",
+      "date": "March 31, 2025 \u2013"
+    },
+    { "name": "Preliminary Program Announcement", "date": "May 31, 2025" },
+    {
+      "name": "ESWC 2025 Early Bird Registration is open to all.",
+      "date": "Apr 24 2025"
+    },
+    {
+      "name": "Housing reservations for ESWC 2025 are now open.",
+      "date": "Apr 07 2025"
+    },
+    { "name": "ESWC 2025 Registration", "date": "Apr 07 2025" },
+    { "name": "ESWC 2025 Leaflet", "date": "Jan 07 2025" },
+    { "name": "ESWC 2025 Call for Papers", "date": "Nov 20 2024" },
+    {
+      "name": "The Paper Submission System is now Open",
+      "date": "Nov 15 2024"
+    },
+    { "name": "ESWC 2025 Website Now Open!", "date": "Nov 14 2024" },
+    {
+      "name": "Family Policies and the Gender Gap in Labor Markets",
+      "date": "Monday, Aug 18, 2025"
+    },
+    {
+      "name": "In conversation with James Robinson",
+      "date": "Tuesday, Aug 19, 2025"
+    },
+    { "name": "Geoeconomics", "date": "Wednesday, Aug 20, 2025" },
+    {
+      "name": "The Current State of Central Bank Digital Currency",
+      "date": "Thursday, Aug 21, 2025"
+    },
+    {
+      "name": "Getting Published \u2013 Advice from Editors",
+      "date": "Friday, Aug 22, 2025"
+    }
+  ],
+  "papers_accepted": [
+    {
+      "title": "Econometric Society President\u2019s Address",
+      "authors": ["Larry Samuelson"],
+      "url": "https://www.eswc2025.org/speakers/01.html?sMenu=01"
+    },
+    {
+      "title": "Walras-Bowley Lecture",
+      "authors": ["Itzhak Gilboa"],
+      "url": "https://www.eswc2025.org/speakers/01.html?sMenu=01"
+    },
+    {
+      "title": "Fisher-Schultz Lecture",
+      "authors": ["Magne Mogstad"],
+      "url": "https://www.eswc2025.org/speakers/01.html?sMenu=01"
+    },
+    {
+      "title": "Cowles Lecture",
+      "authors": ["Silvana Tenreyro"],
+      "url": "https://www.eswc2025.org/speakers/01.html?sMenu=01"
+    },
+    {
+      "title": "Frisch Memorial Lecture",
+      "authors": ["Hidehiko Ichimura"],
+      "url": "https://www.eswc2025.org/speakers/01.html?sMenu=01"
+    },
+    {
+      "title": "Family Policies and the Gender Gap in Labor Markets",
+      "authors": ["Uta Sch\u00f6nberg", "Jessica Pan", "Jisoo Hwang"],
+      "url": "https://www.eswc2025.org/speakers/02.html?sMenu=02"
+    },
+    {
+      "title": "In conversation with James Robinson",
+      "authors": ["James Robinson", "Nathan Nunn"],
+      "url": "https://www.eswc2025.org/speakers/02.html?sMenu=02"
+    },
+    {
+      "title": "Geoeconomics",
+      "authors": ["Jesus Fernandez-Villaverde", "Matteo Maggiori"],
+      "url": "https://www.eswc2025.org/speakers/02.html?sMenu=02"
+    },
+    {
+      "title": "The Current State of Central Bank Digital Currency",
+      "authors": [
+        "David Andolfatto",
+        "Matteo Maggiori",
+        "Hyun Song Shin",
+        "Silvana Tenreyro",
+        "Sung-guan Yun"
+      ],
+      "url": "https://www.eswc2025.org/speakers/02.html?sMenu=02"
+    },
+    {
+      "title": "Getting Published \u2013 Advice from Editors",
+      "authors": [
+        "Rachel Griffith",
+        "Francesca Molinari",
+        "Imran Rasul",
+        "Hans-Joachim Voth"
+      ],
+      "url": "https://www.eswc2025.org/speakers/02.html?sMenu=02"
+    }
+  ]
+}

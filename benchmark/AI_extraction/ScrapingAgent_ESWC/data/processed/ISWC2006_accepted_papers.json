@@ -1,0 +1,113 @@
+[
+  {
+    "title": "Ontology-driven Information Extraction with OntoSyphon",
+    "authors": [
+      "Natalya Noy",
+      "Abhita Chugh",
+      "William Liu",
+      "Mark Musen"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/pps/web/2006/lsdis.cs.uga.edu/iswc06/items/paper_49.html",
+    "error": false
+  },
+  {
+    "title": "Three Semantics for Distributed Systems and their Relations with Alignment Composition",
+    "authors": [
+      "Luke McDowell",
+      "Michael Cafarella"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/pps/web/2006/lsdis.cs.uga.edu/iswc06/items/paper_50.html",
+    "error": false
+  },
+  {
+    "title": "Ranking Ontologies with AKTiveRank",
+    "authors": [
+      "Antoine Zimmermann",
+      "J\u00e9r\u00f4me Euzenat"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/pps/web/2006/lsdis.cs.uga.edu/iswc06/items/paper_51.html",
+    "error": false
+  },
+  {
+    "title": "A Method for Learning Part-Whole Relations",
+    "authors": [
+      "Harith Alani",
+      "Christopher Brewster",
+      "Nigel Shadbolt"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/pps/web/2006/lsdis.cs.uga.edu/iswc06/items/paper_52.html",
+    "error": false
+  },
+  {
+    "title": "Semantics and Complexity of SPARQL",
+    "authors": [
+      "Marcelo Arenas",
+      "Jorge A. Perez",
+      "Claudio Gutierrez"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/pps/web/2006/lsdis.cs.uga.edu/iswc06/items/paper_1.html"
+  },
+  {
+    "title": "Integrating and Querying Parallel Leaf Shape Descriptions",
+    "authors": [
+      "Shenghui Wang",
+      "Jeff Z. Pan"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/pps/web/2006/lsdis.cs.uga.edu/iswc06/items/paper_2.html"
+  },
+  {
+    "title": "Evaluating Conjunctive Triple Pattern Queries over Large Structured Overlay Networks",
+    "authors": [
+      "Erietta Liarou",
+      "Stratos Idreos",
+      "Manolis Koubarakis"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/pps/web/2006/lsdis.cs.uga.edu/iswc06/items/paper_3.html"
+  },
+  {
+    "title": "Extending faceted navigation for RDF data",
+    "authors": [
+      "Eyal Oren",
+      "Renaud Delbru",
+      "Stefan Decker"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/pps/web/2006/lsdis.cs.uga.edu/iswc06/items/paper_4.html"
+  },
+  {
+    "title": "Formal Model for Ontology Mapping Creation",
+    "authors": [
+      "Adrian Mocan",
+      "Emilia Cimpian",
+      "Mick Kerrigan"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/pps/web/2006/lsdis.cs.uga.edu/iswc06/items/paper_5.html"
+  },
+  {
+    "title": "A Survey of the Web Ontology Landscape",
+    "authors": [
+      "Taowei Wang",
+      "Bijan Parsia",
+      "Jim Hendler"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/pps/web/2006/lsdis.cs.uga.edu/iswc06/items/paper_6.html"
+  },
+  {
+    "title": "Using Ontologies for Extracting Product Features from Web Pages",
+    "authors": [
+      "Wolfgang Holzinger",
+      "Bernhard Kruepl",
+      "Marcus Herzog"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/pps/web/2006/lsdis.cs.uga.edu/iswc06/items/paper_7.html"
+  },
+  {
+    "title": "Extracting Relations in Social Networks from Web using Similarity between Collective Contexts",
+    "authors": [
+      "Junichiro Mori",
+      "Takumi Tsujishita",
+      "Yutaka Matsuo",
+      "Mitsuru Ishizuka"
+    ],
+    "url": "https://files.ifi.uzh.ch/ddis/iswc_archive/iswc/pps/web/2006/lsdis.cs.uga.edu/iswc06/items/paper_8.html"
+  }
+]

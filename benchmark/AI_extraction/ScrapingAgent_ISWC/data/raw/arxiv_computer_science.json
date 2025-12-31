@@ -1,0 +1,540 @@
+[
+    {
+        "title": "Neural Information Processing Systems (NeurIPS 2025)",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Multi-Turn Interactions in Large Language Models",
+            "Artificial Intelligence",
+            "Machine Learning"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": "Conference on Neural Information Processing Systems (NeurIPS)"
+    },
+    {
+        "title": "BabyLM Workshop 2025 @ EMNLP",
+        "location": "Suzhou, China",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Computation and Language (cs.CL)"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": "EMNLP (ACL)"
+    },
+    {
+        "title": "ACM-SIAM Symposium on Discrete Algorithms (SODA 2026)",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Discrete Algorithms"
+        ],
+        "url": "",
+        "year": 2026,
+        "publisher": "SIAM"
+    },
+    {
+        "title": "International Conference on Uncertainty Quantification in Computational Science and Engineering (UNCECOMP 2025)",
+        "location": "Rhodes, Greece",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Uncertainty Quantification",
+            "Computational Science and Engineering",
+            "Applications"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": ""
+    },
+    {
+        "title": "International Symposium on Nonlinear Theory and Its Applications (NOLTA 2025)",
+        "location": "Okinawa, Japan",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Nonlinear Theory and Its Applications",
+            "Topological Denoising",
+            "Recurrent Signals",
+            "Computational Geometry"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": ""
+    },
+    {
+        "title": "24th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2025)",
+        "location": "Detroit, Michigan, United States",
+        "start_date": "May 2025",
+        "end_date": "May 2025",
+        "topics": [
+            "Autonomous Agents",
+            "Multiagent Systems"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": "International Foundation for Autonomous Agents and Multiagent Systems"
+    },
+    {
+        "title": "39th Conference on Neural Information Processing Systems (NeurIPS 2025)",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 2025,
+        "publisher": ""
+    },
+    {
+        "title": "59th Hawaii International Conference on System Sciences (HICSS-59)",
+        "location": "Hawaii, USA",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 2026,
+        "publisher": ""
+    },
+    {
+        "title": "20th ACM Asia Conference on Computer and Communications Security (ASIACCS '25)",
+        "location": "Hanoi, Vietnam",
+        "start_date": "2025-08-25",
+        "end_date": "2025-08-29",
+        "topics": [
+            "Computer and Communications Security",
+            "Cryptography and Security (cs.CR)"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": "ACM"
+    },
+    {
+        "title": "IEEE Conference on Computer Communications",
+        "location": "London, United Kingdom",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Networking and Internet Architecture",
+            "Data Structures and Algorithms"
+        ],
+        "url": "",
+        "year": 2022,
+        "publisher": "IEEE"
+    },
+    {
+        "title": "CITI 2025, 3rd International Workshop on Computer Information Technologies in Industry 4.0",
+        "location": "Ternopil, Ukraine",
+        "start_date": "2025-06-11",
+        "end_date": "2025-06-12",
+        "topics": [
+            "Computer Information Technologies in Industry 4.0",
+            "Distributed, Parallel, and Cluster Computing (cs.DC)",
+            "Databases (cs.DB)",
+            "Programming Languages (cs.PL)",
+            "Software Engineering (cs.SE)"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": ""
+    },
+    {
+        "title": "NeurIPS 2025",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Machine Learning",
+            "Artificial Intelligence",
+            "Digital Libraries"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": ""
+    },
+    {
+        "title": "NeurIPS 2025",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 2025,
+        "publisher": ""
+    },
+    {
+        "title": "3rd International Workshop on Computer Information Technologies in Industry 4.0 (CITI 2025)",
+        "location": "Ternopil, Ukraine",
+        "start_date": "2025-06-11",
+        "end_date": "2025-06-12",
+        "topics": [
+            "Computer Information Technologies",
+            "Industry 4.0",
+            "Distributed, Parallel, and Cluster Computing (cs.DC)",
+            "Databases (cs.DB)",
+            "Programming Languages (cs.PL)",
+            "Software Engineering (cs.SE)"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": ""
+    },
+    {
+        "title": "39th Conference on Neural Information Processing Systems (NeurIPS 2025) \u2014 Workshop: Multi-Turn Interactions in Large Language Models",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Multi-Turn Interactions in Large Language Models",
+            "Artificial Intelligence",
+            "Emerging Technologies",
+            "Machine Learning",
+            "Software Engineering",
+            "Optimization and Control"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": "Neural Information Processing Systems (NeurIPS 2025)"
+    },
+    {
+        "title": "Formal Languages and Automata Theory (cs.FL) - arXiv recent submissions",
+        "location": "Online (arXiv / Cornell University)",
+        "start_date": "2025-10-17",
+        "end_date": "2025-10-23",
+        "topics": [
+            "Formal Languages and Automata Theory",
+            "Machine Learning",
+            "Logic in Computer Science",
+            "Programming Languages",
+            "Artificial Intelligence",
+            "Information Theory",
+            "Dynamical Systems",
+            "Group Theory",
+            "Cellular Automata and Lattice Gases",
+            "Discrete Mathematics",
+            "Machine Learning (stat.ML)"
+        ],
+        "url": "https://arxiv.org/list/cs.FL/recent",
+        "year": 2025,
+        "publisher": "arXiv (Cornell University)"
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "https://arxiv.org/list/cs.GL/recent",
+        "year": 2025,
+        "publisher": "arXiv (Cornell University)"
+    },
+    {
+        "title": "SIGGRAPH Asia 2025",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Graphics (cs.GR)",
+            "Computer Vision (cs.CV)",
+            "Machine Learning (cs.LG)"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": "ACM Transactions on Graphics (TOG)"
+    },
+    {
+        "title": "CAMS25",
+        "location": "Seoul, Republic of Korea",
+        "start_date": "October 2025",
+        "end_date": "October 2025",
+        "topics": [
+            "Hardware Architecture (cs.AR)"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": ""
+    },
+    {
+        "title": "18th International Conference on Computer-Supported Collaborative Learning - CSCL 2025",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Human-Computer Interaction",
+            "Artificial Intelligence"
+        ],
+        "url": "https://repository.isls.org//handle/1/11832",
+        "year": 2025,
+        "publisher": "International Society of the Learning Sciences"
+    },
+    {
+        "title": "39th Conference on Neural Information Processing Systems (NeurIPS 2025) \u2014 4th Workshop on Deep Learning for Code",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Deep Learning for Code",
+            "Machine Learning",
+            "Artificial Intelligence",
+            "Computation and Language",
+            "Information Retrieval"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": "Neural Information Processing Systems (NeurIPS)"
+    },
+    {
+        "title": "Smart Trends in Computing and Communications (SmartCom 2025)",
+        "location": "Singapore",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Information Theory"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": "Springer"
+    },
+    {
+        "title": "SODA 2026",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Data Structures and Algorithms",
+            "Logic in Computer Science"
+        ],
+        "url": "",
+        "year": 2026,
+        "publisher": ""
+    },
+    {
+        "title": "International Conference on Learning Representations (ICLR) 2022",
+        "location": "",
+        "start_date": "2022-04-25",
+        "end_date": "2022-04-29",
+        "topics": [
+            "Machine Learning",
+            "Artificial Intelligence"
+        ],
+        "url": "",
+        "year": 2022,
+        "publisher": ""
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": ""
+    },
+    {
+        "title": "39th Conference on Neural Information Processing Systems (NeurIPS 2025) \u2014 Workshop: NeurIPS 2025 Workshop on Efficient Reasoning",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Efficient Reasoning"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": ""
+    },
+    {
+        "title": "ICCV 2025 Workshop on Affective & Behavior Analysis in-the-Wild (ABAW)",
+        "location": "Honolulu, HI, USA",
+        "start_date": "2025-10-19",
+        "end_date": "2025-10-19",
+        "topics": [
+            "Affective & Behavior Analysis in-the-Wild",
+            "Computer Vision and Pattern Recognition (cs.CV)",
+            "Multimedia (cs.MM)"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": "ICCV 2025 Workshops (ICCVW) / CVF Open Access"
+    },
+    {
+        "title": "38th Annual Computer Security Applications Conference (ACSAC '22)",
+        "location": "Austin, TX, USA",
+        "start_date": "2022-12-05",
+        "end_date": "2022-12-09",
+        "topics": [
+            "Cryptography and Security (cs.CR)",
+            "Networking and Internet Architecture (cs.NI)"
+        ],
+        "url": "",
+        "year": 2022,
+        "publisher": "Proceedings of the 38th Annual Computer Security Applications Conference (ACSAC '22)"
+    },
+    {
+        "title": "XXXe Colloque Francophone de Traitement du Signal et des Images (GRETSI)",
+        "location": "Strabourg, France",
+        "start_date": "Aug 2025",
+        "end_date": "Aug 2025",
+        "topics": [
+            "Hardware Architecture (cs.AR)",
+            "Artificial Intelligence (cs.AI)",
+            "Neural and Evolutionary Computing (cs.NE)"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": ""
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Numerical Analysis",
+            "Quantum Gases",
+            "Applied Physics",
+            "Machine Learning",
+            "Optimization and Control",
+            "Instrumentation and Methods for Astrophysics",
+            "Computer Vision and Pattern Recognition",
+            "Dynamical Systems",
+            "Artificial Intelligence",
+            "Analysis of PDEs",
+            "Probability",
+            "Computational Physics",
+            "Fluid Dynamics",
+            "Functional Analysis",
+            "Mathematical Physics",
+            "Quantum Physics",
+            "Medical Physics"
+        ],
+        "url": "https://arxiv.org/list/math.NA/recent",
+        "year": 2025,
+        "publisher": "arXiv (Cornell University)"
+    },
+    {
+        "title": "ACM Symposium on Cloud Computing (SoCC'25)",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Distributed, Parallel, and Cluster Computing (cs.DC)",
+            "Operating Systems (cs.OS)"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": "ACM"
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": ""
+    },
+    {
+        "title": "",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 0,
+        "publisher": ""
+    },
+    {
+        "title": "CITI 2025, 3rd International Workshop on Computer Information Technologies in Industry 4.0",
+        "location": "Ternopil, Ukraine",
+        "start_date": "2025-06-11",
+        "end_date": "2025-06-12",
+        "topics": [
+            "Computer Information Technologies",
+            "Industry 4.0"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": ""
+    },
+    {
+        "title": "International Conference on Social Robotics + AI 2025",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Robotics"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": ""
+    },
+    {
+        "title": "IEEE International Conference on e-Business Engineering (ICEBE) 2025",
+        "location": "Buraydah, Saudi Arabia",
+        "start_date": "2025-11-10",
+        "end_date": "2025-11-12",
+        "topics": [
+            "e-Business Engineering",
+            "Artificial Intelligence",
+            "Social and Information Networks"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": "IEEE"
+    },
+    {
+        "title": "CITI 2025, 3rd International Workshop on Computer Information Technologies in Industry 4.0",
+        "location": "Ternopil, Ukraine",
+        "start_date": "2025-06-11",
+        "end_date": "2025-06-12",
+        "topics": [
+            "Computer Information Technologies in Industry 4.0",
+            "Computer Information Technologies",
+            "Industry 4.0"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": ""
+    },
+    {
+        "title": "IEEE Biomedical Circuits and Systems Conference (BioCAS) 2025",
+        "location": "Abu Dhabi, UAE",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Biomedical Circuits and Systems"
+        ],
+        "url": "",
+        "year": 2025,
+        "publisher": "IEEE"
+    },
+    {
+        "title": "Symbolic Computation (arXiv cs.SC)",
+        "location": "",
+        "start_date": "",
+        "end_date": "",
+        "topics": [
+            "Symbolic Computation (cs.SC)",
+            "Machine Learning (cs.LG)",
+            "Computers and Society (cs.CY)"
+        ],
+        "url": "https://arxiv.org/list/cs.SC/recent",
+        "year": 2025,
+        "publisher": "arXiv (Cornell University)"
+    },
+    {
+        "title": "OCEANS 2023 - Limerick",
+        "location": "Limerick",
+        "start_date": "",
+        "end_date": "",
+        "topics": [],
+        "url": "",
+        "year": 2023,
+        "publisher": ""
+    }
+]

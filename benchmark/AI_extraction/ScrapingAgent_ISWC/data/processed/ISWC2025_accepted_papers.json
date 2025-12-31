@@ -1,0 +1,402 @@
+[
+  {
+    "title": "Attributes, Taxonomies and Semantic alignment for Automated Research Software Classification",
+    "authors": [
+      "Jenifer Tabita Ciuciu-Kiss"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Viewsari: Enabling New Perspectives on the Renaissance with a Knowledge Graph of Giorgio Vasari\u2019s The Lives",
+    "authors": [
+      "Sarah Rebecca Ondraszek"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Large Language Models as Assistants for Ontology Engineering",
+    "authors": [
+      "Javad Saeedizade"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Towards Provable Provenance and Privacy-Preserving Queries in Decentralised Data Architectures",
+    "authors": [
+      "Jesse Wright"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Extracting problem-solving knowledge from LLMs with reasoning abilities",
+    "authors": [
+      "Maxime Haurel"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Quality Without Borders: A Modular Approach to Unified Knowledge Graph Assessment",
+    "authors": [
+      "Gabriele Tuozzo"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A Knowledge-Guided Hybrid Learning Framework for Semantic Constraint Integration in Time Series Models",
+    "authors": [
+      "Simon Burbach"
+    ],
+    "url": ""
+  },
+  {
+    "title": "SLAi: Symbolic Language for Artificial Intelligence Systems",
+    "authors": [
+      "Alexis Ellis"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Enhancing Recommendation Systems Using Large Language Models and Personalized Knowledge Graphs",
+    "authors": [
+      "Fernando Spadea"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Open Knowledge Extraction from Dialogue Using In-Context Learning",
+    "authors": [
+      "Kelsey Rook"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Examining the Representation of Uncertainty in Knowledge Graphs for Copolymer Chemistry",
+    "authors": [
+      "Sarah T. Bachinger"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Formalizing Repairs for Wikidata Constraint Violations: A Taxonomy and Empirical Analysis",
+    "authors": [
+      "Nicolas Ferranti",
+      "Axel Polleres",
+      "Dayane Guimaraes",
+      "Jairo Souza"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Beyond Manual Labels: Unsupervised Graph-Based Explanations for Error Analysis in Image Classifiers",
+    "authors": [
+      "Youmna Ismaeil",
+      "Jan Hendrik Metzen",
+      "Trung-Kien Tran",
+      "Hendrik Blockeel",
+      "Daria Stepanova"
+    ],
+    "url": ""
+  },
+  {
+    "title": "GLIDE: Knowledge Graph Linking using Distance-Aware Embeddings",
+    "authors": [
+      "Alexander Becker",
+      "Axel-Cyrille Ngonga Ngomo",
+      "Mohamed Ahmed Sherif"
+    ],
+    "url": ""
+  },
+  {
+    "title": "CompoST: A Benchmark for Analyzing the Ability of LLMs To Compositionally Interpret Questions in a QALD Setting",
+    "authors": [
+      "David Maria Schmidt",
+      "Raoul Schubert",
+      "Philipp Cimiano"
+    ],
+    "url": ""
+  },
+  {
+    "title": "HealthEQKG: A Knowledge Graph and Data Model for Health Equity Research",
+    "authors": [
+      "Evgeny Kharlamov"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A Domain Ontology for Ishikawa Diagrams to Enhance Root Cause Analysis",
+    "authors": [
+      "Navapat Nananukul",
+      "Mayank Kejriwal"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Co-creating an Ontology of Online Gender-Based Harms: An Interdisciplinary Perspective",
+    "authors": [
+      "Christian Fleiner",
+      "Duo Yang",
+      "Simon Vandevelde",
+      "Joost Vennekens"
+    ],
+    "url": ""
+  },
+  {
+    "title": "COTTAS: Columnar Triple Table Storage for Efficient and Compressed RDF Management",
+    "authors": [
+      "Miriam Fernandez",
+      "Alba Catalina Morales Tirado",
+      "Angel Pavon-Perez",
+      "Keely Duddin",
+      "Min Zhang",
+      "Ksenia Bakina",
+      "Arosha Bandara",
+      "Rose Capdevila",
+      "Lisa Lazard",
+      "Olga Jurasz"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Benchmarking Knowledge Editing using Logical Rules",
+    "authors": [
+      "Juli\u00e1n Arenas-Guerrero",
+      "Sebasti\u00e1n Ferrada"
+    ],
+    "url": ""
+  },
+  {
+    "title": "SSBD Ontology: A Two-Tier Approach for Interoperable Bioimaging Metadata",
+    "authors": [
+      "Tatiana Moteu Ngoli",
+      "N'Dah Jean Kouagou",
+      "Hamada Zahera",
+      "Axel-Cyrille Ngonga Ngomo"
+    ],
+    "url": ""
+  },
+  {
+    "title": "From Legal Texts to Structured Knowledge: A Comprehensive Pipeline for Legal Text Summarization",
+    "authors": [
+      "Yuki Yamagata",
+      "Koji Kyoda",
+      "Hiroya Itoga",
+      "Emi Fujisawa",
+      "Shuichi Onami"
+    ],
+    "url": ""
+  },
+  {
+    "title": "SHACL Dashboard: Analyzing Data Quality Reports over Large-Scale Knowledge Graphs",
+    "authors": [
+      "Ahmad Sakor",
+      "Kuldeep Singh",
+      "Maria-Esther Vidal"
+    ],
+    "url": ""
+  },
+  {
+    "title": "MontoFlow \u2013 A Maritime Ontology Framework for Modeling Ship Sensory Systems",
+    "authors": [
+      "Johannes M\u00e4kelburg",
+      "Zenon Zacouris",
+      "Jin Ke",
+      "Maribel Acosta"
+    ],
+    "url": ""
+  },
+  {
+    "title": "MammoTab 25: A Large-Scale Dataset for Semantic Table Interpretation -- Training, Testing, and Detecting Weaknesses",
+    "authors": [
+      "Pavle Ivanovic",
+      "Simon Burbach",
+      "Maria Maleshkova"
+    ],
+    "url": ""
+  },
+  {
+    "title": "GeoOutageKG: A Multimodal Geospatiotemporal Knowledge Graph for Multiresolution Power Outage Analysis",
+    "authors": [
+      "Marco Cremaschi",
+      "Federico Belotti",
+      "Jennifer D'Souza",
+      "Matteo Palmonari"
+    ],
+    "url": ""
+  },
+  {
+    "title": "gpuRDF2vec -- Scalable RDF2Vec using GPUs",
+    "authors": [
+      "Ethan Frakes",
+      "Yinghui Wu",
+      "Roger French",
+      "Mengjie Li"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Are LLMs Really Knowledgeable for Knowledge Graph Completion?",
+    "authors": [
+      "Martin B\u00f6ckling",
+      "Heiko Paulheim"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Tackling the Write-to-Read Web of Data with Trustflows",
+    "authors": [
+      "Masanobu Usuda",
+      "Norio Yamagata",
+      "Shoichiro Kobayashi",
+      "Tatsuya Shindo",
+      "Yuki Yamada",
+      "Hiroshi Yamagata",
+      "Masuya"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Aligning ESG Controversy Data with International Guidelines through Semi-Automatic Ontology Construction",
+    "authors": [
+      "Tsuyoshi Iwata",
+      "Guillaume Comte",
+      "Melissa Flores",
+      "Ryoma Kondo",
+      "Ryohei Hisano"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Jelly-Patch: a Fast Format for Recording Changes in RDF Datasets",
+    "authors": [
+      "Piotr Sowi\u0144ski",
+      "Kacper Grzymkowski",
+      "Anastasiya Danilenka"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Bio-KGvec2go: Serving up-to-date Dynamic Biomedical Knowledge Graph Embeddings",
+    "authors": [
+      "Hamid Ahmad",
+      "Heiko Paulheim",
+      "Rita T. Sousa"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Constraint-Aware Ontology Engineering for Information Extraction from Financial Contracts",
+    "authors": [
+      "Ryoma Kondo",
+      "Shamik Kundu",
+      "Muneaki Imai",
+      "Kyosuke Tomoda",
+      "Yuki Takazawa",
+      "Ryohei Hisano"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Prompt Compression for Dialog Navigation with Need-Oriented Environmental Knowledge Base and Large Language Models",
+    "authors": [
+      "Hiroaki Shimoma",
+      "Sudesna Chakraborty",
+      "Takeshi Morita"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Interpreting User Needs with LLMs-based Conversational Agents and Knowledge Graphs: An Earth Observation Use Case",
+    "authors": [
+      "Antoine Dupuy",
+      "Nathalie Aussenac-Gilles",
+      "Christophe Baehr",
+      "Cassia Trojahn"
+    ],
+    "url": ""
+  },
+  {
+    "title": "TyRaL: End-to-End Document-level Relation Extraction via Type-Constrained Rule Learning",
+    "authors": [
+      "Mierzhati Alimu",
+      "Xiaowang Zhang",
+      "Chaochao Du"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Human-Friendly Explanation for Ontology-based Concept Similarity: Design and Development",
+    "authors": [
+      "Watanee Jearanaiwongkul",
+      "Teeradaj Racharak"
+    ],
+    "url": ""
+  },
+  {
+    "title": "JSimELHExplainer: A Robust JAVA Library for Explainable Semantic Similarity for ELH Description Logic Ontology",
+    "authors": [
+      "Teeradaj Racharak",
+      "Watanee Jearanaiwongkul"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Learned Indexing for Efficient Querying on Knowledge Graphs",
+    "authors": [
+      "Gaurav Dawra",
+      "Aanchal Gupta",
+      "Nandika Jain",
+      "Yogender Kumar",
+      "Jishnu Raj Parashar",
+      "Bapi Chatterjee",
+      "Raghava Mutharaju"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Towards Queryable Verifiable Credentials",
+    "authors": [
+      "Shang Ferheng Karim",
+      "Aisha Kelifa",
+      "Amanda Marie Hols\u00e6ter Kj\u00e6r",
+      "Shanshan Jiang",
+      "Sondre S\u00f8rb\u00f8",
+      "Dumitru Roman"
+    ],
+    "url": "https://iswc2025.semanticweb.org/#/program/acceptedpapers#D21",
+    "error": false
+  },
+  {
+    "title": "Decentralized based Generative AI Framework with Solid",
+    "authors": [
+      "Gertjan De Mulder",
+      "Ruben Dedecker",
+      "Ben De Meester",
+      "Pieter Colpaert"
+    ],
+    "url": "https://iswc2025.semanticweb.org/#/program/acceptedpapers#D22",
+    "error": false
+  },
+  {
+    "title": "LOAMA: Low-code ODRL Access Management Application",
+    "authors": [
+      "Ahmad Cahyono Adi",
+      "Dhea Anggita",
+      "Kabul Kurniawan"
+    ],
+    "url": "https://iswc2025.semanticweb.org/#/program/acceptedpapers#D23",
+    "error": false
+  },
+  {
+    "title": "SynSem-Align (Demo): Ontology-Driven KG Extraction via Syntactic Candidate Mining and Paraphrase-Based Equivalence Filtering",
+    "authors": [
+      "Wout Slabbinck",
+      "Lennert De Rouck",
+      "Joachim Van Herwegen",
+      "Wouter Termont",
+      "Beatriz Esteves",
+      "Ruben Verborgh"
+    ],
+    "url": "https://iswc2025.semanticweb.org/#/program/acceptedpapers#D24",
+    "error": false
+  }
+]

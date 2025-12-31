@@ -1,0 +1,232 @@
+[
+  {
+    "title": "TRM - Learning Dependencies between Text and Structure with Topical Relational Models",
+    "authors": [
+      "Veli Bicer",
+      "Thanh Tran",
+      "Yongtao Ma"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A Confidentiality Model for Ontologies",
+    "authors": [
+      "Piero Bonatti",
+      "Luigi Sauro"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Pattern Based Knowledge Base Enrichment",
+    "authors": [
+      "Lorenz B\u00fchmann",
+      "Jens Lehmann"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Controlled Query Evaluation over OWL 2 RL Ontologies",
+    "authors": [
+      "Bernardo Cuenca Grau",
+      "Evgeny Kharlamov",
+      "Egor V. Kostylev",
+      "Dmitriy Zheleznyakov"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Completeness Statements about RDF Data Sources and Their Use for Query Answering",
+    "authors": [
+      "Fariz Darari",
+      "Werner Nutt",
+      "Giuseppe Pirr\u00f2",
+      "Simon Razniewski"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Empirical Study of Logic-Based Modules: Cheap Is Cheerful",
+    "authors": [
+      "Chiara Del Vescovo",
+      "Pavel Klinov",
+      "Bijan Parsia",
+      "Ulrike Sattler",
+      "Thomas Schneider",
+      "Dmitry Tsarkov"
+    ],
+    "url": ""
+  },
+  {
+    "title": "The Logic of Extensional RDFS",
+    "authors": [
+      "Enrico Franconi",
+      "Claudio Gutierrez",
+      "Alessandro Mosca",
+      "Giuseppe Pirr\u00f2",
+      "Riccardo Rosati"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Indented Tree or Graph? A Usability Study of Ontology Visualization Techniques in the Context of Class Mapping Evaluation",
+    "authors": [
+      "Bo Fu",
+      "Natalya F. Noy",
+      "Margaret-Anne Storey"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Real-time RDF extraction from unstructured data streams",
+    "authors": [
+      "Daniel Gerber",
+      "Sebastian Hellmann",
+      "Lorenz B\u00fchmann",
+      "Tommaso Soru",
+      "Axel-Cyrille Ngonga Ngomo",
+      "Ricardo Usbeck"
+    ],
+    "url": ""
+  },
+  {
+    "title": "One License to Compose Them All: a deontic logic approach to data licensing on the Web of Data",
+    "authors": [
+      "Guido Governatori",
+      "Antonino Rotolo",
+      "Serena Villata",
+      "Fabien Gandon"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Federated Entity Search using On-The-Fly Consolidation",
+    "authors": [
+      "Daniel M. Herzig",
+      "Roi Blanco",
+      "Peter Mika",
+      "Thanh Tran"
+    ],
+    "url": ""
+  },
+  {
+    "title": "ProSWIP: Property-based Data Access for Semantic Web Interactive Programming",
+    "authors": [
+      "Silviu Homoceanu",
+      "Philipp Wille",
+      "Wolf-Tilo Balke"
+    ],
+    "url": ""
+  },
+  {
+    "title": "When History Matters - Assessing Reliability for the Reuse of Scientific Workflows",
+    "authors": [
+      "Jos\u00e9 Manuel G\u00f3mez-P\u00e9rez",
+      "Esteban Garc\u00eda-Cuesta",
+      "Aleix Garrido",
+      "Jos\u00e9 Enrique Ruiz"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Integrating NLP using Linked Data",
+    "authors": [
+      "Sebastian Hellmann",
+      "Jens Lehmann",
+      "S\u00f6ren Auer",
+      "Martin Br\u00fcmmer"
+    ],
+    "url": ""
+  },
+  {
+    "title": "A Linked-Data-driven and Semantically-enabled Journal Portal for Scientometrics",
+    "authors": [
+      "Yingjie Hu",
+      "Krzysztof Janowicz",
+      "Grant Mckenzie",
+      "Kunal Sengupta",
+      "Pascal Hitzler"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Cross-language Semantic Retrieval and Linking of E-gov Services",
+    "authors": [
+      "Fedelucio Narducci",
+      "Matteo Palmonari",
+      "Giovanni Semeraro"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Using the past to explain the present: interlinking current affairs with archives via the Semantic Web",
+    "authors": [
+      "Yves Raimond",
+      "Michael Smethurst",
+      "Andrew McParland",
+      "Christopher Lowis"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Publishing the Norwegian Petroleum Directorate\u2019s FactPages as Semantic Web Data",
+    "authors": [
+      "Martin G. Skj\u00e6veland",
+      "Espen H. Lian",
+      "Ian Horrocks"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Real-time Urban Monitoring in Dublin using Semantic and Stream Technologies",
+    "authors": [
+      "Simone Tallevi-Diotallevi",
+      "Spyros Kotoulas",
+      "Luca Foschini",
+      "Freddy Lecue",
+      "Antonio Corradi"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Using Semantic Web in ICD-11: Three Years Down the Road",
+    "authors": [
+      "Tania Tudorache",
+      "Csongor I Nyulas",
+      "Natasha F. Noy",
+      "Mark Musen"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Semantic Data and Models Sharing in systems Biology: The Just Enough Results Model and the SEEK Platform",
+    "authors": [
+      "Katherine Wolstencroft",
+      "Stuart Owen",
+      "Olga Krebs",
+      "Quyen Ngyuen",
+      "Jacky. L. Snoep",
+      "Wolfgang Mueller",
+      "Carole Goble"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Reasoning on crowd-sourced semantic annotations to facilitate cataloguing of 3D artefacts in the cultural heritage domain",
+    "authors": [
+      "Chih-Hao Yu",
+      "Tudor Groza",
+      "Jane Hunter"
+    ],
+    "url": ""
+  },
+  {
+    "title": "Using Linked Data to evaluate the impact of Research and Development in Europe: a Structural Equation Model",
+    "authors": [
+      "Amrapali Zaveri",
+      "Joao Ricardo Nickenig Vissoci",
+      "Cinzia Daraio",
+      "Ricardo Pietrobon"
+    ],
+    "url": ""
+  }
+]
