@@ -1,4 +1,3 @@
-
 Wikidata Scholarly Enrichment: An Agentic System
 
 This repository contains the implementation of an agentic AI framework designed to expand the coverage of Wikidata's Knowledge Graph with scholarly information. The system automates the lifecycle of academic data—from extraction and disambiguation to validation and Wikidata insertion—addressing the existing knowledge gap between Wikidata and publication-centric databases like Google Scholar or DBLP.
@@ -39,6 +38,10 @@ github_wikidata_enrich/
 │   └── ...                     # Further steps for paper linking and verification.
 └── structure.ipynb             # Utility notebook for directory/data management.
 
+
+## Download Dataset
+
+To download the dataset, visit [Zenodo](https://zenodo.org/records/5675801).
 
 🚀 Key Features
 
